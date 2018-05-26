@@ -10,7 +10,3 @@ For information on features, see the additional wiki articles.
 
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng0.png)
 
-## Known issues
-
-The option 'Use table and columns names directly from database' does not work with column names - EF Core issue [#9820](https://github.com/aspnet/EntityFrameworkCore/issues/9820) - will be fixed in EF Core version 2.1
-
