@@ -1,4 +1,4 @@
-## Reverse Engineer - Generate POCO classes, derived DbContext and mapping for an existing database
+## Generate POCO classes, derived DbContext and mapping for an existing database
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
