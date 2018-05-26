@@ -4,9 +4,11 @@ The tool helps you manage EF Core Migrations in your project using a graphcial u
 
 For general information about EF Core Migrations, see the [documentation](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/)
 
-To start using the Migrations Tool, create your POCO classes and DbContext, and install the required EF Core provider, as described for example [here]() until the step: **Create your database**. 
+To start using the Migrations Tool, create your POCO classes and DbContext, and install the required EF Core provider, as described for example [here](https://docs.microsoft.com/en-us/ef/core/get-started/full-dotnet/new-db) until the step: **Create your database**. 
 
 There is no need to install the Microsoft.EntityFrameworkCore.Tools package as described.
 
-For the following steps, you can use the graphical Migrations Tool instead.
+For the remaining steps, you can use the graphical Migrations Tool instead.
+
+## Create  your database
 
