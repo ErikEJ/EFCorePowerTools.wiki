@@ -8,5 +8,7 @@ For information on features, see the additional wiki articles.
 
 [Download latest daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
+Ensure you always have the latest daily build (if you are brave) by installing [this extension](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.VSIXGallery-nightlybuilds)
+
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng0.png)
 
