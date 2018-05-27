@@ -1,6 +1,6 @@
 Useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
 
-For information on features, see the additional wiki articles.
+Features: [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering), [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool), [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
 
 [Watch demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
