@@ -14,16 +14,16 @@ Now that you have a model, you can use the Migrations Tool to create a database 
 
 - Right click your project -> EF Core Power Tools -> Migrations Tool
 
+The tool will check the status of migrations in your project, and detect that you have made model changes without a related migration. 
 
+![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/Migrations1.png)
 
+Enter a name for the migration and choose "Add Migration". The tool will create the migration, and discover that the migration has not been applied to your database. Choose "Update Database" to apply the migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
 
-Now that you have a model, you can use migrations to create a database for you.
-Tools –> NuGet Package Manager –> Package Manager Console
-Run Add-Migration MyFirstMigration to scaffold a migration to create the initial set of tables for your model.
-Run Update-Database to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
-Tip
-If you make future changes to your model, you can use the Add-Migration command to scaffold a new migration to make the corresponding schema changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the Update-Database command to apply the changes to the database.
-EF uses a __EFMigrationsHistory table in the database to keep track of which migrations have already been applied to the database.
+![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/Migrations2.png)
 
+Now you database and model are in sync!
 
+![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/Migrations3.png)
 
+If you make future changes to your model, you can run the tool again to scaffold a new migration to make the corresponding schema changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the tool to apply the changes to the database.
