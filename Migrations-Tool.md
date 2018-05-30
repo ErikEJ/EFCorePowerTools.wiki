@@ -1,6 +1,8 @@
 **This tool is currently in Preview state, so bumps may occur!**
 
-The tool helps you manage EF Core Migrations in your project using a graphcial user interface (GUI), and without requiring you to install any tools packages in your project.
+[Download latest daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
+
+The tool helps you manage EF Core Migrations in your project using a graphical user interface (GUI), and without requiring you to install any tools packages in your project.
 
 For general information about EF Core Migrations, see the [documentation](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/)
 
