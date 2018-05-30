@@ -26,4 +26,8 @@ Now you database and model are in sync!
 
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/Migrations3.png)
 
+You can use the "Script Migrations" button to create a idempotent SQL script, that scripts all migrations in your project.
+
 If you make future changes to your model, you can run the tool again to scaffold a new migration to make the corresponding schema changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the tool to apply the changes to the database.
+
+
