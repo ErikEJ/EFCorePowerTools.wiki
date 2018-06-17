@@ -67,7 +67,9 @@ For example, there is a Properties.hbs template in CSharpEntityType/Partials tha
 You can add support for Lazy Loading using Handlebars templates (which is a new feature in EF Core 2.1, read more [here](https://docs.microsoft.com/en-us/ef/core/querying/related-data#lazy-loading) - as you can see, this feature requires that navigation properties to be "virtual" (can be overridden).
 
 In order to add support for Lazy Loading to the generated code, modify Properties.hbs template in CSharpEntityType/Partials like this:
+
 `{{spaces 8}}public virtual ICollection<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
+
 `{{spaces 8}}public virtual {{nav-property-type}} {{nav-property-name}} { get; set; }`
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
