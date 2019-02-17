@@ -4,9 +4,10 @@
 
 **Improvements**
 
-**Bug fixes**
+* Remove design time dependency on Blend
+* Model options dialog refactored to MVVM
 
-* rowversion columns were not generated correctly when reverse engineering from a SSDT project
+**Bug fixes**
 
 # 2.2.12 (Feb 11, 2019)
 
