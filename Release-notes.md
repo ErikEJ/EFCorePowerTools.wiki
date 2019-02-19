@@ -2,6 +2,8 @@
 
 **New features**
 
+* Added support for reverse engineering of a MySQL database
+
 **Improvements**
 
 * Remove design time dependency on Blend
