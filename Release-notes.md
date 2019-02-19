@@ -9,6 +9,8 @@
 
 **Bug fixes**
 
+* Fixed issue where newly added Server Explorer connection was not displayed in the dropdown (Reverse Engineering)
+
 # 2.2.12 (Feb 11, 2019)
 
 **Bug fixes**
