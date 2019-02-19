@@ -20,7 +20,9 @@ To use SQLite, install the SQLite ADO.NET provider as described [here](https://g
 
 To use SQL Server Compact 4.0, install [the 4.0 SP1 runtime](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
 
-To use Postgres, install [the Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
+To use Postgres, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
+
+To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng1.png)
 
