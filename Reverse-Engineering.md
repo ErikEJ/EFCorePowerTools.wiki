@@ -12,7 +12,7 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
-Connect to a SQL Server, SQLite, Postgres or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
+Connect to a SQL Server, SQLite, Postgres, MySQL or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efreveng1.png)
 
