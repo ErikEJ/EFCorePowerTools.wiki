@@ -3,7 +3,7 @@
 **New features**
 
 * Added support for reverse engineering of a MySQL database
-* Added support for modelling and migrations for EF Core 2.2.2
+* Added support for modelling and migrations for EF Core 2.2.3
 
 **Improvements**
 
