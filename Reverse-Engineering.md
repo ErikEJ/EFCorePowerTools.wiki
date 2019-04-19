@@ -57,7 +57,7 @@ In the second dialog, you can choose
 
 Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
-**Customize code using Handlebars**
+### Customize code using Handlebars
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
 
@@ -75,3 +75,34 @@ In order to add support for Lazy Loading to the generated code, modify Propertie
 `{{spaces 8}}public virtual {{nav-property-type}} {{nav-property-name}} { get; set; }`
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
+
+### Custom renaming with epft.renaming.json
+
+To customize names of DbSets and entities/properties, you can place include file named **efpt.renaming.json** at the root of your project.
+
+The following `efpt.renaming.json` sample file will generate these names in the model:
+`public virtual DbSet<CourseOffering> CourseOfferings { get; set; }`
+and
+`CourseOffering.cs` with a SubjectArea string property
+
+**`efpt.renaming.json` sample file:** 
+```
+[
+  {
+    "UseSchemaName": false,
+    "SchemaName": "dbo",
+    "Tables": [
+      {
+        "Name": "course_sched",
+        "NewName":  "CourseOfferings",
+        "Columns": [
+          {
+            "Name": "subj_area_cd",
+            "NewName": "SubjectArea"
+          }
+        ]
+      }
+    ]
+  }
+]
+```
