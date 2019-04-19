@@ -3,12 +3,15 @@
 **New features**
 
 * Added support for reverse engineering of a MySQL database
-* Added support for modelling and migrations for EF Core 2.2.3
+* Added support for modelling and migrations for EF Core 2.2.4
+* Proper implementation of Modeling and Migrations for .NET Core (dotnet exec launch)
+* Add Reverse Engineer support for SQL Server Geography column
 
 **Improvements**
 
 * Remove design time dependency on Blend
-* Model options dialog refactored to MVVM
+* Model options and Migrations dialog refactored to MVVM
+* Update to Npgsql ADO.NET client version 4.0.6
 
 **Bug fixes**
 
