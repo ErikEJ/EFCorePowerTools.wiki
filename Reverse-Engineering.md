@@ -81,8 +81,11 @@ Likewise, you can also customize other aspects of the class, such as imports or 
 To customize names of DbSets and entities/properties, you can place include file named **efpt.renaming.json** at the root of your project.
 
 The following `efpt.renaming.json` sample file will generate these names in the model:
+
 `public virtual DbSet<CourseOffering> CourseOfferings { get; set; }`
+
 and
+
 `CourseOffering.cs` with a SubjectArea string property
 
 **`efpt.renaming.json` sample file:** 
