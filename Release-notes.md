@@ -1,4 +1,12 @@
-# 2.2.x (latest daily)
+# 2.2.xx (latest daily)
+
+**New features**
+
+**Improvements**
+
+**Bug fixes**
+
+# 2.2.63 (June 16, 2019)
 
 **New features**
 
