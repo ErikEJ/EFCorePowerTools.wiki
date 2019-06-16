@@ -12,10 +12,13 @@
 * Remove design time dependency on Blend
 * Model options and Migrations dialog refactored to MVVM
 * Update to Npgsql ADO.NET client version 4.0.6
+* Use better pluralizer (potentially breaking change)
 
 **Bug fixes**
 
 * Fixed issue where newly added Server Explorer connection was not displayed in the dropdown (Reverse Engineering)
+* Fix hang in link from About dialog
+* Fix VS 2019 compact issue
 
 # 2.2.12 (Feb 11, 2019)
 
