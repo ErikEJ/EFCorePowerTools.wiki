@@ -26,7 +26,7 @@
 
 * Fixed issue where newly added Server Explorer connection was not displayed in the dropdown (Reverse Engineering)
 * Fix hang in link from About dialog
-* Fix VS 2019 compact issue
+* Fix VS 2019 compat issue
 
 # 2.2.12 (Feb 11, 2019)
 
