@@ -2,6 +2,8 @@
 
 **New features**
 
+* Added Generation of Typescript Entities with Handlebars Templates (thanks @tonysneed )
+
 **Improvements**
 
 **Bug fixes**
