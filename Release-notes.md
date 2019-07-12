@@ -5,6 +5,7 @@
 **New features**
 
 * Added Generation of Typescript Entities with Handlebars Templates (thanks @tonysneed )
+* efpt.config.json now serialized with indentation
 
 **Improvements**
 
