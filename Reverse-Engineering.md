@@ -57,6 +57,12 @@ In the second dialog, you can choose
 
 Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
+### Pluralization
+
+By default the tool uses the [Pluralize.NET](https://github.com/sarathkcm/Pluralize.NET) package for pluralization. You can optionally switch to use the EF6 pluralizer, by adding this line to efpt.config.json:
+
+`"UseLegacyPluralizer": true,`
+
 ### Customize code using Handlebars
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
