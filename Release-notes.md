@@ -6,6 +6,8 @@
 
 * Added Generation of Typescript Entities with Handlebars Templates (thanks @tonysneed )
 * efpt.config.json now serialized with indentation
+* Namespace generation now more flexible
+* Option (hidden - see wiki) to enable the EF6 Legacy pluralizer i.s.o. Pluralize.NET
 
 **Improvements**
 
