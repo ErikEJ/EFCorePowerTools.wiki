@@ -4,6 +4,7 @@
 
 **New features**
 
+* Enable modeling/migration support for EF Core 3.0 (preview)
 * Added Generation of Typescript Entities with Handlebars Templates (thanks @tonysneed )
 * efpt.config.json now serialized with indentation
 * Namespace generation now more flexible
