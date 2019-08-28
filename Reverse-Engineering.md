@@ -59,7 +59,7 @@ Click OK, and C# code with the desired options will be generated in the current 
 
 ### Pluralization
 
-By default the tool uses the [Pluralize.NET](https://github.com/sarathkcm/Pluralize.NET) package for pluralization. You can optionally switch to use the EF6 pluralizer, by adding this line to efpt.config.json:
+By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer, by adding this line to efpt.config.json:
 
 `"UseLegacyPluralizer": true,`
 
