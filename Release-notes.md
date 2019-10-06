@@ -4,7 +4,7 @@
 
 **New features**
 
-* Use EF Core 3.0 Reverse Engineering (including reverse engineering of views) - **Planned**
+* Use EF Core 3.0 Reverse Engineering (including reverse engineering of views and keyless tables)
 * Enable modeling/migration support for EF Core 3.0.0 RTM (preview)
 * Added Generation of Typescript Entities with Handlebars Templates (thanks @tonysneed )
 * efpt.config.json now serialized with indentation
