@@ -4,7 +4,7 @@ Features: [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/
 
 EF Core versions supported by the Migrations and Modeling features:
 - For .NET Core projects: 2.1 and later
-- For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.1, 2.2.4
+- For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.4, 2.2.6
 
 [Watch demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
