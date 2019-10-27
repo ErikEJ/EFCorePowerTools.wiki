@@ -14,7 +14,7 @@ Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reve
 
 Connect to a SQL Server, SQLite, Postgres, MySQL or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
 
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efreveng1.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
 To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
 
