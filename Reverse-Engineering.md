@@ -28,7 +28,7 @@ To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/down
 
 Then you can choose which tables to include in your model, and you can save or load the list of tables from a text file. If you are adding or removing tables make sure to select **all** the tables that you want to be part of your DbContext in this dialog.
 
-![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng2.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
 
 In the second dialog, you can choose 
 
