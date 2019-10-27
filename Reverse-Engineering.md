@@ -43,7 +43,7 @@ In the second dialog, you can choose
 * optional subfolder path for entity classes in the current project (for example Model)
 * optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk
 
-
+See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options.
 
 **What to generate**
 
