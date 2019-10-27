@@ -32,11 +32,18 @@ Then you can choose which tables to include in your model, and you can save or l
 
 In the second dialog, you can choose 
 
-**DbContext class and namespace**
+**DbContext class and namespaces**
 
 * the name of the DbContext class
-* the namespace to be used
-* optional subfolder path in the project (for example Model)
+* the namespace to be used for the generated code
+* custom sub-namespace for entity classes (by default path will be used)
+* custom sub-namespace for DbContext class (by default path will be used)
+
+**Optional custom path(s) for generated files**
+* optional subfolder path for entity classes in the current project (for example Model)
+* optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk
+
+
 
 **What to generate**
 
@@ -46,7 +53,6 @@ In the second dialog, you can choose
 
 * pluralize or singularize generated names (POCO class names singular and DbSet names plural)
 * use table and column names from the database
-* replace Id in properties with ID
 
 **Other options** 
 
