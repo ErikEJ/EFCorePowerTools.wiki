@@ -1,5 +1,15 @@
 [Daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
+# vNext
+
+
+# 2.3.86 (November 17, 2019)
+
+**Bug fixes**
+
+* Table selections were not preserved with SQL Server / .dacpac
+* .dacpac table names were not properly formatted ([dbo].[table])
+
 # 2.3.81 (November 11, 2019)
 
 **New features**
