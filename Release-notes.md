@@ -2,6 +2,10 @@
 
 # vNext
 
+**Bug fixes**
+
+* SQL Server view names were not properly formatted ([dbo].[view])
+* Warn that previews are not supported with Modeling 
 
 # 2.3.86 (November 17, 2019)
 
