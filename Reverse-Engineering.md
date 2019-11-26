@@ -73,6 +73,12 @@ By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) 
 
 `"UseLegacyPluralizer": true,`
 
+### SQL Server spatial types
+
+You can enable support for geography SQL Server type mapping, by adding this line to efpt.config.json:
+
+`"UseSpatial": true,`
+
 ### Customize code using Handlebars
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
