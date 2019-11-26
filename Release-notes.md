@@ -2,6 +2,10 @@
 
 # vNext
 
+**New features**
+
+* Option (hidden - see wiki) to enable support for SQL Server spatial types
+
 **Bug fixes**
 
 * SQL Server view names were not properly formatted ([dbo].[view])
