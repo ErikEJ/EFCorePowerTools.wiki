@@ -1,5 +1,18 @@
 [Daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
+# 2.4.0 (February 8, 2020)
+
+**New features**
+
+* Update to 3.1 bits in Reverse Engineering, to take advantage of EF Core scaffolding bug fixes
+
+**Bug fixes**
+
+* Fix form tab order
+* Fix migration scripting
+* Fix Modeling parsing issue (dbug: entries)
+* Improve stability on non-English Visual Studio
+
 # 2.3.92 (November 28, 2019)
 
 **New features**
