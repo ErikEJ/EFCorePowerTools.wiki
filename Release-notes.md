@@ -1,5 +1,11 @@
 [Daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
+# vNext
+
+**Bug fixes**
+
+* Custom renaming was broken #354
+
 # 2.4.0 (February 8, 2020)
 
 **New features**
