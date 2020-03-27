@@ -6,6 +6,8 @@ EF Core versions supported by the Migrations and Modeling features:
 - For .NET Core projects: 2.1 and later (use .NET Core 3.x with EF Core 3.x)
 - For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.4, 2.2.6
 
+If you cannot see the graph, follow the advice [here](https://stackoverflow.com/questions/43405698/directed-graph-markup-language-no-longer-recognized-with-visual-studio-2017)
+
 [Watch demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
 [Download from Visual Studio MarketPlace](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
