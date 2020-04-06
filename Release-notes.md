@@ -4,6 +4,7 @@
 
 **New features**
 
+* Initial preview implementation of Oracle reverse engineering support
 * Default to EF Core version 3.0 reverse engineering
 * Obsolete files now removed from model and DbContext folders (**BREAKING**)
 * OnConfiguring override completely removed, when no connection string is generated
