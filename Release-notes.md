@@ -1,6 +1,6 @@
-[Daily build](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
+[Daily build download](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
-# vNext
+# vNext (Daily build)
 
 **New features**
 
