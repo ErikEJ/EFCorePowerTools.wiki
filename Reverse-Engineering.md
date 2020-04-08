@@ -104,7 +104,7 @@ To customize names of DbSets and entities/properties, you can place include file
 
 The following `efpt.renaming.json` sample file will generate these names in the model:
 
-`public virtual DbSet<CourseOffering> CourseOfferings { get; set; }`
+`public virtual DbSet<CourseOffering> CourseOffering { get; set; }`
 
 and
 
@@ -119,7 +119,7 @@ and
     "Tables": [
       {
         "Name": "course_sched",
-        "NewName":  "CourseOfferings",
+        "NewName":  "CourseOffering",
         "Columns": [
           {
             "Name": "subj_area_cd",
