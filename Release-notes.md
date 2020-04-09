@@ -13,6 +13,7 @@
 **Bug fixes**
 
 * Custom renaming was broken #354
+* Throw better error when EF Core 3.0 reverse engineer process fails to launch
 
 # 2.4.0 (February 8, 2020)
 
