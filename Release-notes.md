@@ -6,8 +6,8 @@
 
 * Add support for SQL Server Database project (.dacpac) references
 * Improve SQL Server Database Project and .dacpac discovery
-* Default to EF Core version 3.0 reverse engineering
-* Obsolete files now removed from model and DbContext folders (**BREAKING**)
+* Default to EF Core version 3.0 reverse engineering (**NOTICE**)
+* Obsolete auto-generated files now removed from model and DbContext folders (**BREAKING**)
 * OnConfiguring override completely removed, when no connection string is generated
 
 **Bug fixes**
