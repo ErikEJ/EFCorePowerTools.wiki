@@ -1,6 +1,6 @@
 [Daily build download](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
-# vNext (Daily build)
+# 2.4.18 (April 11, 2020)
 
 **New features**
 
