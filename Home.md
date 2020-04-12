@@ -1,6 +1,10 @@
 Useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
 
-Features: [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering), [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool), [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
+## Features 
+
+* [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) of SQL Server, Azure SQL DB, Postgres, MySQL, SQLite and SQL Server Compact databases, and SQL Server Database projects (.dapac files)
+* [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
+* [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
 
 EF Core versions supported by the Migrations and Modeling features:
 - For .NET Core projects: 2.1 and later (use .NET Core 3.x with EF Core 3.x)
