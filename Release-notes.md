@@ -1,6 +1,6 @@
 [Daily build download](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
-# 2.4.18 (April 11, 2020)
+# 2.4.20 (April 13, 2020)
 
 **New features**
 
@@ -12,6 +12,7 @@
 
 **Bug fixes**
 
+* Fixed issue with mixed path separators in paths (\ and /) on .NET Core
 * Custom renaming was broken
 * Throw better error when EF Core 3.0 reverse engineer process fails to launch
 
