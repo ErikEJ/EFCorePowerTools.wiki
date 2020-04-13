@@ -1,5 +1,11 @@
 [Daily build download](http://vsixgallery.com/extensions/f4c4712c-ceae-4803-8e52-0e2049d5de9f/extension.vsix)
 
+# vNext (Daily build)
+
+**New features**
+
+* Add option to split DbContext file into IEntityConfiguration classes.
+
 # 2.4.20 (April 13, 2020)
 
 **New features**
