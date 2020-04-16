@@ -4,13 +4,17 @@
 
 **New features**
 
-* Add option to split DbContext file into IEntityConfiguration classes.
+* Add option to split DbContext file into IEntityConfiguration classes (preview)
+
+**Bug fixes**
+
+* Fixed various issues with .dacpac database references
 
 # 2.4.20 (April 13, 2020)
 
 **New features**
 
-* Add support for SQL Server Database project (.dacpac) references
+* Add support for SQL Server Database project (.dacpac) database references
 * Improve SQL Server Database Project and .dacpac discovery
 * Default to EF Core version 3.0 reverse engineering (**NOTICE**)
 * Obsolete auto-generated files now removed from model and DbContext folders (**BREAKING**)
