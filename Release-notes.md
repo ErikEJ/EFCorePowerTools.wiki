@@ -4,6 +4,7 @@
 
 **New features**
 
+* Add table and column descriptions as XML summary comments
 * Add option to split DbContext file into IEntityConfiguration classes (preview)
 
 **Bug fixes**
