@@ -16,6 +16,8 @@ Connect to a SQL Server, SQLite, Postgres, MySQL or SQL Server Compact database,
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
+(You can remove unwanted database connections from this dropdown via Server Explorer in Visual Studio)
+
 To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
 
 To use SQL Server Compact 4.0, install [the 4.0 SP1 runtime](http://www.microsoft.com/en-us/download/details.aspx?id=30709)
