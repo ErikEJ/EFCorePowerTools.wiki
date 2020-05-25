@@ -5,8 +5,13 @@
 **New features**
 
 * Add table and column descriptions as XML summary comments
-* Add option to split DbContext file into IEntityConfiguration classes (preview)
 * Reverse engineer views from a .dacpac
+
+# 2.4.34 (April 17, 2020)
+
+**New features**
+
+* Add option to split DbContext file into IEntityConfiguration classes (preview)
 
 **Bug fixes**
 
