@@ -2,6 +2,9 @@
 
 # vNext (Daily build)
 
+
+# 2.4.49 (May 26, 2020)
+
 **New features**
 
 * Add table and column descriptions as XML summary comments
