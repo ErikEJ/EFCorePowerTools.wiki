@@ -83,6 +83,12 @@ You can enable support for geography SQL Server type mapping, by adding this lin
 
 `"UseSpatial": true,`
 
+### NodaTime Instant types
+
+You can enable support for NodaTime type mapping, by adding this line to efpt.config.json:
+
+`"UseNodaTime": true,`
+
 ### Customize code using Handlebars
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
