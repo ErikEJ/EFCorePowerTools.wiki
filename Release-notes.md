@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+* Option (hidden - see wiki) to enable support for NodaTime types with Postgres
+
 # 2.4.51 (May 26, 2020)
 
 **New features**
