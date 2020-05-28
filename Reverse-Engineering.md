@@ -85,11 +85,13 @@ You can enable support for spatial type mapping, by adding this line to efpt.con
 
 [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 
-### NodaTime Instant types
+### NodaTime Instant types (Postgres)
 
 You can enable support for NodaTime type mapping, by adding this line to efpt.config.json:
 
 `"UseNodaTime": true,`
+
+[More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 
 ### Customize code using Handlebars
 
