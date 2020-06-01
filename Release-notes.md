@@ -2,15 +2,22 @@
 
 # vNext (Daily build)
 
+**New features**
+
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
+
+**Bugs**
+
+* Fix DGML generation bug with EF Core 3.x (Collections shown as References)
+* Prevent crash with view computed columns
 
 # 2.4.51 (May 26, 2020)
 
 **New features**
 
 * Add table and column descriptions as XML summary comments
-* Reverse engineer views from a .dacpac
+* Reverse engineer views from a .dacpac (computed columns still pending)
 
 # 2.4.34 (April 17, 2020)
 
