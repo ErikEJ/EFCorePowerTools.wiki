@@ -4,6 +4,7 @@
 
 **New features**
 
+* Support for reverse engineering of an Oracle database (preview)
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
 
