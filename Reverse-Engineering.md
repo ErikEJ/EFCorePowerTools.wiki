@@ -12,7 +12,7 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
-Connect to a SQL Server, SQLite, PostgreSQL, MySQL or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
+Connect to a SQL Server, SQLite, PostgreSQL, MySQL, Oracle or SQL Server Compact database, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
@@ -25,6 +25,8 @@ To use SQL Server Compact 4.0, install [the 4.0 SP1 runtime](http://www.microsof
 To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
 
 To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
+
+To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng1.png)
 
