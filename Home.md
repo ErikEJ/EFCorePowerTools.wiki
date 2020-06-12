@@ -12,6 +12,8 @@ EF Core versions supported by the Migrations and Modeling features:
 
 If you cannot view the model graph, follow the advice [here](https://stackoverflow.com/questions/43405698/directed-graph-markup-language-no-longer-recognized-with-visual-studio-2017) to install the viewer.
 
+[Watch demo from EF Core Community Standup](https://www.youtube.com/watch?v=OWuP_qOYwsk)
+
 [Watch demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
 [Download from Visual Studio MarketPlace](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
