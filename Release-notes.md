@@ -13,6 +13,7 @@
 * Fix DGML generation bug with EF Core 3.x (Collections shown as References)
 * Prevent crash with view computed columns
 * Comments came after data annotations, not before
+* Type of files to generate was not properly persisted
 
 # 2.4.51 (May 26, 2020)
 
