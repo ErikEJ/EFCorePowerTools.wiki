@@ -23,7 +23,7 @@ The following workarounds are available:
 
 ## Add AsDgml() extension method
 
-This menu item installs a NuGet package, that adds the AsDgml() extension method to any derived DbContext. 
+This menu item installs [a NuGet package](https://www.nuget.org/packages/ErikEJ.EntityFrameworkCore.DgmlBuilder/), that adds the AsDgml() extension method to any derived DbContext. 
 
 The method will create a DGML graph of your DbContext Model, that you can view in the Visual Studio DGML viewer.
 
