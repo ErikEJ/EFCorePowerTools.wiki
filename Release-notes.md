@@ -13,7 +13,8 @@
 **Bugs**
 
 * Fix DGML generation bug with EF Core 3.x (Collections shown as References)
-* Prevent crash with view computed columns
+* Prevent crash with view computed columns (in .dacpac)
+* Prevent crash with view referring to view (in .dacpac)
 * Comments came after data annotations, not before
 * Type of files to generate was not properly persisted
 
