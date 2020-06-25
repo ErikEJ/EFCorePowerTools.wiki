@@ -4,6 +4,7 @@
 
 **New features**
 
+* Support for DGML diagram and other modelling features for EF Core 5 preview 5
 * Support for reverse engineering of an Oracle database (preview)
 * Support for data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
