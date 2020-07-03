@@ -26,7 +26,7 @@ To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://m
 
 To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
-To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html)
+To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connectiong to the database
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng1.png)
 
