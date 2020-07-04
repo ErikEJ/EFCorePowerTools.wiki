@@ -9,7 +9,7 @@
 * Support for data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
-* Remove EF Core 2 reverse engineer (**BREAKING**)
+* Removed EF Core 2 reverse engineer (**BREAKING**)
 
 **Bugs**
 
@@ -18,6 +18,10 @@
 * Prevent crash with view referring to view (in .dacpac)
 * Comments came after data annotations, not before
 * Type of files to generate was not properly persisted
+
+**Improvements**
+
+* Reduce vsix size by getting table/view information from EF Core provider, not ADO.NET provider
 
 # 2.4.51 (May 26, 2020)
 
