@@ -4,7 +4,7 @@
 
 **New features**
 
-* Reverse engineer SQL Server stored procedures (early preview)
+* Reverse engineer [SQL Server stored procedures](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#sql-server-stored-procedures-preview) (early preview)
 * Reverse Engineering with EF Core 5 preview 7 (limited features and providers)
 * DGML diagram and other model features for EF Core 5 preview 6
 * Reverse engineering of an Oracle database (preview)
