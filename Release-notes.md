@@ -15,6 +15,7 @@
 
 **Bugs**
 
+* Removed duplicate namespace in generated DbContext
 * Fix DGML generation bug with EF Core 3.x (Collections shown as References)
 * Prevent crash with view computed columns (in .dacpac)
 * Prevent crash with view referring to view (in .dacpac)
