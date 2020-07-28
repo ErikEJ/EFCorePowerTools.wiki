@@ -73,10 +73,25 @@ If you are adding or removing tables, leave any additional tables selected on su
 
 All the generated code files are generated a partial classes, which will allow you to extend both the entity classes and the generated DbContext class, with overrides of existing virtual methods on the DbContext and additional, non-mapped properties on you entity classes. In addition, you can customize the generated model further, by implementing the partial OnModelCreatingPartial method. An example of how this can be used is [available here](https://github.com/ErikEJ/EFCorePowerTools/issues/300#issuecomment-551172148). You can also add additional DataAnnotations to the enitity classes in a "buddy" metadata class, as [described here](https://github.com/ErikEJ/EFCorePowerTools/issues/412#issuecomment-648789102)
 
+### SQL Server stored procedures (preview)
+
+You can try scaffolding of SQL Server stored procedures by adding this line to efpt.config.json:
+
+`"UseStoredProcsPreview": true,`
+
+Sample usage:
+
+´´´csharp
+using (var db = new NorthwindContext())
+{
+     var procedures = new NorthwindContextProcedures(db);
+     var result = await procedures.CustOrderHist("ALFKI");
+}
+´´´
 
 ### Pluralization
 
-By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer, by adding this line to efpt.config.json:
+By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer by adding this line to efpt.config.json:
 
 `"UseLegacyPluralizer": true,`
 
