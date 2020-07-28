@@ -84,8 +84,17 @@ Sample usage:
 ```csharp
 using (var db = new NorthwindContext())
 {
-     var procedures = new NorthwindContextProcedures(db);
-     var result = await procedures.CustOrderHist("ALFKI");
+        var procedures = new NorthwindContextProcedures(db);
+
+        var orders = await procedures.CustOrderHist("ALFKI");
+        foreach (var order in orders)
+            Console.WriteLine($"{order.ProductName}: {order.Total}");
+
+        var outOverallCount = new OutputParameter<int?>();
+        var customers = await procedures.SP_GET_TOP_IDS(10, outOverallCount);
+        Console.WriteLine($"Db contains {outOverallCount.Value} Customers.");
+        foreach (var customer in customers)
+            Console.WriteLine(customer.CustomerId);
 }
 ```
 
