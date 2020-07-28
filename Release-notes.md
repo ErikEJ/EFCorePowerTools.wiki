@@ -4,10 +4,11 @@
 
 **New features**
 
-* Support for Reverse  Engineering with EF Core 5 preview 6 (limited features and providers)
-* Support for DGML diagram and other modelling features for EF Core 5 preview 6
-* Support for reverse engineering of an Oracle database (preview)
-* Support for data connection without saved password
+* Reverse engineer SQL Server stored procedures (early preview)
+* Reverse Engineering with EF Core 5 preview 7 (limited features and providers)
+* DGML diagram and other model features for EF Core 5 preview 6
+* Reverse engineering of an Oracle database (preview)
+* Use data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
 * Removed EF Core 2 reverse engineer (**BREAKING**)
