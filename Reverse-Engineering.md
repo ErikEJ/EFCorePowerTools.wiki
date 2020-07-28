@@ -75,19 +75,19 @@ All the generated code files are generated a partial classes, which will allow y
 
 ### SQL Server stored procedures (preview)
 
-You can try scaffolding of SQL Server stored procedures by adding this line to efpt.config.json:
+You can try scaffolding of SQL Server stored procedures (in the latest daily build) by adding this line to efpt.config.json:
 
 `"UseStoredProcsPreview": true,`
 
 Sample usage:
 
-´´´csharp
+```csharp
 using (var db = new NorthwindContext())
 {
      var procedures = new NorthwindContextProcedures(db);
      var result = await procedures.CustOrderHist("ALFKI");
 }
-´´´
+```
 
 ### Pluralization
 
