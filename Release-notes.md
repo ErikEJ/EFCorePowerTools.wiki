@@ -6,10 +6,8 @@
 
 * Reverse engineer [SQL Server stored procedures](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#sql-server-stored-procedures-preview) (early preview)
 * Reverse engineering of an Oracle database (preview)
-
 * Reverse Engineering with EF Core 5 preview 7 (limited features and providers)
 * DGML diagram and other model features for EF Core 5 preview 7
-
 * Use data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
