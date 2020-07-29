@@ -75,9 +75,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ### SQL Server stored procedures (preview)
 
-You can try scaffolding of SQL Server stored procedures (in the latest daily build) by adding this line to efpt.config.json:
-
-`"UseStoredProcsPreview": true,`
+You can try scaffolding of SQL Server stored procedures (in the latest daily build), by choosing the UI option for that - "Generated stored procedure mappings (preview)".
 
 Sample usage:
 
