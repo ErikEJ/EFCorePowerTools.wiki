@@ -21,7 +21,7 @@
 * Prevent crash with view referring to view (in .dacpac)
 * Comments came after data annotations, not before
 * Type of files to generate was not properly persisted
-* Modelling was sometimes broken (warn: entries)
+* Modelling was sometimes broken - "Invalid characters in path" (warn: entries)
 
 **Improvements**
 
