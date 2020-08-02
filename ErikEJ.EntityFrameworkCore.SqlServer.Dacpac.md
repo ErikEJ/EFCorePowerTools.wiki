@@ -8,5 +8,5 @@ Use the -t parameter(s) to specify individual tables in this format: [dbo].[MyTa
 
 ## Known issues
 
-If you would like to scaffold a seperate schema with Data Annotations, use the [workaround desscribed here](https://github.com/ErikEJ/EFCorePowerTools/issues/435#issuecomment-666305362)
+If you would like to scaffold a seperate schema with Data Annotations, use the [workaround described here](https://github.com/ErikEJ/EFCorePowerTools/issues/435#issuecomment-666305362)
 
