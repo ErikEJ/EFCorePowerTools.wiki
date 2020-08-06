@@ -11,7 +11,7 @@
 * Use data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
-* Removed EF Core 2 reverse engineer (**BREAKING**)
+* Removed EF Core 2 reverse engineer (**BREAKING**) - you can download an older version that supports 2.2 [from here](https://ci.appveyor.com/api/buildjobs/mk0al1ento1i0at6/artifacts/EFCorePowerTools.vsix)
 
 **Bugs**
 
