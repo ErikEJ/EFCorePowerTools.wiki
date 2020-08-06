@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.4.140 (August 6, 2020)
+
 **New features**
 
 * Reverse engineer [SQL Server stored procedures](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#sql-server-stored-procedures-preview) (early preview)
