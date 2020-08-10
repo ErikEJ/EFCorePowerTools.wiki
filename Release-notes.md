@@ -2,6 +2,16 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* EF Core 5 Migrations tool works now
+
+
+**Bugs**
+
+* Made result parsing more robust
+
+
 # 2.4.140 (August 6, 2020)
 
 **New features**
