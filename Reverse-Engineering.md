@@ -1,6 +1,6 @@
 ## Requirements
 
-**Latest version of EF Core Power Tools requires the .NET Core 3.1 x86 SDK or runtime to be installed!**
+**Latest version of EF Core Power Tools require the [.NET Core 3.1 x86 SDK](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) or runtime to be installed!**
 
 ## Generate POCO classes, derived DbContext and mapping for an existing database
 
