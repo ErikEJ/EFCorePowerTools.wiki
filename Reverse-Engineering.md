@@ -1,3 +1,7 @@
+## Requirements
+
+**Latest version of EF Core Power Tools requires the .NET Core 3.1 x86 SDK or runtime to be installed!**
+
 ## Generate POCO classes, derived DbContext and mapping for an existing database
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
