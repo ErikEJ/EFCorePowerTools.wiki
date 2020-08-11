@@ -2,17 +2,17 @@
 
 # vNext (Daily build)
 
+# 2.4.155 (August 11, 2020)
+
 **New features**
 
 * EF Core 5 Migrations tool works now
-
 
 **Bugs**
 
 * Made result parsing more robust
 * Fix for double quotes in connection string
 * Reverse enginner runner changed to use .NET Core 3.1 x64 (was using .NET Core 3.1 x86)
-
 
 # 2.4.140 (August 6, 2020)
 
