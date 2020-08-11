@@ -10,6 +10,7 @@
 **Bugs**
 
 * Made result parsing more robust
+* Fix for double quotes in connection string
 
 
 # 2.4.140 (August 6, 2020)
