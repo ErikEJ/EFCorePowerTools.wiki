@@ -11,6 +11,7 @@
 
 * Made result parsing more robust
 * Fix for double quotes in connection string
+* Reverse enginner runner changed to use .NET Core 3.1 x64 (was using .NET Core 3.1 x86)
 
 
 # 2.4.140 (August 6, 2020)
