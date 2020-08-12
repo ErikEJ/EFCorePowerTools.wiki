@@ -17,6 +17,7 @@ Since the tool needs to load the compiled .dll based on your project and instant
 - The model inspection tool (an external process launched by Visual Studio) can be [blocked by a virus scanner or similar](https://github.com/ErikEJ/EFCorePowerTools/issues/363)
 - The model inspection tool requires a compatible .NET Core runtime to be installed.
 - Your DbContext must be configured with a specific provider, or you will get this [error](https://github.com/ErikEJ/EFCorePowerTools/issues/431): No database provider has been configured for this DbContext.
+- Depending on your project structure and Nuget dependencies, the model inspection tool may not be able to find all required dependenices. For a potential workaround, see [this issue](https://github.com/ErikEJ/EFCorePowerTools/issues/451). This is something I [plan to improve.](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/EFCorePowerTools/Handlers/ProcessLauncher.cs#L104).
 
 ## Working with .NET Standard 2.0 libraries
 
