@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.4.155 (August 11, 2020)
+# 2.4.157 (August 12, 2020)
 
 **New features**
 
@@ -12,7 +12,7 @@
 
 * Made result parsing more robust
 * Fix for double quotes in connection string
-* Reverse enginner runner changed to use .NET Core 3.1 x64 (was using .NET Core 3.1 x86)
+* Reverse engineer runner changed to use .NET Core 3.1 x64 (was using .NET Core 3.1 x86)
 
 # 2.4.140 (August 6, 2020)
 
