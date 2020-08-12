@@ -8,6 +8,13 @@ Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect
 
 Allows you to view the SQL CREATE script in order to create the current DbContext Model.
 
+## Challenges
+
+Since the tool needs to load the compiled .dll based on your project, there can be a number of challenges preventing/blocking this:
+
+- You must be able to build the prooject 😄 
+- The model inspection tool (an external process launched by Visual Studio) can be [blocked by a virus scanner](https://github.com/ErikEJ/EFCorePowerTools/issues/363)
+
 ## Working with .NET Standard 2.0 libraries
 
 You cannot use the two features above with .NET Standard 2.0 libraries, as this project type does not produce any executable build output. 
