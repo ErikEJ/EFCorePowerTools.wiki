@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Generate stored procedures with no return value
+
+
 # 2.4.157 (August 12, 2020)
 
 **New features**
