@@ -6,6 +6,9 @@
 
 * Generate stored procedures with no return value
 
+**Bug fixes**
+
+* Support multi line table and column comments
 
 # 2.4.157 (August 12, 2020)
 
@@ -13,7 +16,7 @@
 
 * EF Core 5 Migrations tool works now
 
-**Bugs**
+**Bug fixes**
 
 * Made result parsing more robust
 * Fix for double quotes in connection string
@@ -33,7 +36,7 @@
 * Removed EF Core 2 reverse engineer (**BREAKING**) - you can download an older version that supports 2.2 [from here](https://ci.appveyor.com/api/buildjobs/78nan5d4o3k6q772/artifacts/EFCorePowerTools.vsix)
 * Updated Handlebars library and templates (**BREAKING**) - see [workaround here](https://github.com/ErikEJ/EFCorePowerTools/issues/450)
 
-**Bugs**
+**Bug fixes**
 
 * Removed duplicate namespace in generated DbContext
 * Fix DGML generation bug with EF Core 3.x (Collections shown as References)
