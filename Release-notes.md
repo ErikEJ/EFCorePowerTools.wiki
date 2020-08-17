@@ -5,6 +5,7 @@
 **New features**
 
 * Generate stored procedures with no return value
+* Support DbTranscaction with generated stored procedures
 
 **Bug fixes**
 
