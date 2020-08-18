@@ -10,6 +10,7 @@
 **Bug fixes**
 
 * Support multi line table and column comments
+* Fix NRE with Handlebars
 
 # 2.4.157 (August 12, 2020)
 
