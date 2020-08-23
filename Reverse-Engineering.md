@@ -106,7 +106,7 @@ By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) 
 
 `"UseLegacyPluralizer": true,`
 
-### SQL Server and Postgres spatial types
+### SQL Server and PostgreSQL spatial types
 
 You can enable support for spatial type mapping, by adding this line to efpt.config.json:
 
@@ -114,7 +114,7 @@ You can enable support for spatial type mapping, by adding this line to efpt.con
 
 [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 
-### NodaTime Instant types (Postgres)
+### NodaTime Instant types (PostgreSQL)
 
 You can enable support for NodaTime type mapping, by adding this line to efpt.config.json:
 
