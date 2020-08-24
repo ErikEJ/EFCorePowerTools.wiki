@@ -4,8 +4,10 @@
 
 **New features**
 
+* Add the ability to filter the table list by schema names
 * Generate stored procedures with no return value
 * Support DbTranscaction with generated stored procedures
+* Enable stored procedure mapping with EF Core 5
 
 **Bug fixes**
 
