@@ -19,6 +19,7 @@ Since the tool needs to load the compiled .dll based on your project and instant
 - Your DbContext must be configured with a specific provider, or you will get this [error](https://github.com/ErikEJ/EFCorePowerTools/issues/431): No database provider has been configured for this DbContext.
 - Your DbContext must have a [parameterless constructor](https://github.com/ErikEJ/EFCorePowerTools/issues/343) (or make other designtime helpers available)
 - Depending on your project structure and Nuget dependencies, the model inspection tool may not be able to find all required dependenices. For a potential workaround, see [this issue](https://github.com/ErikEJ/EFCorePowerTools/issues/451). This is something I [plan to improve.](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/EFCorePowerTools/Handlers/ProcessLauncher.cs#L104).
+- If you cannot view the model graph, follow the advice [here](https://stackoverflow.com/questions/43405698/directed-graph-markup-language-no-longer-recognized-with-visual-studio-2017) to install the viewer.
 
 ## Working with .NET Standard 2.0 libraries
 
