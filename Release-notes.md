@@ -5,7 +5,8 @@
 **New features**
 
 * Add the ability to filter the table list by schema names
-* Generate stored procedures with no return value
+* Generate stored procedure mappings with no return value
+* Generate stored procedure mappings with 'table type' parameters
 * Support DbTranscaction with generated stored procedures
 * Enable stored procedure mapping with EF Core 5
 
@@ -13,6 +14,7 @@
 
 * Support multi line table and column comments
 * Fix NRE with Handlebars
+* Fix DGML parsing issue (Annotations)
 
 # 2.4.157 (August 12, 2020)
 
