@@ -174,4 +174,7 @@ and
   }
 ]
 ```
+
+For an example of dealing with duplicate table names in different schemas, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/488#issuecomment-685447772)
+
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
