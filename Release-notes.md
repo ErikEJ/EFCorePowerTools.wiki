@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.4.182 (September 5, 2020)
+
 **New features**
 
 * Add the ability to filter the table list by schema names
