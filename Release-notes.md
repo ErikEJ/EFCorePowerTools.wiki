@@ -9,6 +9,7 @@
 * Generate stored procedure mappings with 'table type' parameters
 * Support DbTranscaction with generated stored procedures
 * Enable stored procedure mapping with EF Core 5
+* Pick a .dacpac file from anywhere on the system
 
 **Bug fixes**
 
