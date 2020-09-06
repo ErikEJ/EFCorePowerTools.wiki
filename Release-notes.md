@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Update to EF Core 5 preview 8
+
 # 2.4.182 (September 5, 2020)
 
 **New features**
