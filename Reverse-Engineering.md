@@ -68,6 +68,8 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Customize code using Handlebars templates
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
+* Split DbContext into IEntityConfiguration classes (preview)
+* Map SQL Server stored procedures (preview)
 
 Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
@@ -79,7 +81,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ### SQL Server stored procedures (preview)
 
-You can try scaffolding of SQL Server stored procedures (in the latest daily build), by choosing the UI option for that - "Generated stored procedure mappings (preview)".
+You can try mapping of SQL Server stored procedures, by choosing the UI option for that - "Generated stored procedure mappings (preview)".
 
 Sample usage:
 
