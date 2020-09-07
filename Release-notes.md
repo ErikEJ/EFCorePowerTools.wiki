@@ -5,6 +5,7 @@
 **New features**
 
 * Update to EF Core 5 preview 8
+* List of .dacpac files now includes linked files outside of the solution folder
 
 # 2.4.182 (September 5, 2020)
 
