@@ -6,6 +6,8 @@
 
 * Update to EF Core 5 preview 8
 * List of .dacpac files now includes linked files outside of the solution folder
+* Using faster query to get SQL Server metadata to avoid timeouts (with many indexes)
+* Update to Oracle 3.1 RTM provider
 
 # 2.4.182 (September 5, 2020)
 
