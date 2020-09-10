@@ -8,6 +8,7 @@
 * List of .dacpac files now includes linked files outside of the solution folder
 * Using faster query to get SQL Server metadata to avoid timeouts (with many indexes)
 * Update to Oracle 3.1 RTM provider
+* Custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979)
 
 # 2.4.182 (September 5, 2020)
 
