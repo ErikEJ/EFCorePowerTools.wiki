@@ -10,6 +10,10 @@
 * Update to Oracle 3.1 RTM provider
 * Custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979)
 
+**Bug fixes**
+
+* Support same named stored procedure in different schemas
+
 # 2.4.182 (September 5, 2020)
 
 **New features**
