@@ -4,6 +4,7 @@
 
 **New features**
 
+* New "Advanced Options" dialog to expose previously hidden options - thanks to https://github.com/ProH4Ck 
 * List of .dacpac files now includes linked files outside of the solution folder - thanks to https://github.com/lesowin370
 * Using faster query to get SQL Server metadata to avoid timeouts (with many indexes) - thanks to https://github.com/svengeance
 * Custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) - thanks to https://github.com/evandromendonca 
