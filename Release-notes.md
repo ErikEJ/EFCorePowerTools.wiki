@@ -14,6 +14,7 @@
 **Bug fixes**
 
 * Support same named stored procedure in different schemas
+* Fix exception when pressing Cancel in .dacpac file picker
 
 # 2.4.182 (September 5, 2020)
 
