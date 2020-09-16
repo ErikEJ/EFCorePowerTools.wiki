@@ -15,6 +15,7 @@
 
 * Support same named stored procedure in different schemas
 * Fix exception when pressing Cancel in .dacpac file picker
+* Revert adding included columns in indexes with .dacpac reverse engineering 
 
 # 2.4.182 (September 5, 2020)
 
