@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.4.212 (September 17, 2020)
+
 **New features**
 
 * New "Advanced Options" dialog to expose previously hidden options - thanks to https://github.com/ProH4Ck 
