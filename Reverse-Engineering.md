@@ -68,8 +68,14 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Customize code using Handlebars templates
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
+
+**Advanced options** 
+
 * Split DbContext into IEntityConfiguration classes (preview)
 * Map SQL Server stored procedures (preview)
+* Use EF6 Pluralizer
+* Map spatial types
+* Map Noda Time types
 
 Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering.
 
@@ -104,23 +110,17 @@ using (var db = new NorthwindContext())
 
 ### Pluralization
 
-By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer by adding this line to efpt.config.json:
-
-`"UseLegacyPluralizer": true,`
+By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer (Advanced Options)
 
 ### SQL Server and PostgreSQL spatial types
 
-You can enable support for spatial type mapping, by adding this line to efpt.config.json:
-
-`"UseSpatial": true,`
+You can enable support for spatial type mapping (Advanced Options)
 
 [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 
 ### NodaTime Instant types (PostgreSQL)
 
-You can enable support for NodaTime type mapping, by adding this line to efpt.config.json:
-
-`"UseNodaTime": true,`
+You can enable support for NodaTime type mapping (Advanced Options)
 
 [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 
@@ -181,4 +181,4 @@ For an example of dealing with duplicate table names in different schemas, see [
 
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
 
-In the latest daily build, you can do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979)
+You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979)
