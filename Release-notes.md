@@ -2,6 +2,13 @@
 
 # vNext (Daily build)
 
+# 2.4.213 (September 18, 2020)
+
+**Bug fixes**
+
+* Linked .dacpac files search was brittle
+* Re-enable modelling with non-executable projects (broken in build 2.1.140)
+
 # 2.4.212 (September 17, 2020)
 
 **New features**
