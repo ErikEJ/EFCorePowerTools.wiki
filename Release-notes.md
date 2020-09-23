@@ -2,6 +2,13 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Support for mapping spatial types with MySql 
+
+**Bug fixes**
+
+
 # 2.4.217 (September 18, 2020)
 
 **Bug fixes**
