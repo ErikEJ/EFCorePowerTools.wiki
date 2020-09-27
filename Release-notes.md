@@ -4,10 +4,12 @@
 
 **New features**
 
-* Support for mapping spatial types with MySql 
+* Support for mapping spatial types with MySql
 
 **Bug fixes**
 
+* Only pluralize with EF Core 5 when configured to do so
+* Support multiple DbContext folders with stored procedure mapping in same project
 
 # 2.4.217 (September 18, 2020)
 
