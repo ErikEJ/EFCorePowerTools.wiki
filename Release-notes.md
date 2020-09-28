@@ -4,6 +4,7 @@
 
 **New features**
 
+* Added ability to have multiple efpt.config.json files in same project root, must follow "efpt.*.config.json" naming pattern.
 * Support for mapping spatial types with MySql
 
 **Bug fixes**
