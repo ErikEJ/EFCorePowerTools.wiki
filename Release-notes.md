@@ -6,6 +6,8 @@
 
 * Added ability to have multiple efpt.config.json files in same project root, must follow "efpt.*.config.json" naming pattern.
 * Support for mapping spatial types with MySql
+* Support for .NET 5.0 project with model inspection
+* Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
 
 **Bug fixes**
 
