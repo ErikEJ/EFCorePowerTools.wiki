@@ -11,6 +11,7 @@
 * Make DMLG viewer a required component during setup
 * Display stored procedure scaffolding errors
 * Support scaffolding of tables with blank column name
+* Enable pluralization together with UseDatabaseName (EF Core 5 only)
 
 **Bug fixes**
 
