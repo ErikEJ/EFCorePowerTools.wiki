@@ -8,7 +8,7 @@
 * Support for mapping spatial types with MySql
 * Support for .NET 5.0 project with model inspection
 * Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
-* Make DMLG viewer a required component during setup
+* Make DGML viewer a required component during setup
 * Display stored procedure scaffolding errors
 * Support scaffolding of tables with blank column name
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
