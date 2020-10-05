@@ -8,9 +8,14 @@
 * Support for mapping spatial types with MySql
 * Support for .NET 5.0 project with model inspection
 * Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
+* Make DMLG viewer a required component during setup
+* Display stored procedure scaffolding errors
+* Support scaffolding of tables with blank column name
 
 **Bug fixes**
 
+* Fix stored procedure scaffolding of long varchar columns
+* Only scaffold scale and precision of stored procedure parameters when required
 * Only pluralize with EF Core 5 when configured to do so
 * Support multiple DbContext folders with stored procedure mapping in same project
 
