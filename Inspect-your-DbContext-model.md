@@ -18,7 +18,6 @@ Since the tool needs to load the compiled .dll based on your project and instant
 - The model inspection tool requires a compatible .NET Core runtime to be installed.
 - Your DbContext must be configured with a specific provider, or you will get this [error](https://github.com/ErikEJ/EFCorePowerTools/issues/431): No database provider has been configured for this DbContext.
 - Your DbContext must have a [parameterless constructor](https://github.com/ErikEJ/EFCorePowerTools/issues/343) (or make other designtime helpers available)
-- Depending on your project structure and Nuget dependencies, the model inspection tool may not be able to find all required dependenices. For a potential workaround, see [this issue](https://github.com/ErikEJ/EFCorePowerTools/issues/451). This is something I [plan to improve.](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/EFCorePowerTools/Handlers/ProcessLauncher.cs#L104).
 - If you cannot view the model graph, follow the advice [here](https://stackoverflow.com/questions/43405698/directed-graph-markup-language-no-longer-recognized-with-visual-studio-2017) to install the viewer.
 
 ## Working with .NET Standard 2.0 libraries
@@ -26,9 +25,9 @@ Since the tool needs to load the compiled .dll based on your project and instant
 You cannot use the two features above with .NET Standard 2.0 libraries, as this project type does not produce any executable build output. 
 
 The following workarounds are available:
-- Target .NET Core 2.0 also:
+- Target .NET Core 3.1 also:
     
-`    <TargetFrameworks>netcoreapp2.0;netstandard2.0</TargetFrameworks>`
+`    <TargetFrameworks>netcoreapp3.1;netstandard2.0</TargetFrameworks>`
 
 (Notice the added "s"!) - TargetFramework**s**
 
