@@ -1,6 +1,8 @@
 # Requirements
 
-**Reverse engineering requires the [.NET Core 3.1 x64 SDK](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) or runtime to be installed!**
+Reverse engineering requires the [.NET Core 3.1 x64 SDK](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) or runtime to be installed!
+
+I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
 # Generate POCO classes, derived DbContext and mapping for an existing database
 
