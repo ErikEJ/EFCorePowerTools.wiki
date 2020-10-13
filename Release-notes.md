@@ -12,6 +12,7 @@
 * Display stored procedure scaffolding errors
 * Support scaffolding of tables with blank column name
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
+* Update to EF Core 5.0 RC 2
 
 **Bug fixes**
 
@@ -35,7 +36,7 @@
 * List of .dacpac files now includes linked files outside of the solution folder - thanks to https://github.com/lesowin370
 * Using faster query to get SQL Server metadata to avoid timeouts (with many indexes) - thanks to https://github.com/svengeance
 * Custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) - thanks to https://github.com/evandromendonca 
-* Update to EF Core 5 RC 1
+* Update to EF Core 5.0 RC 1
 * Update to Oracle 3.1 RTM provider
 
 **Bug fixes**
