@@ -17,7 +17,8 @@
 **Bug fixes**
 
 * Fix stored procedure scaffolding of long varchar columns
-* Only scaffold scale and precision of stored procedure parameters when required
+* Fix missing support for null values with stored procedure calls
+* Only scaffold size, scale and precision of stored procedure parameters when required
 * Only pluralize with EF Core 5 when configured to do so
 * Support multiple DbContext folders with stored procedure mapping in same project
 
