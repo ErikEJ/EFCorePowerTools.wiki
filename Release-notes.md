@@ -10,6 +10,8 @@
 * Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
 * Make DGML viewer a required component during setup
 * Display stored procedure scaffolding errors
+* Support stored procedure scaffolding of stored procedure return value
+* Only scaffold size, scale and precision of stored procedure parameters when required
 * Support scaffolding of tables with blank column name
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
 * Update to EF Core 5.0 RC 2
@@ -19,8 +21,7 @@
 * Fix stored procedure scaffolding of long varchar columns
 * Fix missing support for null values with stored procedure calls
 * Fix proper support for output parameters and stored procedure with no result, but with output parameters
-* Only scaffold size, scale and precision of stored procedure parameters when required
-* Support multiple DbContext folders with stored procedure mapping in same project
+* Enable multiple DbContext folders with stored procedure mapping in same project
 * Only pluralize with EF Core 5 when configured to do so
 
 # 2.4.217 (September 18, 2020)
