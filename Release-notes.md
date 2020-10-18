@@ -8,6 +8,7 @@
 * Support for mapping spatial types with MySql
 * Support for .NET 5.0 project with model inspection
 * Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
+* Warn if using reverse engineering against a SQL Server 2008 database
 * Make DGML viewer a required component during setup
 * Display stored procedure scaffolding errors
 * Support stored procedure scaffolding of stored procedure return value
