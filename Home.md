@@ -10,9 +10,9 @@ EF Core versions supported by the Migrations and Modeling features:
 - For .NET Core projects: 2.1 and later (use .NET Core 3.1 with EF Core 3.x)
 - For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.6
 
-## Demos
+## Demo
 
-[![Demo at EF Core Community Standup](https://img.youtube.com/vi/OWuP_qOYwsk/1.jpg)](https://www.youtube.com/watch?v=OWuP_qOYwsk "Demo")
+[![Demo at EF Core Community Standup](https://img.youtube.com/vi/OWuP_qOYwsk/0.jpg)](https://www.youtube.com/watch?v=OWuP_qOYwsk "Demo")
 
 [Older demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
