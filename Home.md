@@ -1,6 +1,6 @@
 Useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
 
-## Features 
+## Features
 
 * [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) of SQL Server 2012 or later, Azure SQL DB, PostgreSQL, MySQL, SQLite, Oracle and SQL Server Compact databases, and SQL Server Database projects (.dacpac files)
 * [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
@@ -9,8 +9,6 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 EF Core versions supported by the Migrations and Modeling features:
 - For .NET Core projects: 2.1 and later (use .NET Core 3.1 with EF Core 3.x)
 - For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.6
-
-If you cannot view the model graph, follow the advice [here](https://stackoverflow.com/questions/43405698/directed-graph-markup-language-no-longer-recognized-with-visual-studio-2017) to install the viewer.
 
 ## Demos
 
