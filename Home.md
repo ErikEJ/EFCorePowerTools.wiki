@@ -16,13 +16,4 @@ EF Core versions supported by the Migrations and Modeling features:
 
 [Older demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
-## Downloads
-
-[Download from Visual Studio MarketPlace](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
-
-[Download latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
-
-Ensure you always have the latest daily build (if you are brave) by installing [this extension](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.VSIXGallery-nightlybuilds)
-
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng0.png)
-
