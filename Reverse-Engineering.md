@@ -79,7 +79,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 
-Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering. 
+Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering. 
 
 ### Saving options and running the second time
 
