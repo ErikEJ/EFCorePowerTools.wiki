@@ -75,9 +75,9 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 
 * Split DbContext into IEntityConfiguration classes (preview)
 * Map SQL Server stored procedures (preview)
-* Use EF6 Pluralizer
-* Map spatial types
-* Map Noda Time types
+* Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
+* Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
+* Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 
 Click OK, and C# code with the desired options will be generated in the current project. In addition, a file name efpt.reveng.config.json will be added to the project - this will allow the tool to load the same settings next time you run reverse engineering. 
 
@@ -93,7 +93,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ### SQL Server stored procedures (preview)
 
-You can try mapping of SQL Server stored procedures, by choosing the UI option for that - "Generated stored procedure mappings (preview)".
+You can try mapping of SQL Server stored procedures, by using the Advanced option "Generated stored procedure mappings (preview)".
 
 Sample usage:
 
@@ -113,22 +113,6 @@ using (var db = new NorthwindContext())
             Console.WriteLine(customer.CustomerId);
 }
 ```
-
-### Pluralization
-
-By default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization. You can optionally switch to use the EF6 pluralizer (Advanced Options)
-
-### SQL Server, PostgreSQL and MySQL spatial types
-
-You can enable support for spatial type mapping (Advanced Options)
-
-[More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
-
-### NodaTime Instant types (PostgreSQL)
-
-You can enable support for NodaTime type mapping (Advanced Options)
-
-[More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 
 ### Customize code using Handlebars
 
