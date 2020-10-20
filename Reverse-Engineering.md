@@ -133,7 +133,7 @@ In order to add support for Lazy Loading to the generated code, modify Propertie
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
 
-### Custom renaming with epft.renaming.json
+### Custom renaming with efpt.renaming.json
 
 To customize names of DbSets and entities/properties, you can place include file named **efpt.renaming.json** at the root of your project.
 
