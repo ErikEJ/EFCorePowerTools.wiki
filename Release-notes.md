@@ -4,17 +4,18 @@
 
 **New features**
 
-* Added ability to have multiple efpt.config.json files in same project root, must follow "efpt.*.config.json" naming pattern.
+* Added ability to have multiple efpt.config.json files in same project root, must follow "efpt.*.config.json" naming pattern
+* Stored procedures can now be picked from the Table list dialog and selection is persisted in efpt.config.json
+* Make DGML viewer a required component during setup
 * Support for mapping spatial types with MySql
-* Support for .NET 5.0 project with model inspection
 * Warn if SQL Server user has no 'VIEW DEFINITION' rights when reverse engineering
 * Warn if using reverse engineering against a SQL Server 2008 database
-* Make DGML viewer a required component during setup
 * Display stored procedure scaffolding errors
 * Support stored procedure scaffolding of stored procedure return value
 * Only scaffold size, scale and precision of stored procedure parameters when required
 * Support scaffolding of tables with blank column name
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
+* Support for .NET 5.0 project with model inspection
 * Add support for Handlebars with EF Core 5.0 RC2
 * Update to EF Core 5.0 RC2
 
