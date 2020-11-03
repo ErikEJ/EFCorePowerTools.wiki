@@ -13,6 +13,7 @@
 * Display stored procedure scaffolding errors
 * Support stored procedure scaffolding of stored procedure return value
 * Support stored procedure scaffolding of stored procedures where no result set shape can be obtained
+* Support invalid column names in result set from stored procedures
 * Only scaffold size, scale and precision of stored procedure parameters when required
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
 * Support for .NET 5.0 project with model inspection
