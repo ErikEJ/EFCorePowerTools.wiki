@@ -27,6 +27,7 @@
 * Fix proper support for output parameters and for stored procedures with no result, but with output parameters
 * Enable multiple DbContext folders with stored procedure mapping in same project
 * Only pluralize with EF Core 5 when configured to do so
+* Fix bad endcoding of special characters on systems not using codepage 65001
 
 # 2.4.217 (September 18, 2020)
 
