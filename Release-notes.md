@@ -17,8 +17,8 @@
 * Only scaffold size, scale and precision of stored procedure parameters when required
 * Enable pluralization together with UseDatabaseName (EF Core 5 only)
 * Support for .NET 5.0 project with model inspection
-* Add support for Handlebars with EF Core 5.0
-* Update to EF Core 5.0 RTM
+* Add support for Handlebars with EF Core 5
+* Update to EF Core 5 RTM
 
 **Bug fixes**
 
