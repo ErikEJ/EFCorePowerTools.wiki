@@ -4,6 +4,7 @@
 
 **New features**
 
+* Update to EF Core 5 RTM
 * Added ability to have multiple efpt.config.json files in same project root, must follow "efpt.*.config.json" naming pattern
 * Stored procedures can now be picked from the Table list dialog and selection is persisted in efpt.config.json
 * Make DGML viewer a required component during setup
@@ -15,10 +16,9 @@
 * Support stored procedure scaffolding of stored procedures where no result set shape can be obtained
 * Support invalid column names in result set from stored procedures
 * Only scaffold size, scale and precision of stored procedure parameters when required
-* Enable pluralization together with UseDatabaseName (EF Core 5 only)
+* Enable pluralization together with UseDatabaseNames (EF Core 5 only)
 * Support for .NET 5.0 project with model inspection
 * Add support for Handlebars with EF Core 5
-* Update to EF Core 5 RTM
 
 **Bug fixes**
 
