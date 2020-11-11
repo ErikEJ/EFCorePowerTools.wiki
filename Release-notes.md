@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.277 (November 11, 2020)
+
 **New features**
 
 * Update to EF Core 5 RTM
