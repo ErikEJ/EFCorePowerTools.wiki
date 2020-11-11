@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+Update to latest MySQL EF Core 3.1 provider to fix #571
+
 # 2.5.277 (November 11, 2020)
 
 **New features**
