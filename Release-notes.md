@@ -4,6 +4,7 @@
 
 **New features**
 
+* Added MySQL alpha provider to EF Core 5 reverse engineer tool
 * Update to latest MySQL EF Core 3.1 provider to fix #571
 
 # 2.5.277 (November 11, 2020)
