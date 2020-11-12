@@ -74,7 +74,6 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 **Advanced options** 
 
 * Split DbContext into IEntityConfiguration classes (preview)
-* Map SQL Server stored procedures (preview)
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
@@ -93,9 +92,9 @@ All the generated code files are generated a partial classes, which will allow y
 
 ### SQL Server stored procedures (preview)
 
-You can try mapping of SQL Server stored procedures, by using the Advanced option "Generated stored procedure mappings (preview)".
+You can try mapping of SQL Server stored procedures, by selecting them from the list of objects to scaffold. Please notice that getting stored procedures listed requires a live SQL Server / Azure SQL database.
 
-Sample usage:
+Sample usage of the generated code:
 
 ```csharp
 using (var db = new NorthwindContext())
