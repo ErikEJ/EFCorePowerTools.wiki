@@ -73,6 +73,8 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 
 **Advanced options** 
 
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
+
 * Split DbContext into IEntityConfiguration classes (preview)
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
