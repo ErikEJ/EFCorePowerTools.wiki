@@ -8,6 +8,10 @@
 * Update to latest MySQL EF Core 3.1 provider to fix #571
 * Make EF Core 5 reverse engineering the default
 
+**Bug fixes**
+
+* Add password prompt back that was lost during a refactor #578
+
 # 2.5.277 (November 11, 2020)
 
 **New features**
