@@ -5,7 +5,7 @@
 **New features**
 
 * Added the ability to exclude columns from being scaffolded, thank to https://github.com/sm15455
-  To try the feature, add a list of excluded columns to each table in efpt.config.json:
+  To try the feature, add a list of excluded columns to each table in efpt.config.json (a UI to do this is being worked on)
 
 ````json
       {
