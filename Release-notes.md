@@ -7,14 +7,16 @@
 * Added the ability to exclude columns from being scaffolded, thank to https://github.com/sm15455
   To try the feature, add a list of excluded columns to each table in efpt.config.json:
 
-`      {`
-         `"ExcludedColumns": [`
-            `"Title"`
-         `],`
-         `"HasPrimaryKey": true,`
-         `"Name": "[dbo].[Album]",`
-         `"ObjectType": 0`
-      `},`
+````json
+      {
+         "ExcludedColumns": [
+            "Title"
+         ],
+         "HasPrimaryKey": true,
+         "Name": "[dbo].[Album]",
+         "ObjectType": 0
+      },
+````
 
 * Added MySQL alpha provider to EF Core 5 reverse engineer tool
 * Updated Postgres EF Core 5 provider to RTM version
