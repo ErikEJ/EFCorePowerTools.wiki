@@ -5,6 +5,8 @@
 **New features**
 
 * Added MySQL alpha provider to EF Core 5 reverse engineer tool
+* Updated Postgres EF Core 5 provider to RTM version
+* Updated Handlebars EF Core 5 library to RTM version
 * Update to latest MySQL EF Core 3.1 provider to fix #571
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
