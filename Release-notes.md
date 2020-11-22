@@ -6,14 +6,11 @@
 
 * Added the ability to exclude columns from being scaffolded, thanks to GitHub user [sm15455](https://github.com/sm15455)
 
-  To try the feature, add a list of excluded columns to each table in efpt.config.json (a UI to do this is being worked on)
-
 ````json
       {
          "ExcludedColumns": [
             "Title"
          ],
-         "HasPrimaryKey": true,
          "Name": "[dbo].[Album]",
          "ObjectType": 0
       },
