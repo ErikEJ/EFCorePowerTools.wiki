@@ -4,23 +4,12 @@
 
 **New features**
 
-* Added the ability to exclude columns from being scaffolded, thanks to GitHub user [sm15455](https://github.com/sm15455)
-
-````json
-      {
-         "ExcludedColumns": [
-            "Title"
-         ],
-         "Name": "[dbo].[Album]",
-         "ObjectType": 0
-      },
-````
-
-* Added MySQL alpha provider to EF Core 5 reverse engineer tool
+* Added the ability to exclude columns, thanks to GitHub user [sm15455](https://github.com/sm15455)
+* Added MySQL alpha-2 provider to EF Core 5 reverse engineer tool
 * Updated Postgres EF Core 5 provider to RTM version
 * Updated Handlebars EF Core 5 library to RTM version
-* Update to latest MySQL EF Core 3.1 provider to fix #571
-* Update to use Microsoft.Data.SqlClient 2.1.0 with SQL Server reverse engineering
+* Updated MySQL EF Core 3.1 provider to fix #571
+* Updated Microsoft.Data.SqlClient to 2.1.0 (with SQL Server reverse engineering)
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 
