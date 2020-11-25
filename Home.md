@@ -12,7 +12,7 @@ EF Core versions supported by the Migrations and Modeling features:
 
 ## Demo
 
-[![Demo at EF Core Community Standup](https://img.youtube.com/vi/OWuP_qOYwsk/0.jpg)](https://www.youtube.com/watch?v=OWuP_qOYwsk "Demo")
+[![Demo at .NET Conf 2020](https://img.youtube.com/vi/uph-AGyOd8c/0.jpg)](https://www.youtube.com/watch?v=uph-AGyOd8c "Demo")
 
 [Older demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
 
