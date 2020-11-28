@@ -8,7 +8,7 @@
 * Added the ability to exclude columns, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
-* Warn if unchecking a table or view
+* Warn if unchecking a table or view #583
 
 **Dependency updates**
 
@@ -21,7 +21,7 @@
 **Bug fixes**
 
 * Add password prompt back that was lost during a refactor #578
-* Scaffold correct schema for table type parameters in stored procedures
+* Scaffold correct schema for table type parameters in stored procedures #618
 
 # 2.5.277 (November 11, 2020)
 
