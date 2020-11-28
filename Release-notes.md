@@ -4,18 +4,24 @@
 
 **New features**
 
+* New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Added the ability to exclude columns, thanks to GitHub user [sm15455](https://github.com/sm15455)
+* Make EF Core 5 reverse engineering the default
+* IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
+* Warn if unchecking a table or view
+
+**Dependency updates**
+
 * Added MySQL alpha-2 provider to EF Core 5 reverse engineer tool
 * Updated Postgres EF Core 5 provider to RTM version
 * Updated Handlebars EF Core 5 library to RTM version
 * Updated MySQL EF Core 3.1 provider to fix #571
 * Updated Microsoft.Data.SqlClient to 2.1.0 (with SQL Server reverse engineering)
-* Make EF Core 5 reverse engineering the default
-* IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 
 **Bug fixes**
 
 * Add password prompt back that was lost during a refactor #578
+* Scaffold correct schema for table type parameters in stored procedures
 
 # 2.5.277 (November 11, 2020)
 
