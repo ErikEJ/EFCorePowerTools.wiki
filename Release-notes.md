@@ -9,6 +9,7 @@
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 * Stored procedure calls now accept an optional CancellationToken parameter
+* Always return a stored procedure result class, even when result parameters cannot be determined
 * Warn if unchecking a table or view #583
 
 **Dependency updates**
