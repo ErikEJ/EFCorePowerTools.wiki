@@ -136,7 +136,11 @@ Likewise, you can also customize other aspects of the class, such as imports or 
 
 ### Custom renaming with efpt.renaming.json
 
-To customize names of DbSets and entities/properties, you can place include file named **efpt.renaming.json** at the root of your project.
+To customize names of DbSets and entities/properties, you can place a file named **efpt.renaming.json** at the root of your project.
+
+(This file will be created for you if you use the UI based renaming feature)
+
+You can also have a renaming file per DbContext in a project, if your rename the file following the convention [described here](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#saving-options-and-running-the-second-time).
 
 The following `efpt.renaming.json` sample file will generate these names in the model:
 
