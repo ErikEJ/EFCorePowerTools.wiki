@@ -194,7 +194,7 @@ If you have multiple DbContexts in the same project, the tool supports multiple 
 
 You can also have a renaming file (`efpt.renaming.json`) per DbContext in a project, if your rename the file following the same convention.
 
-Once you have multiple `efpt.*.config.json` files in your project, you will be prompted to select the file you want to use when you start the reverse engineer process:
+Once you have multiple `efpt.*.config.json` files in your project, you will be prompted to select the file you want to use when you start the reverse engineer process.
 
 
 
