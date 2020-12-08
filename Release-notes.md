@@ -4,6 +4,8 @@
 
 **New features**
 
+![Rename](https://user-images.githubusercontent.com/4169187/101457996-88bc6f80-3936-11eb-92fe-680c797d27f7.png)
+
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Added the ability to exclude columns via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Added the ability to rename columns and tables via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
