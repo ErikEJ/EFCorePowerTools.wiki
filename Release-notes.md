@@ -4,7 +4,6 @@
 
 **New features**
 
-![Rename](https://user-images.githubusercontent.com/4169187/101457996-88bc6f80-3936-11eb-92fe-680c797d27f7.png)
 
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Added the ability to exclude columns via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
@@ -15,8 +14,11 @@
 * Always return a stored procedure result class, even when result parameters cannot be determined, thanks to GitHub user [tiomny](https://github.com/tiomny)
 * Warn if unchecking a table or view #583
 
+![Rename](https://user-images.githubusercontent.com/4169187/101457996-88bc6f80-3936-11eb-92fe-680c797d27f7.png)
+
 **Dependency updates**
 
+* Update EF Core 5 reverse engineering tool to EF Core 5.0.1
 * Added MySQL alpha-2 provider to EF Core 5 reverse engineer tool
 * Updated Postgres EF Core 5 provider to RTM version
 * Updated Handlebars EF Core 5 library to RTM version
