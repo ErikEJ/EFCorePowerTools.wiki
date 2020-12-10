@@ -7,7 +7,7 @@
 
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Added the ability to exclude columns via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
-* Added the ability to rename columns and tables via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
+* Added the ability to rename columns and tables via the UI (with F2 key), thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 * Stored procedure calls now accept an optional CancellationToken parameter, thanks to GitHub user [tiomny](https://github.com/tiomny)
