@@ -15,8 +15,6 @@
 * Warn if unchecking a table or view #583
 
 ![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
-![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
-![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
 **Dependency updates**
 
