@@ -46,7 +46,11 @@ You can add code like this to in a Unit Test or similar to create the diagram:
     {
         var path = Path.GetTempFileName() + ".dgml";
         File.WriteAllText(path, myContext.AsDgml(), Encoding.UTF8);
-        Process.Start(path);
+        var startInfo = new ProcessStartInfo(path)
+        {
+            UseShellExecute = true,
+        };
+        Process.Start(startInfo);
     }
 ````
 
