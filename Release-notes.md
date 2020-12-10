@@ -14,7 +14,9 @@
 * Always return a stored procedure result class, even when result parameters cannot be determined, thanks to GitHub user [tiomny](https://github.com/tiomny)
 * Warn if unchecking a table or view #583
 
-![Rename](https://user-images.githubusercontent.com/4169187/101457996-88bc6f80-3936-11eb-92fe-680c797d27f7.png)
+![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
+![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
+![image](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
 **Dependency updates**
 
