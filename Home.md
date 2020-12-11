@@ -2,18 +2,18 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 
 ## Features
 
-* [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) of SQL Server 2012 or later, Azure SQL DB, PostgreSQL, MySQL, SQLite, Oracle and SQL Server Compact databases, and SQL Server Database projects (.dacpac files)
+* [Reverse Engineering](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) of SQL Server 2012 or later, Azure SQL DB, PostgreSQL, MySQL, SQLite and Oracle databases, and SQL Server Database projects (.dacpac files)
 * [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
 * [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
 
 EF Core versions supported by the Migrations and Modeling features:
-- For .NET Core projects: 2.1 and later (use .NET Core 3.1 with EF Core 3.x)
-- For .NET Framework projects: 2.1.0, 2.1.4, 2.2.0, 2.2.6
+- For .NET Core projects: 2.2 and later (use .NET Core 3.1 with EF Core 3.x)
+- For .NET Framework projects: 2.2.0, 2.2.6
 
 ## Demo
 
-[![Demo at .NET Conf 2020](https://img.youtube.com/vi/uph-AGyOd8c/0.jpg)](https://www.youtube.com/watch?v=uph-AGyOd8c "Demo")
+Watch a 25 minute demo to get an introduction to the tool:
 
-[Older demo on Channel 9](https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools)
+[![Demo at .NET Conf 2020](https://img.youtube.com/vi/uph-AGyOd8c/0.jpg)](https://www.youtube.com/watch?v=uph-AGyOd8c "Demo")
 
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng0.png)
