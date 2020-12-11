@@ -46,6 +46,8 @@ To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/d
 
 Then you can choose which tables, views and stored procedures to include in your model. If you are adding or removing items, make sure to select **all** the items that you want to be part of your DbContext in this dialog.
 
+You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key.
+
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
 
 In the second dialog, you can choose 
@@ -102,7 +104,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ## SQL Server stored procedures (preview)
 
-You can try mapping of SQL Server stored procedures, by selecting them from the list of objects to scaffold. Please notice that getting stored procedures listed requires a live SQL Server / Azure SQL database.
+The too can map SQL Server stored procedures, by selecting them from the list of objects to scaffold. (.dacpac's are not supported)
 
 Sample usage of the generated code:
 
@@ -148,7 +150,7 @@ To customize names of DbSets and entities/properties, you can place a file named
 
 (This file will be created for you if you use the UI based renaming feature)
 
-You can also have a renaming file per DbContext in a project, if your rename the file following the convention [described here](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#saving-options-and-running-the-second-time).
+You can also have a renaming file per DbContext in a project, if your rename the file following the convention for multiple DbContexts in the same project described below.
 
 The following `efpt.renaming.json` sample file will generate these names in the model:
 
