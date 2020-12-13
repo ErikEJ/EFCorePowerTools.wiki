@@ -10,14 +10,14 @@
 * Make EF Core 5 reverse engineering the default
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 * Stored procedure calls now accept an optional CancellationToken parameter, thanks to GitHub user [tiomny](https://github.com/tiomny)
-* Always return a stored procedure result class, even when result parameters cannot be determined, thanks to GitHub user [tiomny](https://github.com/tiomny)
+* Always return an empty stored procedure result class, even when result parameters cannot be determined, thanks to GitHub user [tiomny](https://github.com/tiomny)
 * Warn if unchecking a table or view #583
 
 **Dependency updates**
 
 * Update EF Core 5 reverse engineering tool to EF Core 5.0.1
 * Added MySQL alpha-2 provider to EF Core 5 reverse engineer tool
-* Updated Postgres EF Core 5 provider to RTM version
+* Updated Postgres EF Core 5 provider to 5.0.1 version
 * Updated Handlebars EF Core 5 library to 5.0.1 version to fix #634 (**BREAKING**) - see [workaround here](https://github.com/ErikEJ/EFCorePowerTools/issues/450)
 * Updated MySQL EF Core 3.1 provider to fix #571
 * Updated Microsoft.Data.SqlClient to 2.1.0 (with SQL Server reverse engineering)
