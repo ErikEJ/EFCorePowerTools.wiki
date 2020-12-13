@@ -25,6 +25,7 @@
 **Bug fixes**
 
 * Add password prompt back that was lost during a refactor #578
+* (n)varchar(MAX) stored procedure parameters were missing the Size parameter
 * Scaffold correct schema for table type parameters in stored procedures #618
 
 # 2.5.277 (November 11, 2020)
