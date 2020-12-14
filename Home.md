@@ -14,6 +14,6 @@ EF Core versions supported by the Migrations and Modeling features:
 
 Watch a 25 minute demo to get an introduction to the tool:
 
-[![Demo at .NET Conf 2020](https://img.youtube.com/vi/uph-AGyOd8c/0.jpg)](https://www.youtube.com/watch?v=uph-AGyOd8c "Demo")
+[![Demo at .NET Conf 2020](https://img.youtube.com/vi/uph-AGyOd8c/0.jpg)](https://youtu.be/uph-AGyOd8c "Demo")
 
 ![pt](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng0.png)
