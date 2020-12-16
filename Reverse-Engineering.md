@@ -104,7 +104,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ## SQL Server stored procedures
 
-The too can map SQL Server stored procedures, by selecting them from the list of objects to scaffold. (support for .dacpac's is currently in preview)
+The tool can map SQL Server stored procedures, by selecting them from the list of objects to scaffold. (support for .dacpac's is currently in preview)
 
 Sample usage of the generated code:
 
