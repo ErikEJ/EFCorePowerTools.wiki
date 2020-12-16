@@ -6,7 +6,7 @@
 
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Exclude columns via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
-* Rename columns and tables via the UI (with F2 key), thanks to GitHub user [sm15455](https://github.com/sm15455)
+* Rename columns and tables/views via the UI (with F2 key), thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Reverse engineer stored procedures from a .dacpac (SQL Server Database project) 
 * Warn if unchecking a table or view #583
 
