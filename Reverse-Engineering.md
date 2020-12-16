@@ -3,7 +3,7 @@
   * [Reverse Engineer - workflow](#reverse-engineer---workflow)
   * [Saving options and running the second time](#saving-options-and-running-the-second-time)
   * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
-  * [SQL Server stored procedures (preview)](#sql-server-stored-procedures-preview)
+  * [SQL Server stored procedures (preview)](#sql-server-stored-procedures)
   * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Custom renaming with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
   * [Using multiple DbContexts in the same project](#using-multiple-dbcontexts-in-the-same-project)
