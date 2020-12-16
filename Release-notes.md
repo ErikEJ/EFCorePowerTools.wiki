@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.406 (December 16, 2020)
+
 **New features**
 
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
