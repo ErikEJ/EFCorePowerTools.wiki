@@ -7,12 +7,12 @@
 * New layout of the dialog to pick tables, views and stored procedures, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Exclude columns via the UI, thanks to GitHub user [sm15455](https://github.com/sm15455)
 * Rename columns and tables/views via the UI (with F2 key), thanks to GitHub user [sm15455](https://github.com/sm15455)
-* Reverse engineer stored procedures from a .dacpac (SQL Server Database project) 
+* Reverse engineer stored procedures from a .dacpac (SQL Server Database project) **PREVIEW**
 * Warn if unchecking a table or view #583
 
 **Improvements**
 
-* Make EF Core 5 reverse engineering the default
+* Make EF Core 5 reverse engineering the default **NOTICE!**
 * IEntityConfiguration files are now placed in a Configurations folder/namespace below the DbContext
 * Stored procedure calls now accept an optional CancellationToken parameter, thanks to GitHub user [tiomny](https://github.com/tiomny)
 * Always return an empty stored procedure result class, even when result parameters cannot be determined, thanks to GitHub user [tiomny](https://github.com/tiomny)
