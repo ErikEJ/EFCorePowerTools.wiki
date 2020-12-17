@@ -2,6 +2,12 @@
 
 # vNext (Daily build)
 
+**New features**
+
+**Improvements**
+
+* Add Telemetry back and update A.I. library
+
 # 2.5.406 (December 16, 2020)
 
 **New features**
