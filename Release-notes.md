@@ -8,6 +8,10 @@
 
 * Add Telemetry back and update A.I. library
 
+**Bug fixes**
+
+* Fix broken .dacpac table/column renaming
+
 # 2.5.406 (December 16, 2020)
 
 **New features**
