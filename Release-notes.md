@@ -6,8 +6,6 @@
 
 * New advanced option to remove default constraint from non-null bit columns
 
-**Improvements**
-
 **Bug fixes**
 
 * Fix broken .dacpac table/column renaming
