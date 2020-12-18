@@ -4,6 +4,8 @@
 
 **New features**
 
+* New advanced option to remove default constraint from non-null bit columns
+
 **Improvements**
 
 * Add Telemetry back and update A.I. library
