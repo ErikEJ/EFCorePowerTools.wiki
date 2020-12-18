@@ -8,8 +8,6 @@
 
 **Improvements**
 
-* Add Telemetry back and update A.I. library
-
 **Bug fixes**
 
 * Fix broken .dacpac table/column renaming
