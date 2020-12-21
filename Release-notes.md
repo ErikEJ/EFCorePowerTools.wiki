@@ -4,7 +4,7 @@
 
 **New features**
 
-* New advanced option to remove default constraint from non-null bit columns
+* New advanced option to remove default constraint from non-null bit columns #160
 
 **Improvements**
 
