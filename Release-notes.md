@@ -8,6 +8,8 @@
 
 **Improvements**
 
+**Dependency updates**
+
 * Removed modelling and migration tool support for .NET Framework and .NET Core 2 projects
 
 **Bug fixes**
