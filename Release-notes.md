@@ -10,6 +10,7 @@
 
 **Dependency updates**
 
+* Updated Microsoft.Data.SqlClient to 2.1.1 (with SQL Server reverse engineering)
 * Removed modelling and migration tool support for .NET Framework and .NET Core 2 projects
 
 **Bug fixes**
