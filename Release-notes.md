@@ -17,6 +17,7 @@
 
 * Fix broken .dacpac table/column renaming
 * Fix broken renaming for tables with no schema
+* Fix broken renaming for columns with same name and new name
 * Return `Task<int>` from stored procedures without result set
 
 # 2.5.406 (December 16, 2020)
