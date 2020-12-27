@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Stored procedure methods names now end with "Async" **BREAKING**
+* Stored procedure method names now end with "Async" **BREAKING**
 
 **Dependency updates**
 
