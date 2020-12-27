@@ -8,10 +8,12 @@
 
 **Improvements**
 
+* Stored procedure methods names now end with "Async" **BREAKING**
+
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 2.1.1 (with SQL Server reverse engineering)
-* Removed modelling and migration tool support for .NET Framework and .NET Core 2 projects
+* Removed modelling and migration tool support for .NET Framework 4.x and .NET Core 2.x projects
 
 **Bug fixes**
 
