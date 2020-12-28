@@ -5,6 +5,7 @@
 **New features**
 
 * New advanced option to remove default constraint from non-null bit columns #160
+* Make IEntityConfiguration classes partial and add partial method #686
 
 **Improvements**
 
