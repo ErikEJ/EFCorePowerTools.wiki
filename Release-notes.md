@@ -9,7 +9,7 @@
 
 **Improvements**
 
-* Stored procedure method names now end with "Async" **BREAKING**
+* Stored procedure method names now end with "Async" **BREAKING** #681
 
 **Dependency updates**
 
@@ -19,9 +19,9 @@
 **Bug fixes**
 
 * Fix broken .dacpac table/column renaming
-* Fix broken renaming for tables with no schema
-* Fix broken renaming for columns with same name and new name
-* Return `Task<int>` from stored procedures without result set
+* Fix broken renaming for tables with no schema #679
+* Fix broken renaming for columns with same name and new name #676
+* Return `Task<int>` from stored procedures without result set #669
 
 # 2.5.406 (December 16, 2020)
 
