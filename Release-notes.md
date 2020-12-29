@@ -18,6 +18,7 @@
 
 **Bug fixes**
 
+* Fix broken support for modelling with EF Core 5 many to many classes #687
 * Fix broken .dacpac table/column renaming
 * Fix broken renaming for tables with no schema #679
 * Fix broken renaming for columns with same name and new name #676
