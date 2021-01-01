@@ -10,6 +10,7 @@
 **Improvements**
 
 * Stored procedure method names now end with "Async" **BREAKING** #681
+* Improved performance of getting stored procedure list
 
 **Dependency updates**
 
