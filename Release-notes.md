@@ -16,6 +16,7 @@
 
 * Updated Microsoft.Data.SqlClient to 2.1.1 (with SQL Server reverse engineering)
 * Removed modelling and migration tool support for .NET Framework 4.x and .NET Core 2.x projects
+* Removed support for Visual Studio 2017
 
 **Bug fixes**
 
