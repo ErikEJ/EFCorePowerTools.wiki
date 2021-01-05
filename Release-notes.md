@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Improved the .NET Core 3.1 runtime check for running the reverse engineering tool
 * Stored procedure method names now end with "Async" **BREAKING** #681
 * Improved performance of getting stored procedure list
 
