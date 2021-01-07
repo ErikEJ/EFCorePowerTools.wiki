@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.454 (January 7, 2021)
+
 **New features**
 
 * New advanced option to remove default constraint from non-null bit columns #160
@@ -16,13 +18,13 @@
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 2.1.1 (with SQL Server reverse engineering)
-* Removed modelling and migration tool support for .NET Framework 4.x and .NET Core 2.x projects
+* Removed modeling and migration tool support for .NET Framework 4.x and .NET Core 2.x projects
 * Removed support for Visual Studio 2017
 
 **Bug fixes**
 
 * Stored procedure scaffolding did not work with SQL Server 2012
-* Fix broken support for modelling with EF Core 5 many to many classes #687
+* Fix broken support for modeling with EF Core 5 many to many classes #687
 * Fix broken .dacpac table/column renaming
 * Fix broken renaming for tables with no schema #679
 * Fix broken renaming for columns with same name and new name #676
