@@ -2,6 +2,16 @@
 
 # vNext (Daily build)
 
+**New features**
+
+**Improvements**
+
+**Dependency updates**
+
+**Bug fixes**
+
+* Fix schema(s) list not read from config if present #709
+
 # 2.5.454 (January 7, 2021)
 
 **New features**
