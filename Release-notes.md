@@ -10,6 +10,8 @@
 
 **Dependency updates**
 
+* Update EF Core 5 reverse engineering tool to EF Core 5.0.2
+
 **Bug fixes**
 
 * Fix schema(s) list not read from config if present #709
