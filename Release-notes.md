@@ -6,6 +6,8 @@
 
 **Improvements**
 
+* Use Startup Project with modelling and migrations tool #707
+
 **Dependency updates**
 
 **Bug fixes**
