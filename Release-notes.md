@@ -4,6 +4,8 @@
 
 **New features**
 
+* Experimental support for nullable reference types, use `"UseNullableReferences"` in efpt.config.json to enable #712
+
 **Improvements**
 
 * Use Startup Project with modelling and migrations tool #707
