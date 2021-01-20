@@ -4,7 +4,7 @@
 
 **New features**
 
-* Experimental support for nullable reference types, use `"UseNullableReferences"` in efpt.config.json to enable #712
+* Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 
 **Improvements**
 
