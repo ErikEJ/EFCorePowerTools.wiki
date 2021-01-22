@@ -17,7 +17,9 @@
 
 **Bug fixes**
 
+* Handle broken data sources gracefully #722
 * Fix schema(s) list not read from config if present #709
+
 
 # 2.5.454 (January 7, 2021)
 
