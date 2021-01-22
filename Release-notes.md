@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
 
 **Dependency updates**
