@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
 
@@ -20,7 +21,6 @@
 
 * Handle broken data sources gracefully #722
 * Fix schema(s) list not read from config if present #709
-
 
 # 2.5.454 (January 7, 2021)
 
