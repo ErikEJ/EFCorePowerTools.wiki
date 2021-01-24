@@ -5,7 +5,7 @@ Follow [the guidelines here](https://github.com/ErikEJ/EFCorePowerTools/wiki/Rev
 
 Then focus on the options highlighted below:
 
-![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/efpoco.png)
+![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/efcpoco.png)
 
 
 ## Advanced Options
