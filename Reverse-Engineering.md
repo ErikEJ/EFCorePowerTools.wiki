@@ -28,6 +28,8 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
+## Choose data source
+
 Connect to SQL Server 2012 or later, Azure SQL DB, SQLite, PostgreSQL, MySQL or Oracle, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
@@ -46,13 +48,17 @@ To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/d
 
 ![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
+## Choose database objects
+
 Then you can choose which tables, views and stored procedures to include in your model. If you are adding or removing items, make sure to select **all** the items that you want to be part of your DbContext in this dialog.
 
 You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key.
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
 
-In the second dialog, you can choose 
+## Choose options
+
+In the options dialog, you can choose 
 
 **DbContext class and namespaces**
 
@@ -83,7 +89,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
 
-**Advanced options** 
+## Choose advanced options
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
