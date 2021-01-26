@@ -4,6 +4,7 @@
 
 **New features**
 
+* Three new advanced options added to Advanced dialog (see below)
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
@@ -13,6 +14,7 @@
 * Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
+* Animate statusbar when getting database schema information #731
 
 **Dependency updates**
 
