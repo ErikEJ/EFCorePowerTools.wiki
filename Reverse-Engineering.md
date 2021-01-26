@@ -47,17 +47,17 @@ To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/down
 
 To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connectiong to the database
 
-![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
-
 ## Choose database objects
+
+![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
 Then you can choose which tables, views and stored procedures to include in your model. If you are adding or removing items, make sure to select **all** the items that you want to be part of your DbContext in this dialog.
 
 You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key.
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
-
 ## Choose options
+
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
 
 In the options dialog, you can choose 
 
