@@ -25,7 +25,7 @@ This approach has a number of disadvantages, however:
 
 In addition, the reverse engineering offered in EF Core Power Tools has a number of additional options, not available from the command line.
 
-## Reverse Engineer - workflow
+## Reverse Engineer - launch
 
 Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
 
