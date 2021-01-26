@@ -1,6 +1,7 @@
 - [Requirements](#requirements)
 - [Generate POCO classes, derived DbContext and mapping for an existing database](#generate-poco-classes--derived-dbcontext-and-mapping-for-an-existing-database)
-  * [Reverse Engineer - workflow](#reverse-engineer---workflow)
+  * [Reverse Engineer - launch](#reverse-engineer---workflow)
+  * [Choose data source](#choose-data-source)
   * [Saving options and running the second time](#saving-options-and-running-the-second-time)
   * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
   * [SQL Server stored procedures](#sql-server-stored-procedures)
