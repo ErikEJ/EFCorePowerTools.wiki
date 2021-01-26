@@ -91,6 +91,9 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
+* Use nullable reference types (experimental)
+* Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
+* Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
 
 Click OK, and C# code with the desired options will be generated in the current project.  
 
