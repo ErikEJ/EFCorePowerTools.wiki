@@ -7,10 +7,13 @@ Then focus on the options highlighted below:
 
 ![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/efcpoco.png)
 
-
 ## Advanced Options
 
+Take advantage of the following advanced options when generating POCO classes:
+
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
+
+* Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable this
 * To generate entity classes without constructor (so you can manage all constructors in a partial class), add `"UseNoConstructor": true` to efpt.config.json
 * To generate entity classes without navigations & constructor (for 'pure' POCO classes), add `"UseNoNavigations": true` to efpt.config.json
-* Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable this
 
