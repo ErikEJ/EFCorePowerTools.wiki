@@ -4,11 +4,13 @@
 
 **New features**
 
-* Three new advanced options added to Advanced dialog (see below)
+* Added button to remove database connection #735
+* Experimental support for renaming of navigations, see [the PR](https://github.com/ErikEJ/EFCorePowerTools/pull/734) for required changes to efpt.renaming.json #211
+* Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
-* Experimental support for renaming of navigations, see [the PR](https://github.com/ErikEJ/EFCorePowerTools/pull/734) for required changes to efpt.renaming.json #211
+
 
 **Improvements**
 
