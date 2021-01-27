@@ -8,6 +8,7 @@
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
+* Experimental support for renaming of navigations, see [the PR](https://github.com/ErikEJ/EFCorePowerTools/pull/734) for required changes to efpt.renaming.json #211
 
 **Improvements**
 
@@ -15,6 +16,7 @@
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
 * Animate statusbar when getting database schema information #731
+* Clean up temporary files better
 
 **Dependency updates**
 
