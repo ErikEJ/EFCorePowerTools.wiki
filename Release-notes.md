@@ -4,7 +4,8 @@
 
 **New features**
 
-* Added button to remove database connection #735
+* Experimental support for renaming of navigations, see [this PR](https://github.com/ErikEJ/EFCorePowerTools/pull/738) for required manual changes to efpt.renaming.json #211, #737
+* Added feature to remove database connection #735
 * Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
