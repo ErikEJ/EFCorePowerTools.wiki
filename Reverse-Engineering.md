@@ -40,7 +40,7 @@ Connect to SQL Server 2012 or later, Azure SQL DB, SQLite, PostgreSQL, MySQL or 
 
 To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
 
-You can remove unwanted database connections from this dropdown via Server Explorer in Visual Studio.
+You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
 To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac)
 
