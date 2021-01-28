@@ -23,6 +23,7 @@
 **Dependency updates**
 
 * Update EF Core 5 reverse engineering tool to EF Core 5.0.2
+* Update Npgsql EF Core 5 provider to 5.0.2
 
 **Bug fixes**
 
