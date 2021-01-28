@@ -22,7 +22,7 @@ I have blogged about some of the [known issues (and workarounds) here](https://e
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
-This approach has a number of disadvantages, however:
+This approach has several disadvantages, however:
 - You must add design time components to your project, that you can easily end up deploying to production, thus increasing your app footprint (size) for no reason
 - It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity (POCO) or DbContext classes.
 
@@ -48,7 +48,7 @@ To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://m
 
 To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
-To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connectiong to the database
+To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
 
 ## Choose database objects
 
@@ -115,7 +115,7 @@ If you are adding or removing tables, leave any additional tables selected on su
 
 ## Extending the generated DbContext class and entity classes
 
-All the generated code files are generated a partial classes, which will allow you to extend both the entity classes and the generated DbContext class, with overrides of existing virtual methods on the DbContext and additional, non-mapped properties on you entity classes. In addition, you can customize the generated model further, by implementing the partial OnModelCreatingPartial method. An example of how this can be used is [available here](https://github.com/ErikEJ/EFCorePowerTools/issues/300#issuecomment-551172148). You can also add additional DataAnnotations to the enitity classes in a "buddy" metadata class, as [described here](https://github.com/ErikEJ/EFCorePowerTools/issues/412#issuecomment-648789102)
+All the generated code files are generated a partial classes, which will allow you to extend both the entity classes and the generated DbContext class, with overrides of existing virtual methods on the DbContext and additional, non-mapped properties on you entity classes. In addition, you can customize the generated model further, by implementing the partial OnModelCreatingPartial method. An example of how this can be used is [available here](https://github.com/ErikEJ/EFCorePowerTools/issues/300#issuecomment-551172148). You can also add additional DataAnnotations to the entity classes in a "buddy" metadata class, as [described here](https://github.com/ErikEJ/EFCorePowerTools/issues/412#issuecomment-648789102)
 
 ## SQL Server stored procedures
 
