@@ -4,7 +4,7 @@
 
 **New features**
 
-* Experimental support for renaming of navigations, see [this PR](https://github.com/ErikEJ/EFCorePowerTools/pull/738) for required manual changes to efpt.renaming.json #211, #737
+* Experimental support for renaming of navigations, see [this PR file](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b) for required manual changes to efpt.renaming.json #211, #737
 * Added feature to remove database connection #735
 * Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
