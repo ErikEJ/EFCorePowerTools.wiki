@@ -11,7 +11,6 @@
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
 
-
 **Improvements**
 
 * Inherit command timeout when executing stored procedures #725
@@ -27,6 +26,7 @@
 
 **Bug fixes**
 
+* Fix NRE with brand new projects (without any efpt.config.json file) #735
 * Handle broken data sources gracefully #722
 * Fix schema(s) list not read from config if present #709
 
