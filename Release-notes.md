@@ -27,7 +27,7 @@
 
 **Bug fixes**
 
-* Fix NRE with brand new projects (without any efpt.config.json file) #735
+* Fix NRE with brand new projects (without any efpt.config.json file) #735 (caused by #709 below)
 * Handle broken data sources gracefully #722
 * Fix schema(s) list not read from config if present #709
 
