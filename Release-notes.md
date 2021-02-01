@@ -14,6 +14,7 @@
 
 **Improvements**
 
+* Remember target EF Core version for reverse engineering
 * Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
