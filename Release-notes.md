@@ -11,6 +11,7 @@
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
+* Added link to release notes from Data Source selection dialog
 
 **Improvements**
 
