@@ -140,6 +140,10 @@ using (var db = new NorthwindContext())
 }
 ```
 
+## SQL Server Database project (.dacpac) mapping
+
+The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class.
+
 ## Customize code using Handlebars
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
