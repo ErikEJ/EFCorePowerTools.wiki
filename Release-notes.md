@@ -5,13 +5,14 @@
 **New features**
 
 * Pick and map SQL Server user defined scalar functions (preview) #543
-* Experimental support for renaming of navigations, see [this PR file](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b) for required manual changes to efpt.renaming.json #211, #737
-* Added feature to remove database connection #735
+* Remove database connection in Data Source selection dialog #735
+* Attempt to remember last used database connection in Data Source selection dialog #749
+* Added link to release notes from Data Source selection dialog
 * Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
 * Experimental support for entity classes without navigations & constructor (for pure POCO classes for use with RepoDB, Dapper etc.), use `"UseNoNavigations": true` in efpt.config.json to enable #727
-* Added link to release notes from Data Source selection dialog
+* Experimental support for renaming of navigations, see [this PR file](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b) for required manual changes to efpt.renaming.json #211, #737
 
 **Improvements**
 
