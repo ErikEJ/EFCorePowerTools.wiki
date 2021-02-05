@@ -5,8 +5,9 @@
 **New features**
 
 * Pick and map SQL Server user defined scalar functions (preview) #543
-* Remove database connection in Data Source selection dialog #735
-* Attempt to remember last used database connection in Data Source selection dialog #749
+* Ability to remove a database connection in Data Source selection dialog #735
+* Remember last used database connection in Data Source selection dialog #749
+* Remember target EF Core version in Data Source selection dialog #735
 * Added link to release notes from Data Source selection dialog
 * Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
@@ -16,7 +17,7 @@
 
 **Improvements**
 
-* Remember target EF Core version for reverse engineering #735
+
 * Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
 * Use Startup Project with modelling and migrations tool #707
