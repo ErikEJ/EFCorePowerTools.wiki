@@ -9,6 +9,7 @@
 * Remember last used database connection in Data Source selection dialog #749
 * Remember target EF Core version in Data Source selection dialog #735
 * Added link to release notes from Data Source selection dialog
+* [Comment] attribute generated (EF Core 5 only)
 * Three new advanced options added to Advanced dialog (see below):
 * Experimental support for nullable reference types, use `"UseNullableReferences": true` in efpt.config.json to enable #712
 * Experimental support for entity classes without constructor (so you can manage all constructors in a partial class), use `"UseNoConstructor": true` in efpt.config.json to enable #692
