@@ -4,7 +4,7 @@
 
 **New features**
 
-* Compare a database with DbContext(s) (Currently you must install this package in the target project manually:
+* Compare a database with DbContext(s) - very much preview! (Currently you must install this package in the target project manually:
 
 `<PackageReference Include="EfCore.SchemaCompare" Version="5.1.2" />`
 
