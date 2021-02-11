@@ -4,10 +4,7 @@
 
 **New features**
 
-* Compare a database with DbContext(s) - very much preview! (Currently you must install this package in the target project manually:
-
-`<PackageReference Include="EfCore.SchemaCompare" Version="5.1.2" />`
-
+* Compare a database with DbContext(s) - using [EfCore.SchemaCompare](https://github.com/JonPSmith/EfCore.SchemaCompare)
 * Pick and map SQL Server user defined scalar functions (preview) #543
 * Ability to remove a database connection in Data Source selection dialog #735
 * Remember last used database connection in Data Source selection dialog #749
