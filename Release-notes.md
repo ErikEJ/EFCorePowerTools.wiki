@@ -4,6 +4,7 @@
 
 **New features**
 
+* Enable reverse engineering with Oracle for EF Core 5
 * Compare a database with DbContext(s) - using [EfCore.SchemaCompare](https://github.com/JonPSmith/EfCore.SchemaCompare)
 * Pick and map SQL Server user defined scalar functions (preview) #543
 * Ability to remove a database connection in Data Source selection dialog #735
@@ -18,7 +19,6 @@
 * Experimental support for renaming of navigations, see [this PR file](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b) for required manual changes to efpt.renaming.json #211, #737
 
 **Improvements**
-
 
 * Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
