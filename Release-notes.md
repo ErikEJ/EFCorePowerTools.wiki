@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.512 (February 14, 2021)
+
 **New features**
 
 * Enable reverse engineering with Oracle for EF Core 5 #770
