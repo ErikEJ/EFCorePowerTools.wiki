@@ -20,6 +20,7 @@
 
 **Improvements**
 
+* Extension method to get procedures from DbContext (GetProcedures()) #769
 * Read efpt.*.config.json files from sub-directories #765
 * Inherit command timeout when executing stored procedures #725
 * Improve reverse engineer connectivity to SQL Servers with untrusted certificates #721
