@@ -4,7 +4,7 @@
 
 **Bug fixes**
 
-* Fix System.ArgumentException in GetStartupProjectOutputPath method
+* Fix System.ArgumentException in GetStartupProjectOutputPath method #782
 
 # 2.5.513 (February 14, 2021)
 
