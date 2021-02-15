@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Fix System.ArgumentException in GetStartupProjectOutputPath method
+
 # 2.5.513 (February 14, 2021)
 
 **New features**
