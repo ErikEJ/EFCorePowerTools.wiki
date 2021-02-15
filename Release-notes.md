@@ -1,10 +1,11 @@
 [Daily build download](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
-
+ 
 # vNext (Daily build)
 
 **Bug fixes**
 
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
+* Prevent crash for projects without ProjectItems (Installer projects for example) #780
 
 # 2.5.513 (February 14, 2021)
 
