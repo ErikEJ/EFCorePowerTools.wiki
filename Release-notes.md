@@ -9,6 +9,7 @@
 
 **Bug fixes**
 
+* Warn when doing model inspection with a EF Core preview installed
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
 * Prevent crash for projects without ProjectItems (Installer projects for example) #780
 
