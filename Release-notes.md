@@ -2,6 +2,10 @@
  
 # vNext (Daily build)
 
+**New features**
+
+* Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 
+
 **Bug fixes**
 
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
