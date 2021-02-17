@@ -4,6 +4,7 @@
 
 **New features**
 
+* Add ability to right click a epft.config.json file, and select Edit or Refresh #781
 * Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 
 
 **Bug fixes**
