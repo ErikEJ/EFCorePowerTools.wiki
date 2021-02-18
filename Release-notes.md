@@ -12,6 +12,7 @@
 * Warn when doing model inspection with a EF Core preview installed #783
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
 * Prevent crash for projects without ProjectItems (Installer projects for example) #780
+* Fix encoding issue with modelling tool #791
 
 # 2.5.513 (February 14, 2021)
 
@@ -139,7 +140,7 @@
 * Fix proper support for output parameters and for stored procedures with no result, but with output parameters
 * Enable multiple DbContext folders with stored procedure mapping in same project
 * Only pluralize with EF Core 5 when configured to do so
-* Fix bad endcoding of special characters on systems not using codepage 65001
+* Fix bad encoding of special characters on systems not using codepage 65001
 
 # 2.4.217 (September 18, 2020)
 
