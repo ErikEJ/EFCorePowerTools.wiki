@@ -14,6 +14,7 @@
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
 * Prevent crash for projects without ProjectItems (Installer projects for example) #780
 * Fix encoding issue with modeling tool #791
+* Make parsing of output from modeling tool more robust #791
 
 # 2.5.513 (February 14, 2021)
 
