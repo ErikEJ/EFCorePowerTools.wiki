@@ -4,6 +4,7 @@
 
 **New features**
 
+* Allow empty namesapce if both Context and Entity namespaces are defined #795
 * Add ability to right click a epft.config.json file, and select Edit or Refresh #781
 * Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 
 
@@ -12,7 +13,8 @@
 * Warn when doing model inspection with a EF Core preview installed #783
 * Fix System.ArgumentException in GetStartupProjectOutputPath method #782
 * Prevent crash for projects without ProjectItems (Installer projects for example) #780
-* Fix encoding issue with modelling tool #791
+* Fix encoding issue with modeling tool #791
+* Make console tools more robust using Console.Clear()
 
 # 2.5.513 (February 14, 2021)
 
