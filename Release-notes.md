@@ -5,8 +5,12 @@
 **New features**
 
 * Allow empty namespace if both Context and Entity namespaces are defined #795
-* Add ability to right click a epft.config.json file, and select Edit or Refresh #781
-* Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 
+* Add ability to right click a epft.config.json file, and select Edit or Refresh #781 - thanks https://github.com/pedromcrocha
+* Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 - thanks https://github.com/sm15455 
+
+**Dependency updates**
+
+* Update EF Core 5 reverse engineering tool to EF Core 5.0.3
 
 **Bug fixes**
 
