@@ -1,6 +1,8 @@
 [Daily build download](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
- 
+
 # vNext (Daily build)
+ 
+# 2.5.532 (February 20, 2021)
 
 **New features**
 
@@ -14,8 +16,8 @@
 
 **Bug fixes**
 
-* Warn when doing model inspection with a EF Core preview installed #783
-* Fix System.ArgumentException in GetStartupProjectOutputPath method #782
+* Warn when doing model inspection with an EF Core preview installed #783
+* Fix ArgumentException in GetStartupProjectOutputPath method #782
 * Prevent crash for projects without ProjectItems (Installer projects for example) #780
 * Fix encoding issue with modeling tool #791
 * Make parsing of output from modeling tool more robust #791
