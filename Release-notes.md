@@ -2,19 +2,18 @@
 
 # vNext (Daily build)
 
-**Improvements**
-
-* Stop getting config files from output folder
-* Make refactored reverse engineer handler more robust
-* Enable exception telemetry
-
-# 2.5.532 (February 20, 2021)
+# 2.5.536 (February 21, 2021)
 
 **New features**
 
 * Allow empty namespace root if both Context and Entity namespaces are defined #795
 * Add ability to right click an efpt.config.json file, and select Edit or Refresh #781 - thanks https://github.com/pedromcrocha
 * Add ability to filter database objects [using regex](https://github.com/ErikEJ/EFCorePowerTools/issues/708#issuecomment-779479570) #708 - thanks https://github.com/sm15455 
+
+**Improvements**
+
+* Stop getting config files from output folder
+* Enable exception telemetry
 
 **Dependency updates**
 
