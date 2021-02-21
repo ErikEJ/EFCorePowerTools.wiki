@@ -90,7 +90,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 **Other options** 
 
 * to use DataAnnotation attributes rather than the fluent API (as much as possible)
-* Customize code using Handlebars templates
+* to customize code using Handlebars templates (see below)
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
 
@@ -102,6 +102,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
+* Remove SQL default from bool columns (to avoid them being bool? see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
 * Use nullable reference types (experimental)
 * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
 * Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
