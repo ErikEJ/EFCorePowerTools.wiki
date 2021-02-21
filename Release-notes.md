@@ -1,7 +1,13 @@
 [Daily build download](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
 # vNext (Daily build)
- 
+
+**Improvements**
+
+* Stop getting config files from output folder
+* Make refactored reverse engineer handler more robust
+* Enable exception telemetry
+
 # 2.5.532 (February 20, 2021)
 
 **New features**
