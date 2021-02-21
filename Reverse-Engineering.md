@@ -53,9 +53,11 @@ To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/d
 
 ## Choose database objects
 
-![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4small.png)
 
 You can then choose which tables, views (and even SQL Server stored procedures and functions) to include in your model. If you are adding or removing items, make sure to select **all** the items that you want to be part of your DbContext in this dialog.
+
+![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
 You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key.
 
