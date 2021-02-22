@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
+* Avoid installing provider package in .NET Framework project during reverse engineering #808
+
 # 2.5.537 (February 22, 2021)
 
 **New features**
