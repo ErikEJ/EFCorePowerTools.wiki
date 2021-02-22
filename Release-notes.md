@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.5.536 (February 21, 2021)
+# 2.5.537 (February 22, 2021)
 
 **New features**
 
@@ -13,7 +13,6 @@
 **Improvements**
 
 * Stop getting config files from output folder
-* Enable exception telemetry
 
 **Dependency updates**
 
