@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Generate a SQL Server DbContext from an EDMX file! (experimental) #812 #511
+
+
 **Bug fixes**
 
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
