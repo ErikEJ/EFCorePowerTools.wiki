@@ -61,6 +61,8 @@ You can then choose which tables, views (and even SQL Server stored procedures a
 
 You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key.
 
+Notice that any changes you make in this dialog will be persisted in .config.json files in your project.
+
 ## Choose options
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
