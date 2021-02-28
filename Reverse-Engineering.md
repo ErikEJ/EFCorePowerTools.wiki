@@ -102,13 +102,13 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
-* Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview)
+* Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
 * Always include all objects, useful for the Refresh context menu item 
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
 * Remove SQL default from bool columns (to avoid them being bool? see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
-* Use nullable reference types (experimental)
+* Use nullable reference types
 * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
 * Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
 
