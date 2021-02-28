@@ -102,7 +102,8 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
-* Split DbContext into IEntityConfiguration classes (preview)
+* Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview)
+* Always include all objects, useful for the Refresh context menu item 
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
 * Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
