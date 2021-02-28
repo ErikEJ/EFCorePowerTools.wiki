@@ -4,6 +4,7 @@
 
 **New features**
 
+* Add Advanced option to always include all objects (and corresponding setting `UseNoObjectFilter` #821
 * Generate a SQL Server DbContext from an EF6 EDMX file! (experimental) #812 #551
 
 **Bug fixes**
