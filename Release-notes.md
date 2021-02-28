@@ -7,6 +7,10 @@
 * Add Advanced option to always include all objects and corresponding config setting `UseNoObjectFilter` #821
 * Generate a SQL Server DbContext from an EF6 EDMX file! (experimental) #812 #551
 
+**Improvements**
+
+* Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
+
 **Bug fixes**
 
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
