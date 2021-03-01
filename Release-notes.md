@@ -10,6 +10,7 @@
 **Improvements**
 
 * Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
+* Skip stored procedures with empty names #825
 
 **Bug fixes**
 
