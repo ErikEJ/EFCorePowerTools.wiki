@@ -13,7 +13,7 @@
 
 **Bug fixes**
 
-* Skip stored procedures with empty names, to prevent crash #825
+* Skip stored procedures and functions with empty names, to prevent crash #825
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
 * Avoid installing provider package in .NET Framework project during reverse engineering #808
 * Install EfCore.SchemaCompare when running schema compare #808
