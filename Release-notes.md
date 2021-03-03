@@ -9,13 +9,14 @@
 
 **Improvements**
 
+* Make reverse engineering UI run faster #829
 * Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
 
 **Bug fixes**
 
 * `using System.Data;` was removed by mistake from stored prcedure mapping #827
 * Skip stored procedures and functions with empty names, to prevent crash #825
-* Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
+* Prevent crashing when reverse engineering SQL stored procedures using hierarchyid and sysname #807 #829
 * Avoid installing provider package in .NET Framework project during reverse engineering #808
 * Install EfCore.SchemaCompare when running schema compare #808
 
