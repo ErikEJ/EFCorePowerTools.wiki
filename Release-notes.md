@@ -13,6 +13,7 @@
 
 **Bug fixes**
 
+* `using System.Data;` was removed by mistake from stored prcedure mapping #827
 * Skip stored procedures and functions with empty names, to prevent crash #825
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid #807
 * Avoid installing provider package in .NET Framework project during reverse engineering #808
