@@ -12,6 +12,10 @@
 * Make reverse engineering UI run faster #829
 * Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
 
+**Dependency updates**
+
+* Updated Microsoft.Data.SqlClient to 2.1.2 (with SQL Server reverse engineering)
+
 **Bug fixes**
 
 * `using System.Data;` was removed by mistake from stored prcedure mapping #827
