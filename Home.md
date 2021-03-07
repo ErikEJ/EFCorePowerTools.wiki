@@ -6,9 +6,8 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 * [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
 * [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
 
-EF Core versions supported by the Migrations and Modeling features:
-- For .NET Core projects: 2.2 and later (use .NET Core 3.1 with EF Core 3.x)
-- For .NET Framework projects: 2.2.0, 2.2.6
+EF Core versions supported:
+- EF Core 3.1 and later
 
 ## Demo
 
