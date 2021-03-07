@@ -9,7 +9,7 @@
 
 **Improvements**
 
-* Make reverse engineering UI run faster #829
+* Make reverse engineering UI run faster #828
 * Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
 
 **Dependency updates**
