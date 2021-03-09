@@ -19,6 +19,7 @@
 
 **Bug fixes**
 
+* Do not scaffold `#nullable disable` with .NET Framework projects
 * `using System.Data;` was removed by mistake from stored prcedure mapping #827
 * Skip stored procedures and functions with empty names, to prevent crash #825
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid and sysname #807 #829
