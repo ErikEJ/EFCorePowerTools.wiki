@@ -12,6 +12,7 @@
 * Make reverse engineering UI run faster #828
 * Stop suggesting to install EF Core provider if "EntityTypes only" is chosen #822
 * Minimize extension footprint
+* Include all files in ReversengineerResult #844
 
 **Dependency updates**
 
