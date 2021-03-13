@@ -4,7 +4,7 @@
 
 **New features**
 
-* UI localized in Chinese - thanks https://github.com/varobc
+* UI localized in Chinese - thanks https://github.com/varorbc
 * Add Advanced option to always include all objects and corresponding config setting `UseNoObjectFilter` #821
 * Generate a SQL Server DbContext from an EF6 EDMX file! (experimental) #812 #551
 
