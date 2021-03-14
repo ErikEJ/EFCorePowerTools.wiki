@@ -23,12 +23,13 @@
 
 **Bug fixes**
 
-* Do not scaffold `#nullable disable` with .NET Framework projects
+* Stored procedures with advanced parameter types were not supported, causing crash #852
 * `using System.Data;` was removed by mistake from stored prcedure mapping #827
 * Skip stored procedures and functions with empty names, to prevent crash #825
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid and sysname #807 #829
 * Avoid installing provider package in .NET Framework project during reverse engineering #807
 * Install EfCore.SchemaCompare when running schema compare #808
+* Do not scaffold `#nullable disable` with .NET Framework projects
 
 # 2.5.537 (February 22, 2021)
 
