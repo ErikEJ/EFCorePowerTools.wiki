@@ -4,6 +4,7 @@
 
 **New features**
 
+* UI localized in French - thanks https://github.com/omatrot
 * UI localized in Italian - thanks https://github.com/sm15455
 * UI localized in Simplified Chinese - thanks https://github.com/varorbc
 * Add Advanced option to always include all objects and corresponding config setting `UseNoObjectFilter` #821
