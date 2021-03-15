@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.566 (March 15, 2021)
+
 **New features**
 
 * UI localized in French - thanks https://github.com/omatrot
