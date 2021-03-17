@@ -6,6 +6,10 @@
 
 * UI localized in Turkish - thanks https://github.com/sinankeskin
 
+**Improvements**
+
+* Make error logging more robust
+
 # 2.5.567 (March 15, 2021)
 
 **New features**
