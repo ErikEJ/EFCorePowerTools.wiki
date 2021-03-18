@@ -9,6 +9,7 @@
 **Improvements**
 
 * Make error logging more robust
+* Improve ability to launch reverse engineer tool #859
 
 # 2.5.567 (March 15, 2021)
 
