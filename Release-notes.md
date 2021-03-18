@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.572 (March 18, 2021)
+
 **New features**
 
 * UI localized in Turkish - thanks https://github.com/sinankeskin
