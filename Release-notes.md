@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.5.572 (March 18, 2021)
+# 2.5.573 (March 19, 2021)
 
 **New features**
 
