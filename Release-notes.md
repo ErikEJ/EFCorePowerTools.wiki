@@ -4,11 +4,9 @@
 
 **New features**
 
-* Support for EF Core 6 preview 2 model inspection/migrations tool
+* Support for EF Core 6 preview 2 model inspection/migrations tool #862
 
 **Improvements*"
-
-* Ok => OK
 
 # 2.5.573 (March 19, 2021)
 
@@ -20,6 +18,7 @@
 
 * Make error logging more robust
 * Improve ability to launch reverse engineer tool #859
+* Ok => OK
 
 # 2.5.567 (March 15, 2021)
 
