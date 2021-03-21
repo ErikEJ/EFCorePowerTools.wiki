@@ -10,7 +10,7 @@
 
 * Enable opt-out of telemetry
 
-*Bug fixes*
+**Bug fixes**
 
 * Stored procedures and functions with advanced return types were not supported, causing crash #869
 
