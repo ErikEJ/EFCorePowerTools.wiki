@@ -9,6 +9,7 @@
 **Improvements**
 
 * Enable opt-out of telemetry
+* Warn if reverse engineer options files are read-only
 
 **Bug fixes**
 
