@@ -10,6 +10,10 @@
 
 * Enable opt-out of telemetry
 
+*Bug fixes*
+
+* Stored procedures and functions with advanced return types were not supported, causing crash #869
+
 # 2.5.573 (March 19, 2021)
 
 **New features**
@@ -46,7 +50,7 @@
 **Bug fixes**
 
 * Stored procedures with advanced parameter types were not supported, causing crash #852
-* `using System.Data;` was removed by mistake from stored prcedure mapping #827
+* `using System.Data;` was removed by mistake from stored procedure mapping #827
 * Skip stored procedures and functions with empty names, to prevent crash #825
 * Prevent crashing when reverse engineering SQL stored procedures using hierarchyid and sysname #807 #829
 * Avoid installing provider package in .NET Framework project during reverse engineering #807
