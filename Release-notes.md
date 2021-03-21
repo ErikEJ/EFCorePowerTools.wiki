@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Enable opt-out of telemetry
+
 # 2.5.573 (March 19, 2021)
 
 **New features**
