@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Avoid writing unused scaffolded files to disk #862
+* Avoid writing unused scaffolded files to disk #863
 * Enable opt-out of telemetry
 * Warn if reverse engineer options files are read-only
 
