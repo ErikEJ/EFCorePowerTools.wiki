@@ -11,6 +11,7 @@
 * Avoid writing unused scaffolded files to disk #863
 * Enable opt-out of telemetry
 * Warn if reverse engineer options files are read-only
+* Allow multiple efpt.renaming.json files per project #874
 
 **Bug fixes**
 
