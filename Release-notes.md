@@ -23,6 +23,7 @@
 
 **Bug fixes**
 
+* Fix unable to launch reverse engineering if launching from context menu after upgrade
 * Exclusion of FK columns disallowed #872
 * Generated files were included from other project with SDK based projects by mistake #875 #866
 * Stored procedures and functions with advanced return types were not supported, causing crash #869
