@@ -4,6 +4,14 @@
 
 **New features**
 
+**Improvements**
+
+**Bug fixes**
+
+# 2.5.587 (March 27, 2021)
+
+**New features**
+
 * Support for EF Core 6 preview 2 model inspection/migrations tool #862
 
 **Improvements**
