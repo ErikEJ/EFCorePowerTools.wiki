@@ -6,6 +6,8 @@
 
 **Improvements**
 
+* Enable mocking of stored procedure methods #880
+
 **Bug fixes**
 
 # 2.5.587 (March 27, 2021)
