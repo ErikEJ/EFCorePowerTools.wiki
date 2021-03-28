@@ -43,7 +43,7 @@ To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
-To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac). You can also create an ad-hoc SQLite connection, by using the drop-down button, avoiding the pain of installing the DDEX provider.
+To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac). You can also create an ad-hoc SQLite connection - use the drop-down button, and avoid the pain of installing the DDEX provider.
 
 To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
 
