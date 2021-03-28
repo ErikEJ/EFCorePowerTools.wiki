@@ -4,6 +4,8 @@
 
 **New features**
 
+* Allow an ad-hoc SQLite connection to avoid the requirement of installing System.Data.SQLite DDEX provider
+
 **Improvements**
 
 * Enable mocking of stored procedure methods #880
