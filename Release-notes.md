@@ -7,6 +7,7 @@
 **Improvements**
 
 * Enable mocking of stored procedure methods #880
+* Remove support for .NET Core 3.0
 
 **Bug fixes**
 
