@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Option to return stored procedure results as List<T> instead of []<T> - thanks https://github.com/pedromcrocha
 * Enable mocking of stored procedure methods #880
 * Remove support for .NET Core 3.0
 
