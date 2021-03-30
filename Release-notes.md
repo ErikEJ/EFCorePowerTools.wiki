@@ -6,6 +6,10 @@
 
 * Enable saving, listing and deleting ad-hoc connections #887
 * Enable reverse engineering support for Firebird (via ad-hoc connection dialog) #884
+* Enable reverse engineering support for Azure SQL DB with MFA (Active Directory Interactive) using the new ad-hoc connection string option:
+
+`Server=myserver.database.windows.net; Authentication=Active Directory Interactive; Database=mydatabase; User Id=user@domain.com`
+
 * Allow an ad-hoc SQLite connection to avoid the requirement of installing System.Data.SQLite DDEX provider
 
 **Improvements**
