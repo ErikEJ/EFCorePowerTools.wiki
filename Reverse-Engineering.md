@@ -35,7 +35,7 @@ Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reve
 
 ## Choose data source
 
-Connect to SQL Server 2012 or later, Azure SQL DB, SQLite, PostgreSQL, MySQL or Oracle, a SQL Server Database project or a .dacpac file:
+Connect to SQL Server 2012 or later, Azure SQL DB, SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
@@ -43,13 +43,15 @@ To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
-To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac). You can also create an ad-hoc SQLite connection - use the drop-down button, and avoid the pain of installing the DDEX provider.
+To use SQLite, install the SQLite ADO.NET provider as described [here](https://github.com/ErikEJ/SqlCeToolbox/wiki/EF6-workflow-with-SQLite-DDEX-provider#install-sqlite-in-gac). You can also create an *ad-hoc SQLite connection* - use the drop-down button, and avoid the pain of installing the DDEX provider.
 
 To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
 
 To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
 To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
+
+To use Firebird, use the drop-down button manually add a Firebird connection string.
 
 ## Choose database objects
 
