@@ -4,6 +4,7 @@
 
 **New features**
 
+* Enable saving, listing and deleting ad-hoc connections #887
 * Enable reverse engineering support for Firebird (via ad-hoc connection dialog) #884
 * Allow an ad-hoc SQLite connection to avoid the requirement of installing System.Data.SQLite DDEX provider
 
