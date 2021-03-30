@@ -14,7 +14,13 @@
 * Enable mocking of stored procedure methods #880
 * Remove support for .NET Core 3.0
 
+**Dependency updates**
+
+* Updated DacFX to latest
+
 **Bug fixes**
+
+* EF Core 5.0 Dacpac NuGet package was broken #883
 
 # 2.5.587 (March 27, 2021)
 
