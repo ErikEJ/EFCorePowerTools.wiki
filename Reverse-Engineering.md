@@ -43,13 +43,13 @@ To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
-To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the dialog.
+To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog.
 
-To use PostgreSQL, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
+To use **PostgreSQL**, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
 
-To use MySQL, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
+To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
-To use Oracle, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
+To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
 
 **Ad hoc connections**
 
@@ -57,11 +57,11 @@ You can use the drop-down button to add additional data sources, for providers/d
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
-To use Firebird, manually add a Firebird connection string.
+[SQLite](https://docs.microsoft.com/en-us/dotnet/standard/data/sqlite/connection-strings) is supported.
 
-To use Azure SQL DB with MFA, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
+To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
 
-[SQLite](https://docs.microsoft.com/en-us/dotnet/standard/data/sqlite/connection-strings) is also supported.
+To use **Firebird**, manually add a Firebird connection string.
 
 ## Choose database objects
 
