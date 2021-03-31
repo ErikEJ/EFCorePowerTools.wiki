@@ -53,7 +53,7 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.c
 
 **Ad hoc connections**
 
-You can use the drop-down button to add additional data sources, for providers/database engines that do not have proper DDEX provider.
+You can use the drop-down button to add additional data sources, for providers/database engines that do not have proper DDEX provider. The connections created with this dialog are stored in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
