@@ -35,7 +35,7 @@ Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reve
 
 ## Choose data source
 
-Connect to SQL Server 2012 or later, Azure SQL DB, SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
+Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
