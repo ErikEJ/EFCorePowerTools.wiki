@@ -24,6 +24,7 @@
 
 **Bug fixes**
 
+* Data Annotations was selected by default, and it should not be #898
 * EF Core 5.0 Dacpac NuGet package was broken #883
 
 # 2.5.587 (March 27, 2021)
