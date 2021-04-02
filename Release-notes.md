@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.606 (April 2, 2021)
+
 **New features**
 
 * Enable saving, listing and deleting ad-hoc connections #887
