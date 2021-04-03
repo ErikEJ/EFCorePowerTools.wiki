@@ -2,6 +2,14 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Make UiHint work with Database projects
+
+**Dependency updates**
+
+* Updated Oracle EF Core 3 provider to latest
+
 # 2.5.606 (April 2, 2021)
 
 **New features**
