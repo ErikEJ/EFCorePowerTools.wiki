@@ -5,6 +5,7 @@
 **Improvements**
 
 * Make UiHint work with Database projects
+* Ben.Demystify() reverse engineer errors displayed in Output window #903
 
 **Dependency updates**
 
