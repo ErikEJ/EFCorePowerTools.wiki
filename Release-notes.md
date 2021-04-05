@@ -11,6 +11,10 @@
 
 * Updated Oracle EF Core 3 provider to latest
 
+**Bug fixes**
+
+* NRE when enumerating credentials from CredentialManager, if there are none
+
 # 2.5.606 (April 2, 2021)
 
 **New features**
