@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.611 (April 6, 2021)
+
 **Improvements**
 
 * Make UiHint and Edit/Refresh menu items work with Database projects
