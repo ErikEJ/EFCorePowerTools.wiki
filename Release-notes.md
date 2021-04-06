@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.5.611 (April 6, 2021)
+# 2.5.612 (April 6, 2021)
 
 **Improvements**
 
@@ -16,6 +16,7 @@
 **Bug fixes**
 
 * NRE when enumerating credentials from CredentialManager, if there are none
+* Remove risk of name collision with split DbContext #905
 
 # 2.5.606 (April 2, 2021)
 
