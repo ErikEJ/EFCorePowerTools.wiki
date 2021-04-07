@@ -12,8 +12,8 @@ Allows you to view the SQL CREATE script in order to create the current DbContex
 
 Since the tool needs to load the compiled .dll based on your project and instantiate your derived DbContext(s), there can be a number of challenges preventing/blocking this:
 
-
 - You must be able to build the project 😄 
+- Make sure you have the correct Startup project set in Visual Studio.
 - The model inspection tool (an external process launched by Visual Studio) can be [blocked by a virus scanner or similar](https://github.com/ErikEJ/EFCorePowerTools/issues/363)
 - The model inspection tool requires a compatible .NET Core runtime to be installed.
 - Your DbContext must be configured with a specific provider, or you will get this [error](https://github.com/ErikEJ/EFCorePowerTools/issues/431): No database provider has been configured for this DbContext.
