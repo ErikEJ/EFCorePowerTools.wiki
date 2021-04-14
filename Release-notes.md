@@ -2,6 +2,13 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Nodatime mapping now available for SQL Server (EF Core 5 only) #887
+* Enable reverse engineering support for Firebird (via ad-hoc connection dialog) #884
+* Enable reverse engineering support for Azure SQL DB with MFA (Active Directory Interactive) using the new ad-hoc connection string option:
+
+
 **Improvements**
 
 * Improve check for presence of .NET Core 3.1 runtime
