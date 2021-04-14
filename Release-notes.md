@@ -4,7 +4,7 @@
 
 **New features**
 
-* Nodatime mapping now available for SQL Server (EF Core 5 only) #897
+* Nodatime mapping now available for SQL Server (EF Core 5 only) #897 - thanks https://github.com/StevenRasmussen
 
 **Improvements**
 
