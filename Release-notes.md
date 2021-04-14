@@ -2,6 +2,12 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Improve check for presence of .NET Core 3.1 runtime
+* Remove SQLite info from About dialog
+* Make DbContextExtensions work with C# 7.3
+
 # 2.5.612 (April 6, 2021)
 
 **Improvements**
