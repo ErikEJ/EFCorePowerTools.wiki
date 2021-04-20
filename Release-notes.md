@@ -12,6 +12,10 @@
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
 
+**Dependency updates**
+
+* Update model tool to EF Core 6 preview 3
+
 # 2.5.612 (April 6, 2021)
 
 **Improvements**
