@@ -11,6 +11,7 @@
 * Improve check for presence of .NET Core 3.1 runtime
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
+* Warn if functions/stored procedures are selected with "Entity Types only" #925
 
 **Dependency updates**
 
