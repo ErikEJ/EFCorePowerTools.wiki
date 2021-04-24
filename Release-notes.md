@@ -16,7 +16,7 @@
 **Dependency updates**
 
 * Update model tool to EF Core 6 preview 3
-
+* Update MySQL and Firebird EF Core 5 providers to latest
 
 **Bug fixes**
 
