@@ -17,12 +17,9 @@
 
 * Update model tool to EF Core 6 preview 3
 
-# 2.5.612 (April 6, 2021)
+**Bug fixes**
 
-**Improvements**
-
-* Make UiHint and Edit/Refresh menu items work with Database projects
-* Ben.Demystify() reverse engineer errors displayed in Output window #903
+* Empty root namespace was overwritten with default root namespace #930
 
 **Dependency updates**
 
