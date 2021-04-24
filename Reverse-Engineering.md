@@ -118,7 +118,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Always include all objects, useful for the Refresh context menu item 
 * Use EF6 Pluralizer (default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization)
 * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
-* Map Noda Time types with PostgreSQL [More info](https://www.npgsql.org/efcore/mapping/nodatime.html)
+* Map Noda Time types with PostgreSQL and SQL Server [More PostgreSQL info](https://www.npgsql.org/efcore/mapping/nodatime.html) [More SQL Server info](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/)
 * Remove SQL default from bool columns (to avoid them being bool? see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
 * Use nullable reference types
 * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
