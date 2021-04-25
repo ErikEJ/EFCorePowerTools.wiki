@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Support ad-hoc connection with PostgreSQL #935
 * Improve check for presence of .NET Core runtime
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
