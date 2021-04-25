@@ -4,6 +4,7 @@
 
 **New features**
 
+* Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
 * Nodatime mapping now available for SQL Server (EF Core 5 only) #897 - thanks https://github.com/StevenRasmussen
 
 **Improvements**
