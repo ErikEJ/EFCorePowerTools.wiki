@@ -19,6 +19,8 @@ Reverse engineering requires the [.NET Core 3.1 x64 SDK](https://dotnet.microsof
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
+The core reverse engineering engine is also available as [an undocumented .NET Core 3.1 command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
+
 # Generate POCO classes, derived DbContext and mapping for an existing database
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
