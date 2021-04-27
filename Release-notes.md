@@ -11,12 +11,14 @@
 
 * Support ad-hoc connection with PostgreSQL #935
 * Improve check for presence of .NET Core runtime
+* Improve logging of runtime errors from command line tools
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
 * Warn if functions/stored procedures are selected with "Entity Types only" #925
 
 **Dependency updates**
 
+* Update Humanizer to get pluralizer bug fixes
 * Update model tool to EF Core 6 preview 3
 * Update MySQL and Firebird EF Core 5 providers to latest
 * Update VS SDK dependencies
