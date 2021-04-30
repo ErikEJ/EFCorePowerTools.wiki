@@ -4,14 +4,14 @@
 
 **New features**
 
-* Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
+* **NOT AVAILABLE YET** Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
 * Nodatime mapping now available for SQL Server (EF Core 5 only) #897 - thanks https://github.com/StevenRasmussen
 
 **Improvements**
 
 * Support ad-hoc connection with PostgreSQL #935
 * Improve check for presence of .NET Core runtime
-* Improve logging of runtime errors from command line tools
+* Improve logging of runtime errors from command line tools #941
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
 * Warn if functions/stored procedures are selected with "Entity Types only" #925
@@ -27,7 +27,7 @@
 **Bug fixes**
 
 * Empty root namespace was overwritten with default root namespace #930
-* Stop post processing Handlebars generated files
+* Stop post processing Handlebars generated files #943
 
 # 2.5.612 (April 6, 2021)
 
