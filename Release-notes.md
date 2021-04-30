@@ -15,10 +15,11 @@
 * Remove SQLite info from About dialog
 * Make DbContextExtensions work with C# 7.3
 * Warn if functions/stored procedures are selected with "Entity Types only" #925
+* Add option to disable opening generated DbContext #947
 
 **Dependency updates**
 
-* Update Humanizer to get pluralizer bug fixes
+* Update Humanizer to 2.9.9 to get pluralizer bug fixes
 * Update model tool to EF Core 6 preview 3
 * Update MySQL and Firebird EF Core 5 providers to latest
 * Update VS SDK dependencies
@@ -26,6 +27,7 @@
 **Bug fixes**
 
 * Empty root namespace was overwritten with default root namespace #930
+* Stop post processing Handlebars generated files
 
 # 2.5.612 (April 6, 2021)
 
