@@ -190,7 +190,7 @@ To customize names of DbSets and entities/properties, you can place a file named
 
 (This file will be created for you if you use the UI based renaming feature)
 
-You can also have a renaming file per DbContext in a project, if your rename the file following the convention for multiple DbContexts in the same project described below.
+You can also have a renaming file per DbContext in a project, if your rename the file following the convention for multiple DbContexts in the same project described below. Or you can have multiple renaming files in folders with a corresponding efpt.config.json file.
 
 The following `efpt.renaming.json` sample file will generate these names in the model:
 
@@ -227,6 +227,8 @@ For an example of dealing with duplicate table names in different schemas, see [
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
+
+An experimental abaility to rename navigations is also available, for changes to the file, see [this PR sample](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b)
 
 ## Using multiple DbContexts in the same project
 
