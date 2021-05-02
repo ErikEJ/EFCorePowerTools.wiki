@@ -4,7 +4,7 @@
 
 **New features**
 
-* **NOT AVAILABLE YET** Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
+* Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
 * Nodatime mapping now available for SQL Server (EF Core 5 only) #897 - thanks https://github.com/StevenRasmussen
 
 **Improvements**
@@ -16,6 +16,7 @@
 * Make DbContextExtensions work with C# 7.3
 * Warn if functions/stored procedures are selected with "Entity Types only" #925
 * Add option to disable opening generated DbContext #947
+* **BREAKING** Remove broken navigation renaming experimental feature #952
 
 **Dependency updates**
 
