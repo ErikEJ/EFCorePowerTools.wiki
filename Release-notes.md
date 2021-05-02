@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.636 (May 2, 2021)
+
 **New features**
 
 * Initial support for EF Core 6 reverse engineering (only for SQL Server/SQLite/PostgreSQL)
