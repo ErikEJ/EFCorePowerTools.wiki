@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Move to "Any CPU" and add Shared project in preparation for VS 2022
+
 # 2.5.636 (May 2, 2021)
 
 **New features**
