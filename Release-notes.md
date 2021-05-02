@@ -20,7 +20,7 @@
 
 **Dependency updates**
 
-* Update Humanizer to 2.9.9 to get pluralizer bug fixes
+* **BREAKING** Update Humanizer to 2.9.9 to get pluralizer bug fixes
 * Update model tool to EF Core 6 preview 3
 * Update MySQL and Firebird EF Core 5 providers to latest
 * Update VS SDK dependencies
