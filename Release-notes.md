@@ -6,6 +6,10 @@
 
 * Move to "Any CPU" and add Shared project in preparation for VS 2022
 
+**Improvements**
+
+* **BREAKING** Remove EDMX experimental feature #932
+
 # 2.5.636 (May 2, 2021)
 
 **New features**
