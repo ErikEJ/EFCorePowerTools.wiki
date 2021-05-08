@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Renaming of SQL Server stored procedures and functions enabled #959
+
 **Improvements**
 
 * Move to "Any CPU" and add Shared project in preparation for VS 2022
