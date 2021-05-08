@@ -5,10 +5,8 @@
 **Improvements**
 
 * Move to "Any CPU" and add Shared project in preparation for VS 2022
-
-**Improvements**
-
 * **BREAKING** Remove EDMX experimental feature #932
+* Shrink payload by downloading from NuGet on first run of reverse engineer tool
 
 # 2.5.636 (May 2, 2021)
 
