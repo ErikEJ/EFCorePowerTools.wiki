@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.639 (May 12, 2021)
+
 **New features**
 
 * Renaming of SQL Server stored procedures and functions enabled #959
