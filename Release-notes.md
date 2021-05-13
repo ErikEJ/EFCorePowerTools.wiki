@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Avoid swallowing reverse engineer tool launch errors
+
 # 2.5.649 (May 12, 2021)
 
 **New features**
