@@ -2,9 +2,15 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Option to scaffold files into schema folders #981 - thanks https://github.com/eminmesic
+
 **Improvements**
 
 * Avoid swallowing reverse engineer tool launch errors
+* Revert (for now): Shrink payload by downloading from NuGet on first run of reverse engineer tool
+
 
 # 2.5.649 (May 12, 2021)
 
