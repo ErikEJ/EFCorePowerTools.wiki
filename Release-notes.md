@@ -4,7 +4,7 @@
 
 **New features**
 
-* Option to scaffold files into schema folders #981 - thanks https://github.com/eminmesic
+* Option to scaffold files into schema folders #158 #981 - thanks https://github.com/eminmesic
 
 **Improvements**
 
