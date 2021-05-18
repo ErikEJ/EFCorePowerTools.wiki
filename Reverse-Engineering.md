@@ -123,8 +123,9 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Map Noda Time types with PostgreSQL and SQL Server [More PostgreSQL info](https://www.npgsql.org/efcore/mapping/nodatime.html) [More SQL Server info](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/)
 * Remove SQL default from bool columns (to avoid them being bool? see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
 * Use nullable reference types
-* Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
-* Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Generate-POCO-classes-for-use-with-micro-ORMs)
+* Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
+* Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
+* Use schema folders for generated POCO classes
 
 Click OK, and C# code with the desired options will be generated in the current project.  
 
