@@ -24,6 +24,12 @@
 * **BREAKING** Remove EDMX experimental feature #932
 * Shrink payload by downloading from NuGet on first run of reverse engineer tool
 
+**Bug fixes**
+
+* Invalid nullable types generated for navigations #967
+* Stop post processing Handlebars generated files #943
+
+
 # 2.5.636 (May 2, 2021)
 
 **New features**
