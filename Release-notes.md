@@ -8,6 +8,7 @@
 
 **Improvements**
 
+* **BREAKING** Always return `List<T>` from DbContextExtensions
 * Avoid swallowing reverse engineer tool launch errors
 * Revert (for now): Shrink payload by downloading from NuGet on first run of reverse engineer tool
 
