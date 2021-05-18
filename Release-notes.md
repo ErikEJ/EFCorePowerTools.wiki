@@ -27,8 +27,6 @@
 **Bug fixes**
 
 * Invalid nullable types generated for navigations #967
-* Stop post processing Handlebars generated files #943
-
 
 # 2.5.636 (May 2, 2021)
 
