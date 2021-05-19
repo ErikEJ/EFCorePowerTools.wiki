@@ -12,6 +12,9 @@
 * Avoid swallowing reverse engineer tool launch errors
 * Revert (for now): Shrink payload by downloading from NuGet on first run of reverse engineer tool
 
+**Bug fixes**
+
+* Renaming with "UseSchemaName" was broken #988
 
 # 2.5.649 (May 12, 2021)
 
