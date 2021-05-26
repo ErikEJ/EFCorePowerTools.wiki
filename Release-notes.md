@@ -12,9 +12,14 @@
 * Avoid swallowing reverse engineer tool launch errors
 * Revert (for now): Shrink payload by downloading from NuGet on first run of reverse engineer tool
 
+**Dependency updates**
+
+* Update reverse engineer tool to EF Core 6 preview 4
+
 **Bug fixes**
 
 * Renaming with "UseSchemaName" was broken #988
+* Removal of bool default did not work with Postgres #994
 
 # 2.5.649 (May 12, 2021)
 
