@@ -15,6 +15,7 @@
 **Dependency updates**
 
 * Update reverse engineer tool to EF Core 6 preview 4
+* Update modelling tool to EF Core 6 preview 4
 
 **Bug fixes**
 
