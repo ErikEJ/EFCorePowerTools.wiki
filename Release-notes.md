@@ -16,6 +16,7 @@
 
 * Update reverse engineer tool to EF Core 6 preview 4
 * Update modelling tool to EF Core 6 preview 4
+* Update Microsoft.Data.SqlClient to 2.1.3
 
 **Bug fixes**
 
