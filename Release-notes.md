@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.665 (May 30, 2021)
+
 **New features**
 
 * Option to scaffold files into schema folders #158 #981 - thanks https://github.com/eminmesic
