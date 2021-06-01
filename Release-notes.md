@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Warn if revengxx.exe is not found when launching #1000
+
 # 2.5.665 (May 30, 2021)
 
 **New features**
