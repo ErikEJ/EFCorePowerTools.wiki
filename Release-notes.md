@@ -5,6 +5,7 @@
 **Improvements**
 
 * Warn if revengxx.exe is not found when launching #1000
+* Check if required efrevengxx.exe is present before deciding to skip unpacking #1003
 
 # 2.5.665 (May 30, 2021)
 
