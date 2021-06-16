@@ -7,7 +7,7 @@
   * [Choose advanced options](#choose-advanced-options)
   * [Saving options and running the second time](#saving-options-and-running-the-second-time)
   * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
-  * [SQL Server stored procedures](#sql-server-stored-procedures)
+  * [SQL Server stored procedures and functions](#sql-server-stored-procedures)
   * [SQL Server Database project (.dacpac) mapping](#sql-server-database-project-dacpac-mapping)
   * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Custom renaming with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
@@ -145,6 +145,8 @@ All the generated code files are generated a partial classes, which will allow y
 
 The tool can map SQL Server stored procedures, by selecting them from the list of objects to scaffold. (support for .dacpac's is currently in preview). The stored procedure result mapping is limited to what [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql?view=sql-server-ver15) can handle, so not all stored procedures are supported. You can work around this by adding the missing properties in a partial class that extends the generated empty result set class.
 
+Scalar user defined functions are also mapped, for usage see the sample below:
+
 Sample usage of the generated code:
 
 ```csharp
@@ -159,6 +161,9 @@ using (var db = new NorthwindContext())
         Console.WriteLine($"Db contains {outOverallCount.Value} Customers.");
         foreach (var customer in customers)
             Console.WriteLine(customer.CustomerId);
+
+        // Use scalar functions inline in queries:
+        db.Orders.Select(o => o.Reference == NorthWindContext.GetReference(o.OrderName))
 }
 ```
 
