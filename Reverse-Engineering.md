@@ -163,7 +163,7 @@ using (var db = new NorthwindContext())
             Console.WriteLine(customer.CustomerId);
 
         // Use scalar functions inline in queries:
-        db.Orders.Select(o => o.Reference == NorthWindContext.GetReference(o.OrderName))
+        var result = db.Orders.Where(o => o.Reference == NorthWindContext.GetReference(o.OrderName)).ToList();
 }
 ```
 
