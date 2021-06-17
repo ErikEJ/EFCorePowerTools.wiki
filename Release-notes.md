@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Scaffold table valued functions #1006 - thanks https://github.com/MisinformedDNA
+* Perform regex name replacements on functions #1017 - thanks https://github.com/MisinformedDNA
+
 **Improvements**
 
 * Launch using `dotnet` iso .exe #1015
