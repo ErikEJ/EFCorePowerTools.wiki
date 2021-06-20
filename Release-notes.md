@@ -14,7 +14,7 @@
 
 **New features**
 
-* Support for Visual Studio 2022 added (preview) #1024
+* Support for Visual Studio 2022 Preview (experimental) #1024
 * Scaffold table valued functions #1006 - thanks https://github.com/MisinformedDNA (Twitter: https://twitter.com/misinformeddna )
 * Perform regex name replacements on functions #1017 - thanks https://github.com/MisinformedDNA
 
