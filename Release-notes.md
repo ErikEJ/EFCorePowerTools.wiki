@@ -4,7 +4,8 @@
 
 **New features**
 
-* Scaffold table valued functions #1006 - thanks https://github.com/MisinformedDNA
+* Support for Visual Studio 2022 added (preview) #1024
+* Scaffold table valued functions #1006 - thanks https://github.com/MisinformedDNA (Twitter: https://twitter.com/misinformeddna )
 * Perform regex name replacements on functions #1017 - thanks https://github.com/MisinformedDNA
 
 **Improvements**
@@ -15,6 +16,7 @@
 **Dependency updates**
 
 * Update DacFX to latest
+* Update to EF Core 6 preview 5
 
 # 2.5.665 (May 30, 2021)
 
