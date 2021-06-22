@@ -8,9 +8,7 @@
 
 **Dependency updates**
 
-* Update tools to EF Core 6.0 preview 5
-
-# 2.5.688 (June 20, 2021)
+# 2.5.691 (June 22, 2021)
 
 **New features**
 
@@ -26,6 +24,7 @@
 **Dependency updates**
 
 * Update DacFX to latest
+* Update tools to EF Core 6.0 preview 5
 
 # 2.5.665 (May 30, 2021)
 
