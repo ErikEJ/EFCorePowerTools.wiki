@@ -26,6 +26,10 @@
 * Update DacFX to latest
 * Update tools to EF Core 6.0 preview 5
 
+**Bug fixes**
+
+* Avoid removing folders when cleaning files
+
 # 2.5.665 (May 30, 2021)
 
 **New features**
