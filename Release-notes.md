@@ -8,7 +8,7 @@
 
 **Dependency updates**
 
-# 2.5.691 (June 22, 2021)
+# 2.5.692 (June 23, 2021)
 
 **New features**
 
