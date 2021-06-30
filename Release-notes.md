@@ -4,9 +4,13 @@
 
 **New features**
 
+* MySQL Pomelo provider added to EF Core 6 reverse engineering #1035
+
 **Improvements**
 
 **Dependency updates**
+
+* MySQL Pomelo provider for EF Core 5 updated #1035
 
 **Bug fixes**
 
