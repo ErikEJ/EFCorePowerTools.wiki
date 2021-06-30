@@ -8,6 +8,10 @@
 
 **Dependency updates**
 
+**Bug fixes**
+
+* Add better support for EF Core 6 reverse engineering #1036
+
 # 2.5.692 (June 23, 2021)
 
 **New features**
