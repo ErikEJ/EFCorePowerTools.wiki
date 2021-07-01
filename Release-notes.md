@@ -11,6 +11,7 @@
 **Dependency updates**
 
 * MySQL Pomelo provider for EF Core 5 updated #1035
+* Postgres provider for EF Core 6 updated
 
 **Bug fixes**
 
