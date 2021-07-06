@@ -4,6 +4,7 @@
 
 **New features**
 
+* Allow scaffolding of stored procedures only #1041, #1002, #713
 * MySQL Pomelo provider added to EF Core 6 reverse engineering #1035
 
 **Improvements**
