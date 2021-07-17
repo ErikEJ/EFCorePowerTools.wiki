@@ -20,6 +20,7 @@
 
 **Bug fixes**
 
+* Work around table names with single quotes #1047
 * Add better support for EF Core 6 reverse engineering #1036
 * List routine on bin collations #1037
 
