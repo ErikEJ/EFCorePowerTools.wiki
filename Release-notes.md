@@ -11,6 +11,7 @@
 **Improvements**
 
 * Improved UI for Advanced Options (with grouping)
+* System stored procedures excluded from being listed #1050
 
 **Dependency updates**
 
