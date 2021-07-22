@@ -439,7 +439,7 @@
 * Use data connection without saved password
 * Option (hidden - see wiki) to enable support for NodaTime types with Postgres
 * Option (hidden - see wiki) to enable support for spatial types with Postgres
-* Removed EF Core 2 reverse engineer (**BREAKING**) - you can download an older version that supports 2.2 [from here](https://ci.appveyor.com/api/buildjobs/78nan5d4o3k6q772/artifacts/EFCorePowerTools.vsix)
+* Removed EF Core 2 reverse engineer (**BREAKING**) - you can download an older version that supports 2.2 [from here](https://onedrive.live.com/?authkey=%21AFbxwHmb8vfMRsM&cid=47E59E4BEB70472B&id=47E59E4BEB70472B%21191272&parId=47E59E4BEB70472B%21124&o=OneUp)
 * Updated Handlebars library and templates (**BREAKING**) - see [workaround here](https://github.com/ErikEJ/EFCorePowerTools/issues/450)
 
 **Bug fixes**
