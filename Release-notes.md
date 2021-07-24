@@ -7,6 +7,7 @@
 * Allow scaffolding of stored procedures only (no tables) #1041, #1002, #713
 * Advanced option to remove the default DbContext constructor #1040
 * MySQL Pomelo provider added to EF Core 6 reverse engineering #1035
+* Save path to .sqlproj as a relative path #1052
 
 **Improvements**
 
