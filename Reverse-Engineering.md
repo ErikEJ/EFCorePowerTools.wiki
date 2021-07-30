@@ -240,9 +240,11 @@ An experimental ability to rename navigations is also available, for changes to 
 
 ## Using multiple DbContexts in the same project
 
-If you have multiple DbContexts in the same project, the tool supports multiple efpt.config.json files in the project root folder, as long as they follow the "efpt.*.config.json" naming pattern. So you could have two .config.json files named for example `efpt.config.json` and `efpt.Chinook.config.json`.
+If you have multiple DbContexts in the same project, the tool supports multiple `efpt.config.json` files in the project root folder, as long as they follow the "efpt.*.config.json" naming pattern. So you could have two .config.json files named for example `efpt.config.json` and `efpt.Chinook.config.json`.
 
-You can also have a renaming file (`efpt.renaming.json`) per DbContext in a project, if your rename the file following the same convention.
+Alternatively, you can have multiple files named `efpt.config.json` in individual folders in the project.
+
+You can also have a renaming file (`efpt.renaming.json`) per DbContext in a project, if your rename the file following the same convention (or lives in the same folder as the corresponding `efpt.config.json` file.
 
 Once you have multiple `efpt.*.config.json` files in your project, you will be prompted to select the file you want to use when you start the reverse engineer process. You can also right click the file and launch the reverse engineer tool directly from the context menu.
 
