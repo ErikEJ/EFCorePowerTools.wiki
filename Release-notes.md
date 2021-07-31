@@ -25,6 +25,7 @@
 * Work around table names with single quotes #1047
 * Add better support for EF Core 6 reverse engineering #1036
 * List routine on bin collations #1037
+* Make file cleanup less aggressive #1062
 
 # 2.5.692 (June 23, 2021)
 
@@ -46,7 +47,7 @@
 
 **Bug fixes**
 
-* Avoid removing folders when cleaning files
+* Avoid removing folders when cleaning files #
 
 # 2.5.665 (May 30, 2021)
 
