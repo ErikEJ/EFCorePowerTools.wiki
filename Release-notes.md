@@ -16,9 +16,9 @@
 
 **Dependency updates**
 
+* Update reverse engineering tool to EF Core 6 preview 6 (and .NET 6)
 * Update modelling tool to EF Core 6 preview 6 (and .NET 6)
 * MySQL Pomelo provider for EF Core 5 updated #1035
-* Postgres provider for EF Core 6 updated
 
 **Bug fixes**
 
