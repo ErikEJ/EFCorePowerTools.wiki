@@ -11,6 +11,7 @@
 
 **Improvements**
 
+* Escape C# keywords with "@" in generated code #1073
 * Use InputOutput SqlParameter direction for OUTPUT parameters from stored procedures #1069
 * Improved UI for Advanced Options (with grouping)
 * System stored procedures excluded from being listed #1050
