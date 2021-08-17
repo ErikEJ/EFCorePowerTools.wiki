@@ -15,6 +15,7 @@
 * Use InputOutput SqlParameter direction for OUTPUT parameters from stored procedures #1069
 * Improved UI for Advanced Options (with grouping)
 * System stored procedures excluded from being listed #1050
+* Some missing translations to Chinese added
 
 **Dependency updates**
 
