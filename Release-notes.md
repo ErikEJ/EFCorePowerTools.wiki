@@ -11,8 +11,8 @@
 
 **Improvements**
 
+* Use SDTE iso DTE, in attempt to solve #1046
 * Escape C# keywords with "@" in generated code #1073
-* Use InputOutput SqlParameter direction for OUTPUT parameters from stored procedures #1069
 * Improved UI for Advanced Options (with grouping)
 * System stored procedures excluded from being listed #1050
 * Some missing translations to Chinese added
