@@ -11,7 +11,7 @@
 
 **Improvements**
 
-* Use SDTE iso DTE, in attempt to solve #1046
+* Remove usage of EnvDTE to solve crashes on some VS 2022 systems #1046
 * Escape C# keywords with "@" in generated code #1073
 * Improved UI for Advanced Options (with grouping)
 * System stored procedures excluded from being listed #1050
@@ -19,7 +19,6 @@
 
 **Dependency updates**
 
-* Update to latest VS SDK, in attempt to solve #1046
 * Update reverse engineering tool to EF Core 6 preview 7 (and .NET 6)
 * Update modelling tool to EF Core 6 preview 7 (and .NET 6)
 * MySQL Pomelo provider for EF Core 5 updated #1035
