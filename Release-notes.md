@@ -16,6 +16,7 @@
 * Improved UI for Advanced Options (with grouping)
 * System stored procedures excluded from being listed #1050
 * Some missing translations to Chinese added
+* NuGet package installation now done by "dotnet add package" to avoid VS 2022 dependency issues #1085
 
 **Dependency updates**
 
