@@ -10,8 +10,6 @@
 
 **Bug fixes**
 
-* Be tolerant to broken Server Explorer storage #1087
-
 # 2.5.749 (September 5, 2021)
 
 **New features**
@@ -43,6 +41,7 @@
 * Add better support for EF Core 6 reverse engineering #1036
 * List routine on bin collations #1037
 * Make file cleanup less aggressive #1062
+* Be tolerant to broken Server Explorer storage #1087
 
 # 2.5.692 (June 23, 2021)
 
