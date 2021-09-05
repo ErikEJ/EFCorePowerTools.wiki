@@ -14,6 +14,8 @@
 
 **Bug fixes**
 
+* Be tolerant to broken Server Explorer storage #1074
+
 # 2.5.744 (September 3, 2021)
 
 **New features**
