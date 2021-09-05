@@ -4,11 +4,7 @@
 
 **New features**
 
-
 **Improvements**
-
-* Lower SDK dependency to 16.9
-* Make status bar message re errors clearer
 
 **Dependency updates**
 
@@ -16,7 +12,7 @@
 
 * Be tolerant to broken Server Explorer storage #1087
 
-# 2.5.744 (September 3, 2021)
+# 2.5.749 (September 5, 2021)
 
 **New features**
 
@@ -33,6 +29,7 @@
 * System stored procedures excluded from being listed #1050
 * Some missing translations to Chinese added
 * NuGet package installation now done by "dotnet add package" to avoid VS 2022 dependency issues #1085
+* Make status bar message re errors clearer
 
 **Dependency updates**
 
