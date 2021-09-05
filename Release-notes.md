@@ -10,7 +10,7 @@
 
 **Bug fixes**
 
-# 2.5.749 (September 5, 2021)
+# 2.5.750 (September 5, 2021)
 
 **New features**
 
