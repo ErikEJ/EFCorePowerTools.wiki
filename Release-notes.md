@@ -4,7 +4,11 @@
 
 **New features**
 
+
 **Improvements**
+
+* Lower SDK dependency to 16.9
+* Make status bar message re errors clearer
 
 **Dependency updates**
 
