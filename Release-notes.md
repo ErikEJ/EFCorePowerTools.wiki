@@ -4,6 +4,16 @@
 
 **New features**
 
+**Improvements**
+
+**Dependency updates**
+
+**Bug fixes**
+
+# 2.5.744 (September 3, 2021)
+
+**New features**
+
 * Allow scaffolding of stored procedures only (no tables) #1041, #1002, #713
 * Advanced option to remove the default DbContext constructor #1040
 * MySQL Pomelo provider added to EF Core 6 reverse engineering #1035
