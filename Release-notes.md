@@ -8,6 +8,8 @@
 
 **Dependency updates**
 
+* Update Firebird and Oracle EF5 providers to latest release
+
 **Bug fixes**
 
 # 2.5.750 (September 5, 2021)
