@@ -6,9 +6,11 @@
 
 **Improvements**
 
+* Add support nullable reference types with Handlebars templates #1090
+
 **Dependency updates**
 
-* Update Firebird and Oracle EF5 providers to latest release
+* Update Firebird and Oracle EF Core 5 providers to latest release
 
 **Bug fixes**
 
