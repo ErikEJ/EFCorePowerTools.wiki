@@ -14,6 +14,8 @@
 
 **Bug fixes**
 
+* Fix bad default namespace #1097
+
 # 2.5.750 (September 5, 2021)
 
 **New features**
