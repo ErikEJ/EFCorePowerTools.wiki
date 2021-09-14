@@ -11,6 +11,7 @@
 **Dependency updates**
 
 * Update Firebird and Oracle EF Core 5 providers to latest release
+* Update EF Core 6 modelling tool to RC 1
 
 **Bug fixes**
 
