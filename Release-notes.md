@@ -16,6 +16,7 @@
 **Bug fixes**
 
 * Fix bad default namespace #1097
+* Fix bad project resolution on config file context menu #1098
 
 # 2.5.750 (September 5, 2021)
 
