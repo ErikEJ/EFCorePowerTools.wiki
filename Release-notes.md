@@ -6,6 +6,14 @@
 
 **Improvements**
 
+**Dependency updates**
+
+**Bug fixes**
+
+# 2.5.758 (September 16, 2021)
+
+**Improvements**
+
 * Add support nullable reference types with Handlebars templates #1090
 
 **Dependency updates**
