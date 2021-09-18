@@ -4,6 +4,8 @@
 
 **New features**
 
+* Reverse engineer many to many tables without an explicit entity (EF Core 6 only) #501
+
 **Improvements**
 
 **Dependency updates**
