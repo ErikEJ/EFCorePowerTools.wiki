@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Enable reverse engineering of a .dacpac for EF Core 6
+
 **Dependency updates**
 
 **Bug fixes**
