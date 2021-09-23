@@ -4,6 +4,8 @@
 
 **New features**
 
+* Added support for NodaTime with SQL Server for EF Core 6
+
 **Improvements**
 
 **Dependency updates**
