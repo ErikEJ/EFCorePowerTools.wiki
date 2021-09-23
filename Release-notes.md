@@ -1,5 +1,7 @@
 [Daily build download](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
+[Latest release](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
+
 # vNext (Daily build)
 
 **New features**
