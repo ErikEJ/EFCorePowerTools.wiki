@@ -14,6 +14,8 @@
 
 **Bug fixes**
 
+* Handlebars lib reverted to 5.0.1 due to regression 
+
 # 2.5.758 (September 16, 2021)
 
 **Improvements**
