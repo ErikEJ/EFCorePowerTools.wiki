@@ -4,19 +4,27 @@
 
 **New features**
 
+**Improvements**
+
+**Dependency updates**
+
+**Bug fixes**
+
+# 2.5.774 (September 23, 2021)
+
+**New features**
+
 * Reverse engineer many to many tables without an explicit entity (EF Core 6 only) #501
 
 **Improvements**
 
 * Enable reverse engineering of a .dacpac for EF Core 6
 
-**Dependency updates**
-
 **Bug fixes**
 
 * Initialize errors caused crash in Telemetry call
 * Handlebars lib reverted to 5.0.1 due to regression
- 
+* Removed support for nullable type with Handlebars, and reverted fix for localization issue, pending fix in Handlebars library
 
 # 2.5.758 (September 16, 2021)
 
