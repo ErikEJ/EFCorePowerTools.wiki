@@ -12,7 +12,11 @@
 
 **Dependency updates**
 
+* Update to Handlebars 5.0.4, fixes #1090, #1093, #1109
+
 **Bug fixes**
+
+Fixes 
 
 # 2.5.774 (September 23, 2021)
 
