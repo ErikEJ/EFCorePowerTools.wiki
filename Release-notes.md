@@ -12,7 +12,9 @@
 
 **Dependency updates**
 
-* Update to Handlebars 5.0.4, fixes #1090, #1093, #1109
+* Update PostgreSQL provider for EF Core 6 to RC 1
+
+* Update to Handlebars 5.0.4, fixes #1090, #1109
 
 **Bug fixes**
 
