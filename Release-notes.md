@@ -18,8 +18,6 @@
 
 **Bug fixes**
 
-Fixes 
-
 # 2.5.774 (September 23, 2021)
 
 **New features**
