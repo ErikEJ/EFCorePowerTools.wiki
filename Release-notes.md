@@ -18,6 +18,7 @@
 
 **Bug fixes**
 
+* Fix bad DbContext splitting with EF Core 6 RC1 reverse engineering #1123
 * Fix bad migration build logic #1121 #1122
 
 # 2.5.774 (September 23, 2021)
