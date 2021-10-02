@@ -18,6 +18,8 @@
 
 **Bug fixes**
 
+* Fix bad migration build logic #1121 #1122
+
 # 2.5.774 (September 23, 2021)
 
 **New features**
