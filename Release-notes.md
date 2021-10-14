@@ -11,7 +11,7 @@
 **Dependency updates**
 
 * Added support for NodaTime with SQL Server for EF Core 6
-* Update PostgreSQL provider for EF Core 6 to RC 1
+* Update PostgreSQL provider for EF Core 6 to RC 2
 * Update Pomelo MySQL provider for EF Core 6 to preview-7
 * Update to Handlebars 5.0.4, fixes #1090, #1109
 
