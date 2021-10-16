@@ -6,14 +6,18 @@
 
 **New features**
 
+* Added support for NodaTime with SQL Server for EF Core 6
+
 **Improvements**
 
 **Dependency updates**
 
-* Added support for NodaTime with SQL Server for EF Core 6
-* Update PostgreSQL provider for EF Core 6 to RC 2
-* Update Pomelo MySQL provider for EF Core 6 to preview-7
+* Update modelling tool for EF Core 6 to RC2
+* Update reveng tool for EF Core 6 to latest daily
+* Update PostgreSQL provider for EF Core 6 to RC2
+* Update Pomelo MySQL provider for EF Core 6 to preview 7 provider
 * Update to Handlebars 5.0.4, fixes #1090, #1109
+* Update SqlClient to 2.1.4
 
 **Bug fixes**
 
