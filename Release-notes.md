@@ -10,6 +10,8 @@
 
 **Improvements**
 
+* Enable using Input/Output parameters when mapping SQL Server stored procedures #1069 #1142
+
 **Dependency updates**
 
 * Update modelling tool for EF Core 6 to RC2
