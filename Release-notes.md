@@ -6,6 +6,7 @@
 
 **New features**
 
+* Made reverse engineer file cleanup optional (via Tools/Options) (default is on) #1148
 * Added support for NodaTime with SQL Server for EF Core 6
 
 **Improvements**
