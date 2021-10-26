@@ -12,6 +12,7 @@
 **Improvements**
 
 * Enable using Input/Output parameters when mapping SQL Server stored procedures #1069 #1142
+* Ignore empty column names in table list code #1152
 
 **Dependency updates**
 
