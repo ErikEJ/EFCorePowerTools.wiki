@@ -252,3 +252,10 @@ Once you have multiple `efpt.*.config.json` files in your project, you will be p
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/contextmenu.png)
 
+## Avanced Visual Studio options
+
+In addition to the options mentioned above, there are a couple of "global" options available, that affects the behaviour of the reverse engineering process:
+
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/options.png)
+
+
