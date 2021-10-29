@@ -27,6 +27,7 @@
 
 * Fix bad DbContext splitting with EF Core 6 RC1 reverse engineering #1123
 * Fix bad migration tool build logic #1121 #1122
+* Ensure that check for 'VIEW DEFINITION' actually runs
 
 # 2.5.774 (September 23, 2021)
 
