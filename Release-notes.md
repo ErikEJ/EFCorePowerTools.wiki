@@ -25,6 +25,7 @@
 
 **Bug fixes**
 
+* Fix missing support for nullable reference types with EF Core 6
 * Fix bad DbContext splitting with EF Core 6 RC1+ reverse engineering #1123
 * Fix bad migration tool build logic #1121 #1122
 * Ensure that check for 'VIEW DEFINITION' actually runs #1148
