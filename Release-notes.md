@@ -1,6 +1,6 @@
-[Daily build download](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
+[Daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
-[Latest release](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
+[Latest official release](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
 
 # vNext (Daily build)
 
@@ -25,9 +25,9 @@
 
 **Bug fixes**
 
-* Fix bad DbContext splitting with EF Core 6 RC1 reverse engineering #1123
+* Fix bad DbContext splitting with EF Core 6 RC1+ reverse engineering #1123
 * Fix bad migration tool build logic #1121 #1122
-* Ensure that check for 'VIEW DEFINITION' actually runs
+* Ensure that check for 'VIEW DEFINITION' actually runs #1148
 
 # 2.5.774 (September 23, 2021)
 
