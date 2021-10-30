@@ -42,8 +42,6 @@ Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, Pos
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
-Choose the target EF Core version from the drop-down.
-
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
 To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, see below.
@@ -63,6 +61,8 @@ You can use the drop-down button to add additional data sources, for providers/d
 To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
 
 To use **Firebird** or **PostgreSQL**, manually add a Firebird or PostgreSQL connection string.
+
+You can also target other EF Core versions from this dialog.
 
 ## Choose database objects
 
