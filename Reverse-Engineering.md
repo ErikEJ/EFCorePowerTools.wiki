@@ -22,7 +22,7 @@ I have blogged about some of the [known issues (and workarounds) here](https://e
 
 For reverse engineering against a SQL Server/Azure SQL Database, the account used must have `VIEW DEFINITION` rights in the selected database. 
 
-Run this SQL statement to confirm: `SELECT HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'VIEW DEFINITION')`
+Run this [SQL statement](https://docs.microsoft.com/sql/t-sql/functions/has-perms-by-name-transact-sql) to confirm: `SELECT HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'VIEW DEFINITION')`
 
 The core reverse engineering engine is also available as [an undocumented .NET Core 3.1 command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
 
