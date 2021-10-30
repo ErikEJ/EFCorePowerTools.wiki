@@ -46,9 +46,7 @@ To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
-To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog.
-
-To use **PostgreSQL**, install [the Npgsql PostgreSQL Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
+To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, see below.
 
 To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
@@ -64,7 +62,7 @@ You can use the drop-down button to add additional data sources, for providers/d
 
 To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
 
-To use **Firebird**, manually add a Firebird connection string.
+To use **Firebird** or **PostgreSQL**, manually add a Firebird or PostgreSQL connection string.
 
 ## Choose database objects
 
