@@ -20,7 +20,9 @@ Reverse engineering requires the [.NET Core 3.1 x64](https://dotnet.microsoft.co
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
-For reverse engineering against a SQL Server/Azure SQL Database, the account used must have `VIEW DEFINITION` rights in the selected database. Run this SQL statement to confirm: `SELECT HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'VIEW DEFINITION')`
+For reverse engineering against a SQL Server/Azure SQL Database, the account used must have `VIEW DEFINITION` rights in the selected database. 
+
+Run this SQL statement to confirm: `SELECT HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'VIEW DEFINITION')`
 
 The core reverse engineering engine is also available as [an undocumented .NET Core 3.1 command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
 
