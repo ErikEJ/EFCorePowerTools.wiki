@@ -42,7 +42,7 @@ Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, Pos
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
-To use EF Core 3 based reverse engineering, uncheck `Use EF Core 5`.
+Choose the target EF Core version from the drop-down.
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
