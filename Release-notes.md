@@ -7,6 +7,8 @@
 **New features**
 
 * Made reverse engineer file cleanup optional (via Tools/Options) (default is on) #1148
+* Made persistence of connection name optional (default is on) #1162
+* Added possibility to supply own CodeTemplates.zip in root of project #1159
 * Added support for NodaTime with SQL Server for EF Core 6
 
 **Improvements**
@@ -16,7 +18,7 @@
 
 **Dependency updates**
 
-* Update modelling tool for EF Core 6 to RC2
+* Update modeling tool for EF Core 6 to RC2
 * Update reveng tool for EF Core 6 to latest daily
 * Update PostgreSQL provider for EF Core 6 to RC2
 * Update Pomelo MySQL provider for EF Core 6 to preview 7 provider
