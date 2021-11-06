@@ -185,6 +185,8 @@ The tool can derive a model from a .dacpac file, this works very well for tables
 
 If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
 
+You can supply your own code templates, by placing a CodeTemplates.zip file at the root of your project.
+
 For example, there is a Properties.hbs template in CSharpEntityType/Partials that you can customize to use List<T> instead of ICollection<T>:
 `public List<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
 
