@@ -15,6 +15,7 @@
 
 * Enable using Input/Output parameters when mapping SQL Server stored procedures #1069 #1142
 * Ignore empty column names in table list code #1152
+* Detect if nullable is enabled in project, and use it #1164
 
 **Dependency updates**
 
