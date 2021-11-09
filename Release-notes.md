@@ -19,10 +19,10 @@
 
 **Dependency updates**
 
-* Update modeling tool for EF Core 6 to RC2
-* Update reveng tool for EF Core 6 to latest daily
+* Update modeling tool for EF Core 6 to RTM
+* Update reveng tool for EF Core 6 to RTM
 * Update PostgreSQL provider for EF Core 6 to RC2
-* Update Pomelo MySQL provider for EF Core 6 to preview 7 provider
+* Update Pomelo MySQL provider for EF Core 6 to RC 1 provider
 * Update to Handlebars 5.0.4, fixes #1090, #1109
 * Update SqlClient to 2.1.4
 
