@@ -17,7 +17,7 @@
 
 * Config file context menus were broken #1169
 
-# 2.5.774 (September 23, 2021)
+# 2.5.815 (November 9, 2021)
 
 **New features**
 
