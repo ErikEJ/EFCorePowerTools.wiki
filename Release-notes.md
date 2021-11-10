@@ -8,7 +8,8 @@
 
 **Improvements**
 
-Remove "preview" from EF Core 6 reverse engineer option
+* Remove "preview" from EF Core 6 reverse engineer option
+* Revert automatic Nullable option
 
 **Dependency updates**
 
