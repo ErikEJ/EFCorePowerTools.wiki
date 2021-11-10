@@ -6,6 +6,20 @@
 
 **New features**
 
+**Improvements**
+
+Remove "preview" from EF Core 6 reverse engineer option
+
+**Dependency updates**
+
+**Bug fixes**
+
+* Config file context menus were broken #1169
+
+# 2.5.774 (September 23, 2021)
+
+**New features**
+
 * Made reverse engineer file cleanup optional (via Tools/Options) (default is on) #1148
 * Made persistence of connection name optional (default is on) #1162
 * Added possibility to supply own CodeTemplates.zip in root of project #1159
