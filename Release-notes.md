@@ -6,12 +6,19 @@
 
 **New features**
 
+* Nodatime support for Sqlite added (EF Core 5 & 6)
+
 **Improvements**
 
 * Remove "preview" from EF Core 6 reverse engineer option
 * Revert automatic Nullable option
 
 **Dependency updates**
+
+* Pomelo EF Core 5 provider updated
+* Oracle EF Core 5 provider updated
+* Pomelo EF Core 6 provider updated to RTM
+* Postgres EF Core 6 provider updated to RTM
 
 **Bug fixes**
 
