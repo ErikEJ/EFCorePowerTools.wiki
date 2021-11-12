@@ -250,7 +250,7 @@ An experimental ability to rename navigations is also available, for changes to 
 
 ## Using multiple DbContexts in the same project
 
-To generate code for multiple DbContexts in the same project, make sure to use a separate project folder for each DbContext, so the files do not overlap and get overwritten.
+To generate code for multiple DbContexts in the same project, make sure to use a separate project folder for each DbContext and set of Entity classes, so the files do not overlap and get overwritten.
 
 If you have multiple DbContexts in the same project, the tool supports multiple `efpt.config.json` files in the project root folder, as long as they follow the "efpt.*.config.json" naming pattern. So you could have two .config.json files named for example `efpt.config.json` and `efpt.Chinook.config.json`.
 
