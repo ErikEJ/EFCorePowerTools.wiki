@@ -6,6 +6,16 @@
 
 **New features**
 
+**Improvements**
+
+**Dependency updates**
+
+**Bug fixes**
+
+# 2.5.821 (November 13, 2021)
+
+**New features**
+
 * Nodatime support for Sqlite added (EF Core 5 & 6)
 
 **Improvements**
