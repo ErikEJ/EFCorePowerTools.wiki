@@ -12,7 +12,7 @@
 
 **Bug fixes**
 
-# 2.5.822 (November 15, 2021)
+# 2.5.827 (November 15, 2021)
 
 **New features**
 
