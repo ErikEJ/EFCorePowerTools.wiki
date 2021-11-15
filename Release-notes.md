@@ -12,7 +12,7 @@
 
 **Bug fixes**
 
-# 2.5.821 (November 13, 2021)
+# 2.5.822 (November 15, 2021)
 
 **New features**
 
@@ -32,7 +32,7 @@
 
 **Bug fixes**
 
-* Config file context menus were broken #1169
+* Config file context menus were broken #1169 and #1182
 
 # 2.5.815 (November 9, 2021)
 
