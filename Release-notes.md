@@ -12,6 +12,10 @@
 
 **Bug fixes**
 
+# 2.5.832 (November 16, 2021)
+
+**Bug fixes**
+
 * Dacpac reverse engineer was broken with EF Core 6 #1183
 * Revert change to DbContextExtensions #1185
 
