@@ -12,6 +12,8 @@
 
 **Bug fixes**
 
+* Getting DDL script was broken with EF Core 6 #1187
+
 # 2.5.832 (November 16, 2021)
 
 **Bug fixes**
