@@ -54,9 +54,11 @@ To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/
 
 To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
 
+You can also target other EF Core versions from this dialog.
+
 ### Ad hoc connections
 
-You can use the drop-down button to add additional data sources, for providers/database engines that do not have proper DDEX provider. The connections created with this dialog are stored in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
+You can use the drop-down button to add additional data sources, for providers/database engines that do not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
@@ -64,9 +66,7 @@ You can use the drop-down button to add additional data sources, for providers/d
 
 To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
 
-To use **Firebird** or **PostgreSQL**, manually add a Firebird or PostgreSQL connection string.
-
-You can also target other EF Core versions from this dialog.
+To use **Firebird**, **MySQL** or **PostgreSQL**, manually add a Firebird, MySQL or PostgreSQL connection string.
 
 ## Choose database objects
 
