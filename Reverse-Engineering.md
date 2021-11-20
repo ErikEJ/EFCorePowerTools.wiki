@@ -54,7 +54,7 @@ To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/
 
 To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
 
-**Ad hoc connections**
+### Ad hoc connections
 
 You can use the drop-down button to add additional data sources, for providers/database engines that do not have proper DDEX provider. The connections created with this dialog are stored in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
