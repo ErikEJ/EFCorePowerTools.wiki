@@ -56,7 +56,7 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.c
 
 You can also target other EF Core versions from this dialog.
 
-### Ad hoc connections
+### Custom connections
 
 You can use the drop-down button to add additional data sources, for providers/database engines that do not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
