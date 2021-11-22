@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Improve stored procedure SqlParameter generation to varTime and money/smallmoney types
+
 **Dependency updates**
 
 **Bug fixes**
