@@ -6,6 +6,8 @@
 
 **New features**
 
+* Support for MySQL adhoc connections
+
 **Improvements**
 
 * Improve stored procedure SqlParameter generation to varTime and money/smallmoney types
