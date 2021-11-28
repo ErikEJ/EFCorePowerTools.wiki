@@ -7,10 +7,11 @@
 **New features**
 
 * Support for MySQL adhoc connections
+* Ability to generate a proper entity for many-to-many tables with EF Core 6 #1184
 
 **Improvements**
 
-* Improve stored procedure SqlParameter generation to varTime and money/smallmoney types
+* Improve stored procedure SqlParameter generation for varTime and money/smallmoney types
 
 **Dependency updates**
 
