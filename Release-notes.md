@@ -9,7 +9,8 @@
 * Ability to reverse engineer SQL Server stored procedures with multiple result sets, [opt in for now](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#advanced-visual-studio-options) #1196
 * Support for MySQL adhoc connections
 * Ability to generate a proper entity for many-to-many tables with EF Core 6 #1184
-* Firebird EF Core 6 reverse engineering enabled 
+* Firebird EF Core 6 reverse engineering enabled
+* Oracle EF Core 6 reverse engineering enabled
 
 **Improvements**
 
