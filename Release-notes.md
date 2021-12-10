@@ -14,6 +14,7 @@
 
 **Improvements**
 
+* HandleBars templates are now available per folder with a efpt.config.json file #1070
 * Improve stored procedure SqlParameter generation for varTime and money/smallmoney types
 
 **Dependency updates**
