@@ -153,7 +153,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ## SQL Server stored procedures
 
-The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold. (support for .dacpac's is currently in preview). The stored procedure result mapping is limited to what [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql?view=sql-server-ver15) can handle, so not all stored procedures are supported. You can work around this by adding the missing properties in a partial class that extends the generated empty result set class.
+The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold. (support for .dacpac's is currently in preview). The stored procedure result mapping is limited to what [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql?view=sql-server-ver15) can handle, so not all stored procedures are supported. You can work around this by adding the missing properties in a partial class that extends the generated empty result set class. Support for mapping multiple result sets is currently in preview and you must opt-in.
 
 Scalar and table valued user defined functions are also mapped, for usage see the sample below:
 
