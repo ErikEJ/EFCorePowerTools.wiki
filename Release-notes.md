@@ -25,6 +25,7 @@
 
 * Add missing `#nullable disable` to EF Core 6 generated code #1213
 * Getting DDL script was broken with EF Core 6 #1187
+* Added missing using to Functions code #1218
 
 # 2.5.832 (November 16, 2021)
 
