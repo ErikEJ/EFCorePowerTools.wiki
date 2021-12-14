@@ -11,6 +11,7 @@
 * Ability to generate a proper entity for many-to-many tables with EF Core 6 #1184
 * Firebird EF Core 6 reverse engineering enabled
 * Oracle EF Core 6 reverse engineering enabled
+* Handlebars support for EF Core 6 added
 
 **Improvements**
 
