@@ -20,6 +20,7 @@
 
 **Dependency updates**
 
+* Update to EF Core 6.0.1
 * Update NPgSQL provider to 6.0.1
 
 **Bug fixes**
