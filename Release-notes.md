@@ -5,6 +5,13 @@
 # vNext (Daily build)
 
 **New features**
+**Improvements**
+**Dependency updates**
+**Bug fixes**
+
+# 2.5.866 (December 18, 2021)
+
+**New features**
 
 * Ability to reverse engineer SQL Server stored procedures with multiple result sets, [opt in for now](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#advanced-visual-studio-options) #1196
 * Support for MySQL and Oracle custom connections
