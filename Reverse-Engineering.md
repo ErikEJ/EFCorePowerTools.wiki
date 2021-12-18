@@ -248,8 +248,6 @@ For an example of a programmatic approach to create the efpt.renaming.json file,
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
 
-An experimental ability to rename navigations is also available, for changes to the file, see [this PR sample](https://github.com/ErikEJ/EFCorePowerTools/pull/738/files#diff-61e157bf117d2c7aae65b26202c7288143385649c9430f40b6fddd3707cd407b)
-
 ## Using multiple DbContexts in the same project
 
 To generate code for multiple DbContexts in the same project, make sure to use a separate project folder for each DbContext and set of Entity classes, so the files do not overlap and get overwritten.
