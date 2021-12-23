@@ -5,9 +5,16 @@
 # vNext (Daily build)
 
 **New features**
+
 **Improvements**
+
 **Dependency updates**
+
+# Update to Handelbars 6.0.2, fixes #1217 #77 #1093
+
 **Bug fixes**
+
+* Do not emit "#nullable disable" into legacy project types #1228
 
 # 2.5.866 (December 18, 2021)
 
