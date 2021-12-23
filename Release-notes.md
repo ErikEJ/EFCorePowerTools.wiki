@@ -10,7 +10,7 @@
 
 **Dependency updates**
 
-# Update to Handelbars 6.0.2, fixes #1217 #77 #1093
+* Update to Handelbars 6.0.2, fixes #1217 #77 #1093
 
 **Bug fixes**
 
