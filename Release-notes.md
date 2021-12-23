@@ -14,6 +14,7 @@
 
 **Bug fixes**
 
+* Skip unnamed columns in stored procedure result classes #1233
 * Do not emit "#nullable disable" into legacy project types #1228
 
 # 2.5.866 (December 18, 2021)
