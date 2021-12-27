@@ -10,13 +10,13 @@
 
 **Dependency updates**
 
-* Update to Handelbars 6.0.2, fixes bad commnent handling #1217 #77 #1093
+* Update to Handlebars 6.0.2, fixes bad XML comment handling #1217 #77 #1093
 
 **Bug fixes**
 
 * Skip unnamed columns in stored procedure result classes #1233
-* Do not emit "#nullable disable" into legacy project types #1228
 * Always include a stored procedure result set, even when discovery fails #1236
+* Do not emit "#nullable disable" into legacy project types #1228
 
 # 2.5.866 (December 18, 2021)
 
