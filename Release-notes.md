@@ -10,6 +10,12 @@
 
 **Dependency updates**
 
+**Bug fixes**
+
+# 2.5.877 (December 30, 2021)
+
+**Dependency updates**
+
 * Update to Handlebars 6.0.2, fixes bad XML comment handling #1217 #77 #1093
 
 **Bug fixes**
