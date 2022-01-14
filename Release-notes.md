@@ -12,6 +12,8 @@
 
 **Bug fixes**
 
+* Fix some .sqlproj build failures (fix does not cover all scenarios) #1241
+
 # 2.5.877 (December 30, 2021)
 
 **Dependency updates**
