@@ -268,11 +268,11 @@ Once you have multiple `efpt.*.config.json` files in your project, you will be p
 
 In addition to the options mentioned above, there are a couple of "global" options available, that affects the behaviour of the reverse engineering process:
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/options.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/options2.png)
 
 - Open Generated DbContext: Set this to **False** if you do not want the genrated DbContext to open after reverse engineering.
 - Run Cleanup of Obsolete files: Set this to **False** if you do not want to have the tool to remove files that are no longer in use.
 - Save Connection Name: Set this to False if you want to avoid persisting the database connection name in the efpt.config.json file
 - Discover multiple result sets from SQL stored procedures: Set to true to try out the preview feature
-
+- Merge .dacpac: Merge .dacpac files that depend on each other into a single file
 
