@@ -8,6 +8,8 @@
 
 **Improvements**
 
+* Made .dacpac merge optional (breaking change) #1242
+
 **Dependency updates**
 
 **Bug fixes**
