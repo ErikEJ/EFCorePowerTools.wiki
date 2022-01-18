@@ -14,6 +14,7 @@
 
 **Bug fixes**
 
+* Using geometry or geography as stored procedure parameters caused crash #1247
 * Fix some .sqlproj build failures (fix does not cover all scenarios) #1241
 
 # 2.5.877 (December 30, 2021)
