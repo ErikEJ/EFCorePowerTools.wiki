@@ -6,6 +6,8 @@
 
 **New features**
 
+* Include Interface "contract" in stored procedure generated code
+
 **Improvements**
 
 * Made .dacpac merge optional (breaking change) #1242
