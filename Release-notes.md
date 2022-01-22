@@ -7,6 +7,7 @@
 **New features**
 
 * Include Interface "contract" in stored procedure generated code
+* Added support for mapping SQL Server hierarchyid in entities and stored procedure parameter #1240
 
 **Improvements**
 
