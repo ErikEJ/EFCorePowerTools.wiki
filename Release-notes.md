@@ -19,6 +19,7 @@
 
 * Using geometry or geography as stored procedure parameters caused crash #1247
 * Fix some .sqlproj build failures (fix does not cover all scenarios) #1241
+* EF Core 6 SQL Server dacpac NuGet package was broken #1261
 
 # 2.5.877 (December 30, 2021)
 
