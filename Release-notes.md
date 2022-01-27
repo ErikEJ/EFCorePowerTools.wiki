@@ -16,6 +16,9 @@
 
 **Dependency updates**
 
+* Update Firebird, Oracle and Pomelo EF Core 5 and 6 providers
+* Update Handlebars to 6.0.3 - bug fix for missing HasKey()
+
 **Bug fixes**
 
 * Using geometry or geography as stored procedure parameters caused crash #1247
