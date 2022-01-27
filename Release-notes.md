@@ -11,6 +11,7 @@
 
 **Improvements**
 
+* Dacpac Nuget package now supports schema parameter #1262
 * Made .dacpac merge optional (breaking change) #1242
 
 **Dependency updates**
