@@ -18,6 +18,8 @@
 
 * Update Firebird, Oracle and Pomelo EF Core 5 and 6 providers
 * Update Handlebars to 6.0.3 - bug fix for missing HasKey()
+* Update DacFX to 160 RTM
+* Update EF Core to 6.0.2 (reverse engineer)
 
 **Bug fixes**
 
