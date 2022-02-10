@@ -5,6 +5,13 @@
 # vNext (Daily build)
 
 **New features**
+**Improvements**
+**Dependency updates**
+**Bug fixes**
+
+# 2.5.908 (February 10, 2022)
+
+**New features**
 
 * Include Interface "contract" in stored procedure generated code
 * Added support for mapping SQL Server hierarchyid in entities and stored procedure parameter #1240
