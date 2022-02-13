@@ -6,7 +6,9 @@
 
 **New features**
 **Improvements**
+
 **Dependency updates**
+* Update to Community.MvvmToolkit from MvvmLight
 
 **Bug fixes**
 * Fix bug with table splitting in EF Core 6, when you have a table that participates in multiple many to many relationships #1274
