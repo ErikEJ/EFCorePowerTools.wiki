@@ -11,7 +11,6 @@
 * Stored procedure scaffolding now supports transactions and custom execution strategies, **potentially breaking** #1282
 
 **Dependency updates**
-* Update to Community.MvvmToolkit from MvvmLight #1273
 
 **Bug fixes**
 * Fix bug with table splitting in EF Core 6, when you have a table that participates in multiple many to many relationships #1274
