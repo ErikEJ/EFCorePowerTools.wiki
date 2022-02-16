@@ -13,6 +13,8 @@
 **Dependency updates**
 
 **Bug fixes**
+
+* Pluralization for EF Core 3.1 was broken #1290
 * Fix bug with table splitting in EF Core 6, when you have a table that participates in multiple many to many relationships #1274
 
 # 2.5.908 (February 10, 2022)
