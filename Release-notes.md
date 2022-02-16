@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Stored procedure scaffolding now supports transactions and custom execution strategies, *potentially breaking* #1282
+* Stored procedure scaffolding now supports transactions and custom execution strategies, **potentially breaking** #1282
 
 **Dependency updates**
 * Update to Community.MvvmToolkit from MvvmLight #1273
