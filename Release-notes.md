@@ -5,13 +5,16 @@
 # vNext (Daily build)
 
 **New features**
+**Improvements**
+**Dependency updates**
+**Bug fixes**
+
+# 2.5.918 (February 17, 2022)
 
 **Improvements**
 
 * Stored procedure scaffolding now supports transactions and custom execution strategies, **potentially breaking** #1282
 * Measurement of EF Core version added #1291
-
-**Dependency updates**
 
 **Bug fixes**
 
