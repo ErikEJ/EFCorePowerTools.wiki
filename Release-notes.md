@@ -5,8 +5,13 @@
 # vNext (Daily build)
 
 **New features**
+
+* Added rating hint to options dialog
+
 **Improvements**
+
 **Dependency updates**
+
 **Bug fixes**
 
 # 2.5.918 (February 17, 2022)
