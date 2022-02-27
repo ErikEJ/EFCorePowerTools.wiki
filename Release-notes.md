@@ -6,9 +6,11 @@
 
 **New features**
 
-* Added rating hint to options dialog
+* Added rating hint/link to options dialog
 
 **Improvements**
+
+* Stored procedure code now includes an interface defintion #1299
 
 **Dependency updates**
 
