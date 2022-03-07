@@ -11,6 +11,7 @@
 **Improvements**
 
 * Stored procedure code now includes an interface defintion #1299
+* Deleted files now moved to the recycle bin #1303
 
 **Dependency updates**
 
