@@ -17,6 +17,8 @@
 
 **Bug fixes**
 
+* General options were not read properly #1309
+
 # 2.5.918 (February 17, 2022)
 
 **Improvements**
