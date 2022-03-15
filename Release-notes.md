@@ -15,6 +15,8 @@
 
 **Dependency updates**
 
+* EF Core 6.0.3 used by reverse engineer tool
+
 **Bug fixes**
 
 * General options were not read properly #1309
