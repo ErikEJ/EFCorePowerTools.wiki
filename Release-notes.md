@@ -21,7 +21,7 @@
 **Bug fixes**
 
 * General options were not read properly #1309
-* Multi result set support was broken #1310
+* Multi result set support was broken #1310 #1322
 
 # 2.5.918 (February 17, 2022)
 
