@@ -22,6 +22,7 @@
 
 * General options were not read properly #1309
 * Multi result set support was broken #1310 #1322
+* Fixed support for TVP parameters with multi result set #1243
 
 # 2.5.918 (February 17, 2022)
 
