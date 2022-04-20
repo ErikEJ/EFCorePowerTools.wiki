@@ -6,6 +6,9 @@
 
 **New features**
 
+* Switched stored procedure result set discovery to use SET FMTLONLY approach **POTENTIALLY BREAKING**
+* Added global option to revert to previous stored procedure result set discovery method
+* Added efpt.config.json option to use sp_describe_first_result_set for individual stored procedures
 * Added rating hint/link to options dialog
 
 **Improvements**
