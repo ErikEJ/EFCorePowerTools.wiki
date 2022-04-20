@@ -136,7 +136,6 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
   * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
   * Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
 
-
 Click OK, and C# code with the desired options will be generated in the current project.  
 
 ## Saving options and running the second time
@@ -157,7 +156,13 @@ The tool can map SQL Server stored procedures, scalar and table valued functions
 
 The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. And you can enforce to use [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) for individual objects, by manually updating the efpt.config.json file: 
 
-
+```json
+{
+    "Name": "[dbo].[MultiSet]",
+    "ObjectType": 1,
+    "UseLegacyResultSetDiscovery": true
+},
+```
 
 You can work around failing discovery by adding the missing properties in a partial class that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered. 
 
