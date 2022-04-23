@@ -19,7 +19,7 @@
 
 **Dependency updates**
 
-* EF Core 6.0.3 used by reverse engineer tool
+* EF Core 6.0.4 used by reverse engineer tool
 
 **Bug fixes**
 
