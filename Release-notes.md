@@ -1,6 +1,6 @@
-[Daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
+[Latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
-[Latest official release](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
+[Latest official MarketPlace release](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools)
 
 # vNext (Daily build)
 
@@ -23,6 +23,7 @@
 
 **Bug fixes**
 
+* SQL Server geography and geometry in stored procedure and function result sets were not mapped correctly #1349
 * General options were not read properly #1309
 * Multi result set support was broken #1310 #1322
 * Fixed support for TVP parameters with multi result set #1243
