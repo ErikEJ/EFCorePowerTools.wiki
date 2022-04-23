@@ -152,9 +152,11 @@ All the generated code files are generated a partial classes, which will allow y
 
 ## SQL Server stored procedures
 
-The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold. (support for these object in .dacpac's is currently in preview). 
+The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold. Support for these database object types in .dacpac's is currently in preview.
 
-The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. And you can enforce to use [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) for individual objects, by manually updating the efpt.config.json file: 
+The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. 
+
+You can enforce to use sp_describe_first_result_set instead of SET FMTONLY for individual objects, by manually updating the efpt.config.json file:
 
 ```json
 {
@@ -164,9 +166,11 @@ The stored procedure result mapping is limited to what [SET FMTONLY](https://doc
 },
 ```
 
-You can work around failing discovery by adding the missing properties in a partial class that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered. 
+If result set discovery still fails, please let me know. 
 
-Support for mapping multiple result sets is currently in preview and you must opt-in via the global option.
+As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
+
+Support for mapping **multiple result sets** per procedure is currently in preview and you must opt-in via the global option, see below.
 
 Sample usage of the generated code:
 
@@ -284,6 +288,6 @@ In addition to the options mentioned above, there are a couple of "global" optio
 - Open Generated DbContext: Set this to **false** if you do not want the genrated DbContext to open after reverse engineering.
 - Run Cleanup of Obsolete files: Set this to **false** if you do not want to have the tool to remove files that are no longer in use.
 - Save Connection Name: Set this to **false** if you want to avoid persisting the database connection name in the efpt.config.json file
-- Discover multiple result sets from SQL stored procedures: Set to **true** to try out the preview feature
+- Discover multiple result sets from SQL stored procedures (preview)
 - Use sp_describe_first_result_set only for stored procedure result set discovery
-- Merge .dacpac: Merge .dacpac files that depend on each other into a single file
+- Merge .dacpac files that depend on each other into a single file
