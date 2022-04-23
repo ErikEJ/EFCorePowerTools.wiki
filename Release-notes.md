@@ -10,7 +10,7 @@ TBD
 
 **New features**
 
-* Switched stored procedure result set discovery to use SET FMTLONLY approach
+* Switched stored procedure result set discovery to use SET FMTLONLY approach - see [enhanced docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#sql-server-stored-procedures) for more information
 * Added global option to revert to previous stored procedure result set discovery method
 * Added efpt.config.json option to use sp_describe_first_result_set for individual stored procedures
 * Added rating hint/link to options dialog
