@@ -4,6 +4,8 @@
 
 # vNext (Daily build)
 
+# 2.5.958 (April 23, 2022)
+
 **New features**
 
 * Switched stored procedure result set discovery to use SET FMTLONLY approach
