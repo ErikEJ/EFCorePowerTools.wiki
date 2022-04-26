@@ -4,7 +4,10 @@
 
 # vNext (Daily build)
 
-TBD
+**Bug fixes**
+
+* TVP scaffolding was broken #1356
+* Missing using when Geometry was used #1355
 
 # 2.5.963 (April 25, 2022)
 
