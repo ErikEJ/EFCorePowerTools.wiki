@@ -4,6 +4,8 @@
 
 # vNext (Daily build)
 
+# 2.5.966 (April 28, 2022)
+
 **Bug fixes**
 
 * TVP scaffolding was broken #1356
