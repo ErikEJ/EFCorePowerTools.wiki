@@ -4,7 +4,9 @@
 
 # vNext (Daily build)
 
-TBD
+**Bug fixes**
+
+* Unable to reverse engineer stored procedure using TVP parameter with NVARCHAR(MAX) column #1361
 
 # 2.5.966 (April 28, 2022)
 
