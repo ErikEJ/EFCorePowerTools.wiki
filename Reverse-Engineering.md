@@ -182,7 +182,7 @@ using (var db = new NorthwindContext())
             Console.WriteLine($"{order.ProductName}: {order.Total}");
 
         var outOverallCount = new OutputParameter<int?>();
-        var customers = await db.GetProcedures().SP_GET_TOP_IDS(10, outOverallCount);
+        var customers = await db.GetProcedures().SP_GET_TOP_IDSAsync(10, outOverallCount);
         Console.WriteLine($"Db contains {outOverallCount.Value} Customers.");
         foreach (var customer in customers)
             Console.WriteLine(customer.CustomerId);
