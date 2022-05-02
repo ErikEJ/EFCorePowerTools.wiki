@@ -177,7 +177,7 @@ Sample usage of the generated code:
 ```csharp
 using (var db = new NorthwindContext())
 {
-        var orders = await db.GetProcedures().CustOrderHist("ALFKI");
+        var orders = await db.GetProcedures().CustOrderHistAsync("ALFKI");
         foreach (var order in orders)
             Console.WriteLine($"{order.ProductName}: {order.Total}");
 
