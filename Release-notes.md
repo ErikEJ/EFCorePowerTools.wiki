@@ -8,6 +8,10 @@
 
 * Show readme file with configuration tips after scaffolding #1334
 
+**Improvements**
+
+* Make EF6 the default when reverse engineering
+
 **Bug fixes**
 
 * Unable to reverse engineer stored procedure using TVP parameter with NVARCHAR(MAX) column #1361
