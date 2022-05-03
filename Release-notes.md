@@ -15,7 +15,8 @@
 **Bug fixes**
 
 * Unable to reverse engineer stored procedure using TVP parameter with NVARCHAR(MAX) column #1361
-* Unable to reverse engineer stored procedure with geo types in result set #1369
+* Unable to reverse engineer stored procedure with geography and geometry types in result set #1369
+* Missing using when Geometry was used as result set property #1368
 
 # 2.5.966 (April 28, 2022)
 
