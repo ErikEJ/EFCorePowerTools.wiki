@@ -11,6 +11,7 @@
 **Improvements**
 
 * Make EF6 the default when reverse engineering
+* Improve proposed DbContext name #1374
 
 **Dependency updates**
 
