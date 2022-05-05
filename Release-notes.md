@@ -12,6 +12,11 @@
 
 * Make EF6 the default when reverse engineering
 
+**Dependency updates**
+
+* EF Core 6.0.4 used by reverse engineer tool
+* EF Core 6 Oracle and Firebird providers updated to latest
+
 **Bug fixes**
 
 * Unable to reverse engineer stored procedure using TVP parameter with NVARCHAR(MAX) column #1361
@@ -42,7 +47,7 @@
 
 **Dependency updates**
 
-* EF Core 6.0.4 used by reverse engineer tool
+* EF Core 6.0.3 used by reverse engineer tool
 
 **Bug fixes**
 
