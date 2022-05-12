@@ -10,7 +10,7 @@
 
 **Improvements**
 
-* Always scaffold SQL Server schema #1376
+* ~~Always scaffold SQL Server schema~~ (reverted) #1376
 * Make EF6 the default when reverse engineering
 * Improve proposed DbContext name #1374
 
