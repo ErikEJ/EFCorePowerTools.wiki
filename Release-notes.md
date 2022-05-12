@@ -4,6 +4,9 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* reverse engineering was broken for non-SQL Server providers #1387
 
 # 2.5.981 (May 12, 2022)
 
