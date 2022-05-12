@@ -4,6 +4,9 @@
 
 # vNext (Daily build)
 
+
+# 2.5.981 (May 12, 2022)
+
 **New features**
 
 * Show readme file with configuration tips after scaffolding #1334
