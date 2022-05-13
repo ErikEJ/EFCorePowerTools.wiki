@@ -10,6 +10,7 @@
 
 **Bug fixes**
 
+* Added file write retries to prevent file sharing errors #1365
 
 # 2.5.982 (May 12, 2022)
 
