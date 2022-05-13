@@ -4,11 +4,14 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added ability to run "efpt.postrun.cmd" after reverse engineering #1385
+
 **Bug fixes**
 
-* reverse engineering was broken for non-SQL Server providers #1387
 
-# 2.5.981 (May 12, 2022)
+# 2.5.982 (May 12, 2022)
 
 **New features**
 
