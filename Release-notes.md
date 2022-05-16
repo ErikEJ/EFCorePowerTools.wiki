@@ -11,6 +11,7 @@
 **Bug fixes**
 
 * Added file write retries to prevent file sharing errors #1365
+* Compare feature was broken #1392
 
 # 2.5.982 (May 12, 2022)
 
