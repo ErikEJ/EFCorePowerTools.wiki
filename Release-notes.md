@@ -12,6 +12,7 @@
 
 * Added file write retries to prevent file sharing errors #1365
 * Compare feature was broken #1392
+* Fixed issues with Geometry mapping #1399 #1400
 
 # 2.5.982 (May 12, 2022)
 
