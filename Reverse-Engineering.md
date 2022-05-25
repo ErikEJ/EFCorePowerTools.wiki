@@ -158,7 +158,7 @@ The tool can map SQL Server stored procedures, scalar and table valued functions
 
 The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. 
 
-You can enforce to use sp_describe_first_result_set instead of SET FMTONLY for individual objects, by manually updating the efpt.config.json file:
+You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY for individual objects (stored procedures or functions), by manually updating the efpt.config.json file:
 
 ```json
 {
