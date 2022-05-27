@@ -7,6 +7,7 @@
 **New features**
 
 * Added ability to run "efpt.postrun.cmd" after reverse engineering #1385
+* Stored procedure interface definition generated in a seperate file #1339
 
 **Bug fixes**
 
