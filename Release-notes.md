@@ -9,6 +9,7 @@
 * Added ability to run "efpt.postrun.cmd" after reverse engineering #1385
 * Stored procedure interface definition generated in a seperate file #1393
 * Stored procedure interface definition used in GetProcedures() and Procedures property #1131
+* Added general option to genrate synchronous stored procedure calls #1417
 
 **Bug fixes**
 
