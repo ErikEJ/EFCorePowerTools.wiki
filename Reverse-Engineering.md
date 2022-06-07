@@ -293,3 +293,4 @@ In addition to the options mentioned above, there are a couple of "global" optio
 - Discover multiple result sets from SQL stored procedures (preview)
 - Use sp_describe_first_result_set only for stored procedure result set discovery
 - Merge .dacpac files that depend on each other into a single file
+- Prefer async calls (for stored procedure code generation)
