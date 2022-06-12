@@ -4,12 +4,23 @@
 
 # vNext (Daily build)
 
+**TBD**
+
+# 2.5.1007 (June 12, 2022)
+
 **New features**
 
 * Added ability to run "efpt.postrun.cmd" after reverse engineering #1385
+* Added general option to generate synchronous stored procedure calls #1417
+
+**Improvements**
+
 * Stored procedure interface definition generated in a separate file #1393
 * Stored procedure interface definition used in GetProcedures() and Procedures property #1131
-* Added general option to generate synchronous stored procedure calls #1417
+
+**Dependency updates**
+
+* EF Core 6.0.5 used by reverse engineer tool
 
 **Bug fixes**
 
