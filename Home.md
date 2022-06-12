@@ -1,4 +1,4 @@
-Useful design-time DbContext features, added to the Visual Studio Solution Explorer context menu.
+Useful design-time DbContext features, added to the Visual Studio Solution Explorer project context menu.
 
 ## Features
 
