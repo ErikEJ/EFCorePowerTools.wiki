@@ -16,7 +16,7 @@
 
 # Requirements
 
-Reverse engineering requires the [.NET Core 3.1 x64](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) runtime to be installed for EF Core 3 & 5, .NET 6 for EF Core 6.
+Reverse engineering requires the [.NET Core 3.1 x64](https://dotnet.microsoft.com/en-us/download/dotnet/3.1) runtime to be installed for EF Core 3 & 5, [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) for EF Core 6.
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
@@ -24,7 +24,7 @@ For reverse engineering against a SQL Server/Azure SQL Database, the account use
 
 Run this [SQL statement](https://docs.microsoft.com/sql/t-sql/functions/has-perms-by-name-transact-sql) to confirm: `SELECT HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'VIEW DEFINITION')`
 
-The core reverse engineering engine is also available as [an undocumented .NET Core 3.1 command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
+The core reverse engineering engine is also available as [an undocumented .NET command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
 
 # Generate POCO classes, derived DbContext and mapping for an existing database
 
