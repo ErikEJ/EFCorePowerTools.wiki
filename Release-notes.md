@@ -4,7 +4,9 @@
 
 # vNext (Daily build)
 
-**TBD**
+**Bug fixes**
+
+* Added some missing sync calls to stored procedure multi-result set code
 
 # 2.5.1007 (June 12, 2022)
 
