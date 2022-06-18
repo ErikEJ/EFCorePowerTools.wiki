@@ -4,6 +4,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Mapping of entity classes to stored procedure results enabled #1395
+
 **Bug fixes**
 
 * Added some missing sync calls to stored procedure multi-result set code
