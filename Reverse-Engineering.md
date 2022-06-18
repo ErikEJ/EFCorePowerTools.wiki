@@ -172,6 +172,16 @@ If result set discovery still fails, please let me know.
 
 As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
 
+It is possible to map the result of a stored procedure to a class in your DbContext as follows:
+
+```json
+{
+    "Name": "[dbo].[Top 10 Customers]",
+    "ObjectType": 1,
+    "MappedType": "Customer"
+},
+```
+
 Support for mapping **multiple result sets** per procedure is currently in preview and you must opt-in via the global option, see below.
 
 Sample usage of the generated code:
