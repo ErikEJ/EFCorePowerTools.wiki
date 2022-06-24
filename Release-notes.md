@@ -8,6 +8,10 @@
 
 * Mapping of entity classes to stored procedure results enabled #1395
 
+**Improvements**
+
+* Minimize number of database roundtrips with stored procedure/function scaffolding #1436
+
 **Bug fixes**
 
 * Added some missing sync calls to stored procedure multi-result set code
