@@ -10,7 +10,7 @@
 
 **Improvements**
 
-* Minimize number of database roundtrips with stored procedure/function scaffolding #1436
+* Reduce number of database roundtrips to two (instead of one per sproc/function) #1436
 
 **Bug fixes**
 
