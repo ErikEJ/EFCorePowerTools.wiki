@@ -12,6 +12,10 @@
 
 * Reduce number of database roundtrips to two (instead of one per sproc/function) #1436
 
+**Dependency updates**
+
+* EF Core 5.0.17, M.D.S. 3.1.0, Npgsql 6.0.5, Oracle 5.21.61 used by reverse engineer tool
+
 **Bug fixes**
 
 * Added some missing sync calls to stored procedure multi-result set code
