@@ -21,6 +21,7 @@
 **Bug fixes**
 
 * Added some missing sync calls to stored procedure multi-result set code
+* Found reverse engineer errors were not communicated back to Visual Studio #1433
 
 # 2.5.1007 (June 12, 2022)
 
