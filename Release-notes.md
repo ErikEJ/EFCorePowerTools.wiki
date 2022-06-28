@@ -4,6 +4,8 @@
 
 # vNext (Daily build)
 
+# 2.5.1029 (June 28, 2022)
+
 **New features**
 
 * Mapping of entity classes to stored procedure results enabled #1395
