@@ -4,7 +4,7 @@
 
 # vNext (Daily build)
 
-# 2.5.1020 (June 28, 2022)
+# 2.5.1037 (July 01, 2022)
 
 **New features**
 
