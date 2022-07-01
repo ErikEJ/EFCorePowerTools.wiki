@@ -4,7 +4,7 @@
 
 # vNext (Daily build)
 
-# 2.5.1037 (July 01, 2022)
+# 2.5.1041 (July 01, 2022)
 
 **New features**
 
@@ -12,7 +12,7 @@
 
 **Improvements**
 
-* Reduce number of database roundtrips to two (instead of one per sproc/function) #1436
+* Reduce number of database roundtrips to two / zero (instead of one per sproc/function) #1436
 * Prevent invalid model from being generated with scalar functions with TVP parameters #1433
 * Prevent invalid model from being generated with duplicate result columns #1435
 
