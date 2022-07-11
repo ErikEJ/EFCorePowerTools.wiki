@@ -4,6 +4,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* "Remove SQL default from bool columns" now works for Oracle #1443
+
 # 2.5.1041 (July 01, 2022)
 
 **New features**
