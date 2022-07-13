@@ -4,6 +4,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Reverse engineering now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345)
+* Modelling now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345)
+
 **Improvements**
 
 * "Remove SQL default from bool columns" now works for Oracle #1443
