@@ -6,7 +6,7 @@
 
 **New features**
 
-* Reverse engineering now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345)
+* Reverse engineering now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345) - only SQL Server, Postgres and SQLite are currently supported
 * Modelling now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345)
 
 **Improvements**
