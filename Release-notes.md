@@ -12,7 +12,7 @@
 **Improvements**
 
 * "Remove SQL default from bool columns" now works for Oracle #1443
-* Identifier names are sanitized after renaming #1440
+* Identifier names are sanitized after regex renaming #1440
 
 # 2.5.1041 (July 01, 2022)
 
