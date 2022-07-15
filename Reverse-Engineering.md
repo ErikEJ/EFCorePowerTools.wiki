@@ -66,7 +66,9 @@ You can use the drop-down button to add additional data sources, for providers/d
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
-To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Default;Database=mydatabase`
+To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=demo.database.windows.net;Authentication=Active Directory Interactive;Database=testdb;User Id=user@domain.com`
+
+To connect to **Azure SQL DB** with stored credentials, choose Azure SQL DB, with a connection string like: `Server=demo.database.windows.net;Authentication=Active Directory Default;Database=testdb`
 
 To use **SQLite**, **Firebird**, **MySQL**, **Oracle** or**PostgreSQL** without any VS Tools installed, manually add a connection string.
 
