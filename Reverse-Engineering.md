@@ -66,11 +66,9 @@ You can use the drop-down button to add additional data sources, for providers/d
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
-**SQLite** is supported with [Microsoft.Data.Sqlite](https://docs.microsoft.com/en-us/dotnet/standard/data/sqlite/connection-strings).
+To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Default;Database=mydatabase`
 
-To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string like: `Server=myserver.database.windows.net;Authentication=Active Directory Interactive;Database=mydatabase;User Id=user@domain.com`
-
-To use **Firebird**, **MySQL**, **Oracle** or**PostgreSQL** with having the VS Tools installed, manually add a connection string.
+To use **SQLite**, **Firebird**, **MySQL**, **Oracle** or**PostgreSQL** without any VS Tools installed, manually add a connection string.
 
 ## Choose database objects
 
