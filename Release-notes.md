@@ -8,7 +8,7 @@
 
 * Reverse engineering now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345) - only Azure SQL DB/SQL Server, Postgres and SQLite are currently supported
 * Modelling now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345)
-* Support for using the [VS.Data.Sqlite](https://www.vsixgallery.com/extension/0b471821-68a4-49dd-b175-e6daf4e5cebf) 
+* Support for using the [VS.Data.Sqlite](https://www.vsixgallery.com/extension/0b471821-68a4-49dd-b175-e6daf4e5cebf) DDEX provider (in preview)
 
 **Improvements**
 
