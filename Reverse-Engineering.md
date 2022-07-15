@@ -50,6 +50,8 @@ You can remove unwanted database connections from this dropdown by clicking the 
 
 To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, see below.
 
+To use **SQLite**, install the [VS.Data.Sqlite](https://www.vsixgallery.com/extension/0b471821-68a4-49dd-b175-e6daf4e5cebf) DDEX provider
+
 To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
 
 To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/dotnet-odtvsix-vs2019-downloads.html), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
