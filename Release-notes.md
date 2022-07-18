@@ -15,6 +15,10 @@
 * "Remove SQL default from bool columns" now works for Oracle #1443
 * Identifier names are sanitized after regex renaming #1440
 
+**Dependency updates**
+
+* EF Core 6.0.7 used by reverse engineer tool
+
 # 2.5.1041 (July 01, 2022)
 
 **New features**
