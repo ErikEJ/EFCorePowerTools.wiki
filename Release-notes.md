@@ -4,6 +4,10 @@
 
 # vNext (Daily build)
 
+TBD
+
+# 2.5.1057 (July 18, 2022)
+
 **New features**
 
 * Reverse engineering now supports EF Core 7 preview 6, see [#1345](https://github.com/ErikEJ/EFCorePowerTools/issues/1345) - only Azure SQL DB/SQL Server, Postgres and SQLite are currently supported
