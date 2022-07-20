@@ -4,7 +4,9 @@
 
 # vNext (Daily build)
 
-TBD
+**New features**
+
+* Added new context menu item to a .sqlproj (Database project): "Create EF Core DbContext" #1456
 
 # 2.5.1057 (July 18, 2022)
 
