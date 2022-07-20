@@ -241,36 +241,27 @@ To customize names of DbSets and entities/properties, you can place a file named
 
 You can also have a renaming file per DbContext in a project, if your rename the file following the convention for multiple DbContexts in the same project described below. Or you can have multiple renaming files in folders with a corresponding efpt.config.json file.
 
-The following `efpt.renaming.json` sample file will generate these names in the model:
-
-`public virtual DbSet<CourseOffering> CourseOffering { get; set; }`
-
-and
-
-`CourseOffering.cs` with a SubjectArea string property
-
 **`efpt.renaming.json` sample file:** 
-```
+
+```json
 [
-  {
-    "UseSchemaName": false,
-    "SchemaName": "dbo",
-    "Tables": [
-      {
-        "Name": "course_sched",
-        "NewName":  "CourseOffering",
-        "Columns": [
-          {
-            "Name": "subj_area_cd",
-            "NewName": "SubjectArea"
-          }
-        ]
-      }
-    ]
-  }
+    {
+        "ColumnPatternReplaceWith": "",
+        "ColumnRegexPattern": "^(tbl)",
+        "SchemaName": "dbo",
+        "TablePatternReplaceWith": "",
+        "TableRegexPattern": "^(tbl)",
+        "Tables": [
+            {
+                "Columns": [],
+                "Name": "tblSIMCard",
+                "NewName": "SIMCard"
+            }
+        ],
+        "UseSchemaName": false
+    }
 ]
 ```
-
 For an example of dealing with duplicate table names in different schemas, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/488#issuecomment-685447772)
 
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
