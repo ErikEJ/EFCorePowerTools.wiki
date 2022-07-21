@@ -5,7 +5,7 @@
 
 **New features**
 
-* Added new context menu item to a .sqlproj (Database project): "Create EF Core DbContext" #1456
+* Added new context menu item to a .sqlproj (Database project): "Create EF Core DbContext..." #1456
 * Link to SQLite Toolbox shown if SQLite is used #1460
 
 # 2.5.1057 (July 18, 2022)
