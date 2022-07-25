@@ -50,6 +50,8 @@ You can remove unwanted database connections from this dropdown by clicking the 
 
 To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, see below.
 
+To use **PostGreSQL**, install the [Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration) Postgres DDEX provider
+
 To use **SQLite**, install the [VS.Data.Sqlite](https://www.vsixgallery.com/extension/0b471821-68a4-49dd-b175-e6daf4e5cebf) DDEX provider (currently in preview)
 
 To use **MySQL**, install [the MySQL Visual Studio Tools](https://dev.mysql.com/downloads/windows/visualstudio/) 
