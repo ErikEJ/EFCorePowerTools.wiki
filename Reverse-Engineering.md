@@ -135,7 +135,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 * Mapping
   * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
-  * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html) and [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/)
+  * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime)
 * POCO entities
   * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
   * Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
