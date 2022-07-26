@@ -8,6 +8,11 @@
 * Create a DbContext from a Database project (.sqlproj) via new project context menu item "Create EF Core DbContext..." #1456
 * Link to SQLite Toolbox shown if SQLite is used #1460
 
+**Improvements**
+
+* Update Custom Connection dialog to suggest DDEX install
+* Improve UX for adding connections
+
 # 2.5.1057 (July 18, 2022)
 
 **New features**
