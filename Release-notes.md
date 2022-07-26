@@ -1,4 +1,4 @@
-- [User guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
+- [Reverse engineering guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
 - [Latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
 # vNext (Daily build)
