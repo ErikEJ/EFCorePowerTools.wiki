@@ -12,6 +12,7 @@
 
 * Update Custom Connection dialog to suggest DDEX install
 * Improve UX for adding connections
+* Use VS 2022 images
 
 # 2.5.1057 (July 18, 2022)
 
