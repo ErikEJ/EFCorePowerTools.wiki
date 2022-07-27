@@ -3,6 +3,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1068 (July 27, 2022)
+
 **New features**
 
 * Create a DbContext from a Database project (.sqlproj) via new project context menu item "Create EF Core DbContext..." #1456
