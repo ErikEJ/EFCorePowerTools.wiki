@@ -8,7 +8,7 @@ This guide walks you through the basic steps of generating a DbContext and entit
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
-- Choose database objects, you can you the top checkbox to select all objects
+- Choose database objects, you can use the top checkbox to select all objects
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4small.png)
 
