@@ -18,7 +18,7 @@ This guide walks you through the basic steps of generating a DbContext and entit
 
 - Click OK, and C# DbContext and entity classes will be generated in the current project.
 
-You can now start coding with EF Core:
+You can now start coding with EF Core and LINQ:
 
 
 ```csharp
