@@ -22,7 +22,7 @@ You can now start coding against the generated code:
 
 
 ```csharp
-using db = new ChinnokContext();
+using db = new ChinookContext();
 
 var hairAlbum = db.Albums.Where(a => a.Title = "Hair").FirstOrDefault();
 ```
