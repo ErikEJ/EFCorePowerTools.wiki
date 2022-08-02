@@ -16,4 +16,14 @@ This guide walks you through the basic steps of generating a DbContext and entit
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
 
-- Click OK, and C# DbContext and entity classes will be generated in the current project.  
+- Click OK, and C# DbContext and entity classes will be generated in the current project.
+
+You can now start coding against the generated code:
+
+
+```csharp
+using db = new ChinnokContext();
+
+var hairAlbum = db.Albums.Where(a => a.Title = "Hair").FirstOrDefault();
+```
+
