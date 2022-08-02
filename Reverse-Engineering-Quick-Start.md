@@ -24,6 +24,6 @@ You can now start coding against the generated code:
 ```csharp
 using var db = new ChinookContext();
 
-var hairAlbum = db.Albums.Where(a => a.Title = "Hair").FirstOrDefault();
+var hairAlbum = db.Albums.Where(a => a.Title == "Hair").FirstOrDefault();
 ```
 
