@@ -126,8 +126,10 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
 * Code Generation
-  * Remove SQL default from bool columns (to avoid them being bool? see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
+  * Remove Default DbContext constructor  - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
+  * Remove SQL default from bool columns (to avoid them being bool? - see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160)
   * Use nullable reference types
+  * Use many to many entity (EF Core 6) - preserve a many to many entity instead of skipping it - see [#1148](https://github.com/ErikEJ/EFCorePowerTools/issues/1184)
   * Always include all objects, useful for the Refresh context menu item
 * File layout  
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
