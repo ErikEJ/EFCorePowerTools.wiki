@@ -3,7 +3,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Added links to docs from rev eng Options window
 
 # 2.5.1068 (July 27, 2022)
 
