@@ -6,6 +6,7 @@
 **Improvements**
 
 * Added links to docs from rev eng Options window
+* Improved docs for advanced option #1471
 
 # 2.5.1068 (July 27, 2022)
 
