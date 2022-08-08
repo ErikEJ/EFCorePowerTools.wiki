@@ -298,6 +298,6 @@ In addition to the options mentioned above, there are a couple of "global" optio
 - Run Cleanup of Obsolete files: Set this to **false** if you do not want to have the tool to remove files that are no longer in use.
 - Save Connection Name: Set this to **false** if you want to avoid persisting the database connection name in the efpt.config.json file
 - Discover multiple result sets from SQL stored procedures (preview)
-- Use sp_describe_first_result_set only for stored procedure result set discovery
+- Use alternate result set discovery - use sp_describe_first_result_set to retrieve stored procedure result sets
 - Merge .dacpac files that depend on each other into a single file
 - Prefer async calls (for stored procedure code generation)
