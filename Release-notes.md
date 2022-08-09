@@ -6,7 +6,7 @@
 **Improvements**
 
 * Added links to docs from rev eng Options window
-* Improved docs for advanced option #1471
+* Improved docs for advanced global option #1471
 
 **Dependency updates**
 
