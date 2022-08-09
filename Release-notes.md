@@ -8,6 +8,10 @@
 * Added links to docs from rev eng Options window
 * Improved docs for advanced option #1471
 
+**Dependency updates**
+
+* Updated EF Core 6 providers to latest: Firebird, Pomelo MySql, Npgsql
+
 # 2.5.1068 (July 27, 2022)
 
 **New features**
