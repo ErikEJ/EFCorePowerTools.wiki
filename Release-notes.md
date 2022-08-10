@@ -4,6 +4,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* List of possible EF Core versions limited based on project target framework #1474
+
 **Improvements**
 
 * Added links to docs from rev eng Options window
