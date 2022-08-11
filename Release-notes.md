@@ -18,6 +18,10 @@
 * Updated EF Core 6 providers to latest: Firebird, Pomelo MySql, Npgsql
 * Updated EF Core 7 tools to preview 7
 
+**Bug fixes**
+
+* Column names were not sanitized after column regex renaming #1447
+
 # 2.5.1068 (July 27, 2022)
 
 **New features**
