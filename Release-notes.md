@@ -20,7 +20,7 @@
 
 **Bug fixes**
 
-* Column names were not sanitized after column regex renaming #1447
+* Column names were not sanitized after column regex renaming #1478
 
 # 2.5.1068 (July 27, 2022)
 
