@@ -22,6 +22,7 @@
 
 * Column names were not sanitized after column regex renaming #1478
 * Dacpac build could easily break #1477
+* Visual Studio 17.4 preview broke everything #1482
 
 # 2.5.1068 (July 27, 2022)
 
