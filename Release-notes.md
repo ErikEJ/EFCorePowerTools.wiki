@@ -4,11 +4,11 @@
 
 # vNext (Daily build
 
-# 2.5.1082 (August 14, 2022)
-
 **New features**
 
 * List of possible EF Core versions limited based on project target framework #1474
+
+# 2.5.1088 (August 16, 2022)
 
 **Improvements**
 
