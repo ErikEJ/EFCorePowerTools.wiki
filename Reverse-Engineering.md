@@ -218,7 +218,7 @@ The tool can derive a model from a .dacpac file, this works very well for tables
 
 ## Customize code using Handlebars
 
-If you choose "Customize code using Handlebars templates" the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
+If you choose "Customize code using templates" and pick the Handlebars options, the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
 
 You can supply your own code templates, by placing a CodeTemplates.zip file at the root of your project.
 
@@ -236,6 +236,14 @@ In order to add support for Lazy Loading to the generated code, modify Propertie
 `{{spaces 8}}public virtual {{nav-property-type}} {{nav-property-name}} { get; set; }`
 
 Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
+
+## Customize code using T4 templates
+
+If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and Entitype.t4 templates. The tool uses them to generate customizable context and entity classes.
+
+This only works for EF Core 7 projects.
+
+Sample customizations TBD.
 
 ## Custom renaming with efpt.renaming.json
 
