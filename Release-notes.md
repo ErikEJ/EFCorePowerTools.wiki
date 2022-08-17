@@ -8,6 +8,10 @@
 
 * List of possible EF Core versions limited based on project target framework #1474
 
+**Bug fixes**
+
+* Reverted: Column names were not sanitized after column regex renaming #1478
+
 # 2.5.1088 (August 16, 2022)
 
 **Improvements**
