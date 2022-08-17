@@ -118,7 +118,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 **Other options** 
 
 * to use DataAnnotation attributes rather than the fluent API (as much as possible)
-* to customize code using Handlebars templates (see below)
+* to customize code using templates (see below)
 * to not include the current connection string in the generated code
 * optionally add the relevant EF Core packages to the project
 
