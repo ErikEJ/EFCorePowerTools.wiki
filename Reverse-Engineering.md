@@ -240,7 +240,7 @@ Likewise, you can also customize other aspects of the class, such as imports or 
 
 ## Customize code using T4 templates
 
-If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and Entitype.t4 templates. The tool uses them to generate customizable context and entity classes.
+If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and EntityType.t4 templates. The tool uses them to generate customizable context and entity classes.
 
 This only works for EF Core 7 projects.
 
