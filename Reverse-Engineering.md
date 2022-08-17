@@ -244,6 +244,8 @@ If you choose "Customize code using templates" and choose `C# - T4` the tool wil
 
 This only works for EF Core 7 projects.
 
+You can use [this extension](https://marketplace.visualstudio.com/items?itemName=bricelam.T4Language) for a better T4 editing experience.
+
 Sample customizations TBD.
 
 ## Custom renaming with efpt.renaming.json
