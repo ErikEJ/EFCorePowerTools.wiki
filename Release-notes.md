@@ -6,6 +6,7 @@
 
 **New features**
 
+* Support T4 templates with EF Core 7
 * List of possible EF Core versions limited based on project target framework #1474
 
 **Bug fixes**
