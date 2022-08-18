@@ -12,6 +12,7 @@
 **Bug fixes**
 
 * Reverted: Column names were not sanitized after column regex renaming #1478
+* Made .sqlproj build more robust #1493
 
 # 2.5.1088 (August 16, 2022)
 
