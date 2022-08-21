@@ -8,7 +8,7 @@
 
 * Enable [T4 templates](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#customize-code-using-t4-templates) with EF Core 7
 
-* Improvements
+**Improvements**
 
 * List of possible EF Core versions limited based on project target framework #1474
 
