@@ -10,6 +10,7 @@
 
 **Improvements**
 
+* Add support for "Active Directory Default" Azure SQL authentication #1489
 * List of possible EF Core versions limited based on project target framework #1474
 
 **Bug fixes**
