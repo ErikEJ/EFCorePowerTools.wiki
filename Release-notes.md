@@ -13,6 +13,7 @@
 * Add support for "Active Directory Default" Azure SQL authentication #1489
 * List of possible EF Core versions limited based on project target framework #1474
 * Improve list of .dacpac files in Database project dropdown
+* Improve UX when there are scaffolding issues for individual objects
 
 **Bug fixes**
 
