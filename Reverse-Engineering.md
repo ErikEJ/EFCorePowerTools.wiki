@@ -277,11 +277,17 @@ You can also have a renaming file per DbContext in a project, if your rename the
     }
 ]
 ```
+
+To preserve casing when using RegEx based renaming, add the following to `efpt.config.json`
+
+```json
+"PreserveCasingWithRegex": true,
+```
 For an example of dealing with duplicate table names in different schemas, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/488#issuecomment-685447772)
 
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
 
-For an exmaple of a SQL based approach to create the efpt.renaming.json file see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1222#issuecomment-998256869)
+For an example of a SQL based approach to create the efpt.renaming.json file see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1222#issuecomment-998256869)
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
 
