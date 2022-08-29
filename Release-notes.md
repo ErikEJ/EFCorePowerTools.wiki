@@ -14,7 +14,7 @@
 * List of possible EF Core versions limited based on project target framework #1474
 * Improve list of .dacpac files in Database project dropdown
 * Improve UX when there are scaffolding issues for individual objects
-* Add global option to preserve table name casing when using regex based renaming #1503
+* Add option to preserve table name casing when using regex based renaming: PreserveCasingWithRegex #1503
 
 **Bug fixes**
 
