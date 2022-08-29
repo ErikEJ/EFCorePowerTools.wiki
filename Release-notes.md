@@ -18,7 +18,6 @@
 
 **Bug fixes**
 
-* Reverted: Column names were not sanitized after column regex renaming #1478
 * Made .sqlproj build more robust x 2 #1493
 * DbContext splitting was broken with EF Core 7 #1500
 
