@@ -1,5 +1,5 @@
 - [Requirements](#requirements)
-- [Generate POCO classes, derived DbContext and mapping for an existing database](#generate-poco-classes-derived-dbcontext-and-mapping-for-an-existing-database)
+- [Generate POCO classes, derived DbContext and mapping for an existing database](#generate-entity-classes-derived-dbcontext-and-mapping-for-an-existing-database)
   * [Reverse Engineer - launch](#reverse-engineer---launch)
   * [Choose data source](#choose-data-source)
   * [Choose database objects](#choose-database-objects)
@@ -27,13 +27,13 @@ Run this [SQL statement](https://docs.microsoft.com/sql/t-sql/functions/has-perm
 
 The core reverse engineering engine is also available as [an undocumented .NET command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
 
-# Generate POCO classes, derived DbContext and mapping for an existing database
+# Generate entity classes, derived DbContext and mapping for an existing database
 
 EF Core allows you to use the `Scaffold-DbContext` or the `dotnet ef dbcontext scaffold` commands to reverse engineer a database and create entity and DbContext classes for your database tables.
 
 This approach has several disadvantages, however:
 - You must add design time components to your project, that you can easily end up deploying to production, thus increasing your app footprint (size) for no reason
-- It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity (POCO) or DbContext classes.
+- It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity or DbContext classes.
 
 In addition, the reverse engineering offered in EF Core Power Tools has a number of additional options, not available from the command line.
 
@@ -104,15 +104,15 @@ In the options dialog, you can choose
 * optional subfolder path for entity classes in the current project (for example Model)
 * optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk
 
-See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. To generate POCO classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
+See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. To generate entity classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
 
 **What to generate**
 
-* whether to generate both DbContext and entity (POCO) classes, or just one or the other
+* whether to generate both DbContext and entity classes, or just one or the other
 
-**Naming of POCO classes/DbSet**
+**Naming of entity classes/DbSet**
 
-* pluralize or singularize generated names (POCO class names singular and DbSet names plural)
+* pluralize or singularize generated names (entity class names singular and DbSet names plural)
 * use table and column names from the database
 
 **Other options** 
@@ -134,7 +134,7 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
   * Always include all objects, useful for the Refresh context menu item
 * File layout  
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
-  * Use schema folders for generated POCO classes
+  * Use schema folders for generated entity classes
 * Mapping
   * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
