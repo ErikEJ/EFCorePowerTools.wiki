@@ -1,5 +1,5 @@
 - [Requirements](#requirements)
-- [Generate POCO classes, derived DbContext and mapping for an existing database](#generate-entity-classes-derived-dbcontext-and-mapping-for-an-existing-database)
+- [Generate entity classes, derived DbContext and mapping for an existing database](#generate-entity-classes-derived-dbcontext-and-mapping-for-an-existing-database)
   * [Reverse Engineer - launch](#reverse-engineer---launch)
   * [Choose data source](#choose-data-source)
   * [Choose database objects](#choose-database-objects)
