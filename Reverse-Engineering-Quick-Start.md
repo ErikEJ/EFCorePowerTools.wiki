@@ -1,5 +1,7 @@
 This guide walks you through the basic steps of generating a DbContext and entity classes for an Azure SQL or SQL Server database. For detailed instructions see [the wiki](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
 
+A [10 minute YouTube based version](https://www.youtube.com/watch?v=1g79ZbeEeL8) of this guide is also available.
+
 - Install EF Core Power Tools via the `Extensions/Manage Extensions` menu inside Visual Studio.
 
 - Right click a project in Solution Explorer, select `EF Core Power Tools/Reverse Engineer`
