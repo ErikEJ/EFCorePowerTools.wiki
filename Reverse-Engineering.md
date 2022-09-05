@@ -101,7 +101,7 @@ In the options dialog, you can choose
 * custom sub-namespace for DbContext class (by default path will be used)
 
 **Optional custom path(s) for generated files**
-* optional subfolder path for entity classes in the current project (for example Model)
+* optional subfolder path for entity classes in the current project (for example Models)
 * optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk
 
 See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. To generate entity classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
