@@ -97,12 +97,12 @@ In the options dialog, you can choose
 
 * the name of the DbContext class - [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
 * the namespace to be used for the generated code - [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
-* custom sub-namespace for entity classes (by default path will be used)
-* custom sub-namespace for DbContext class (by default path will be used)
+* custom sub-namespace for entity classes (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
+* custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
 **Optional custom path(s) for generated files**
-* optional subfolder path for entity classes in the current project (for example Models)
-* optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk
+* optional subfolder path for entity classes in the current project (for example Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
+* optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
 
 See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. To generate entity classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
 
@@ -112,15 +112,15 @@ See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issueco
 
 **Naming of entity classes/DbSet**
 
-* pluralize or singularize generated names (entity class names singular and DbSet names plural)
-* use table and column names from the database
+* pluralize or singularize generated names (entity class names singular and DbSet names plural) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/pluralize.md)
+* use table and column names from the database [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/databasenames.md)
 
 **Other options** 
 
-* to use DataAnnotation attributes rather than the fluent API (as much as possible)
+* to use DataAnnotation attributes rather than the fluent API (as much as possible) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/dataannotations.md)
 * to customize code using templates (see below)
-* to not include the current connection string in the generated code
-* optionally add the relevant EF Core packages to the project
+* to not include the current connection string in the generated code [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/connectionstring.md)
+* optionally add the relevant EF Core packages to the project [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/provider.md)
 
 ## Choose advanced options
 
