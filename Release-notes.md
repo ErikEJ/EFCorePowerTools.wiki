@@ -7,7 +7,7 @@
 **New features**
 
 * Enable [T4 templates](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#customize-code-using-t4-templates) with EF Core 7
-* Reverse engineer a [Dynamics 365 CRM TDS Endpoint]() #1514
+* Reverse engineer a [Dynamics 365 CRM TDS Endpoint](https://docs.microsoft.com/en-us/power-apps/developer/data-platform/dataverse-sql-query) #1514
 
 **Improvements**
 
