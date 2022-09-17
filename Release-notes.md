@@ -8,6 +8,7 @@
 
 * Enable [T4 templates](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#customize-code-using-t4-templates) with EF Core 7
 * Reverse engineer a [Dynamics 365 CRM TDS Endpoint](https://docs.microsoft.com/en-us/power-apps/developer/data-platform/dataverse-sql-query) or [Azure Synapse Analytics Serverless SQL pool](https://docs.microsoft.com/en-us/azure/synapse-analytics/sql/on-demand-workspace-overview) (EF Core 6 and 7 only) #1514
+* Add option to preserve table name casing when using regex based renaming: PreserveCasingWithRegex #1503
 
 **Improvements**
 
@@ -15,7 +16,12 @@
 * List of possible EF Core versions limited based on project target framework #1474
 * Improve list of .dacpac files in Database project dropdown
 * Improve UX when there are scaffolding issues for individual objects
-* Add option to preserve table name casing when using regex based renaming: PreserveCasingWithRegex #1503
+
+**Dependency updates**
+
+* Updated EF Core 6 providers to latest: Npgsql
+* Updated EF Core 7 tools to RC 1
+* Updated EF Core 7 reveng tools to latest daily
 
 **Bug fixes**
 
