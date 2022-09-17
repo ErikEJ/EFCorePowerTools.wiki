@@ -179,7 +179,7 @@ If result set discovery still fails, please let me know.
 
 As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
 
-It is also possible to map the result of a stored procedure to a class in your DbContext as follows:
+It is also possible to map the result of a stored procedure to a class (DbSet) in your DbContext as follows:
 
 ```json
 {
