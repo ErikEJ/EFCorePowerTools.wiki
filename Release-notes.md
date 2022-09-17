@@ -19,6 +19,7 @@
 
 **Dependency updates**
 
+* Updated Microsoft.Data.SqlClient to 4.1.1 **POTENTIALLY BREAKING**
 * Updated EF Core 6 providers to latest: Npgsql
 * Updated EF Core 7 tools to RC 1
 * Updated EF Core 7 reveng tools to latest daily
