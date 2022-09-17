@@ -1,6 +1,10 @@
 [Reverse engineering Quick Start](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering-Quick-Start) | [Reverse engineering guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) | [Latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f)
 
-# vNext (Daily build
+# vNext (Daily build)
+
+* TBD
+
+# 2.5.1088 (September 17, 2022)
 
 **New features**
 
