@@ -30,6 +30,7 @@
 
 * Made .sqlproj build more robust x 2 #1493
 * DbContext splitting was broken with EF Core 7 #1500
+* Functions/Procedures partial method call was broken #1521
 
 # 2.5.1088 (August 16, 2022)
 
