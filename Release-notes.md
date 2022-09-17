@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.5.1088 (September 17, 2022)
+# 2.5.1142 (September 17, 2022)
 
 **New features**
 
