@@ -4,7 +4,9 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 * [Reverse Engineering Quick Start](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering-Quick-Start) Connect to SQL Server 2012 or later, Azure SQL DB, PostgreSQL, MySQL, SQLite, Firebird and Oracle databases, and SQL Server Database projects (.dacpac files) and generate DbContext and entity classes
 * [Reverse Engineering Full Guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) Extensive user guide for reverse engineering
 * [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
-* [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model) 
+* [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model)
+
+[Release notes](https://github.com/ErikEJ/EFCorePowerTools/wiki/Release-notes)
 
 EF Core versions supported:
 - EF Core 3.1 and later
