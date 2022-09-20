@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Custom connection samples were missing #1522
 
 # 2.5.1142 (September 17, 2022)
 
