@@ -104,7 +104,11 @@ In the options dialog, you can choose
 * optional subfolder path for entity classes in the current project (for example Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
 * optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
 
-See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. To generate entity classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
+See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. 
+
+To generate entity classes in a project folder, and the DbContext in the root folder, see the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/330)
+
+To use completely different namespaces for entities and DbContext, see [this sample](https://github.com/ErikEJ/EFCorePowerTools/issues/1524#issuecomment-1254621953)
 
 **What to generate**
 
