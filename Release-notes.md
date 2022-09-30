@@ -5,7 +5,7 @@
 **Bug fixes**
 
 * Custom connection samples were missing #1522
-* Make EF Core available in .NET 6 projects #1526
+* Make EF Core 5 available in .NET 6 projects #1526
 
 # 2.5.1142 (September 17, 2022)
 
