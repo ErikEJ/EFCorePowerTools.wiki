@@ -8,7 +8,7 @@
 
 **Improvements**
 
-** Unneeded files not generated when using mapped entity types with stored procedures #1534
+* Unneeded files not generated when using mapped entity types with stored procedures #1534
 
 **Dependency updates**
 
