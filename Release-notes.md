@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
 
 # 2.5.1145 (October 10, 2022)
 
