@@ -5,6 +5,7 @@
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
+* Removed support for EF Core 5 **BREAKING**
 
 # 2.5.1145 (October 10, 2022)
 
