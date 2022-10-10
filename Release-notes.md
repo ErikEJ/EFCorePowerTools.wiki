@@ -6,6 +6,10 @@
 
 * Enable NodaTime, HierarchyId and .dacpac support for EF Core 7
 
+**Improvements**
+
+** Unneeded files not generated when using mapped entity types with stored procedures #1534
+
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
