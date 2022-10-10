@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Enable NodaTime, HierarchyId and .dacpac support for EF Core 7
+
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
