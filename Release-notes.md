@@ -9,6 +9,7 @@
 **Improvements**
 
 * Unneeded files not generated when using mapped entity types with stored procedures #1534
+* Update adv options label to clarify scope: "Remove default DbContext constructor (EF Core 3 & 6)" #1536
 
 **Dependency updates**
 
