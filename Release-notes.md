@@ -18,6 +18,10 @@
 * Update to EF Core 7 RC2 #1541
 * Removed support for EF Core 5 **BREAKING**
 
+**Bug fixes**
+
+* Prevent hang on Xamarin Andriod project context menu #1542
+
 # 2.5.1145 (October 10, 2022)
 
 **Bug fixes**
