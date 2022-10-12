@@ -8,12 +8,14 @@
 
 **Improvements**
 
+* Default output path to "Models" #1540
 * Unneeded files not generated when using mapped entity types with stored procedures #1534
 * Update adv options label to clarify scope: "Remove default DbContext constructor (EF Core 3 & 6)" #1539
 
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
+* Update to EF Core 7 RC2 #1541
 * Removed support for EF Core 5 **BREAKING**
 
 # 2.5.1145 (October 10, 2022)
