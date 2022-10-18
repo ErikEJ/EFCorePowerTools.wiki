@@ -11,6 +11,7 @@
 * Default output path to "Models" #1540
 * Unneeded files not generated when using mapped entity types with stored procedures #1534
 * Update adv options label to clarify scope: "Remove default DbContext constructor (EF Core 3 & 6)" #1539
+* Escape \ in PowerToolsReadMe.txt connection string #1548
 
 **Dependency updates**
 
