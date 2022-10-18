@@ -21,6 +21,7 @@
 **Bug fixes**
 
 * Prevent hang on Xamarin Andriod project context menu #1542
+* About screen was shown on wrong monitor #1549
 
 # 2.5.1145 (October 10, 2022)
 
