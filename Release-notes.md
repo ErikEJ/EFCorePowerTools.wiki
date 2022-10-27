@@ -21,6 +21,7 @@
 
 **Bug fixes**
 
+* Stored procedure parameter names were incorrect #1556
 * Prevent hang on Xamarin Andriod project context menu #1542
 * About screen was shown on wrong monitor #1549
 
