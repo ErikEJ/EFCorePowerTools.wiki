@@ -14,6 +14,7 @@ Since the tool needs to load the compiled .dll based on your project and instant
 
 - You must be able to build the project 😄 
 - Make sure you have the correct **Startup project** set in Visual Studio (should be the executable project or web app).
+- Run the tool from an executable project.
 - The model inspection tool (an external process launched by Visual Studio) can be [blocked by a virus scanner or similar](https://github.com/ErikEJ/EFCorePowerTools/issues/363)
 - The model inspection tool requires a compatible .NET Core runtime to be installed.
 - Your DbContext must be configured with a specific provider, or you will get this [error](https://github.com/ErikEJ/EFCorePowerTools/issues/431): No database provider has been configured for this DbContext.
@@ -22,16 +23,7 @@ Since the tool needs to load the compiled .dll based on your project and instant
 
 ## Working with .NET Standard 2.0 libraries
 
-You cannot use the two features above with .NET Standard 2.0 libraries, as this project type does not produce any executable build output. 
-
-The following workarounds are available:
-- Target .NET Core 3.1 also:
-    
-`    <TargetFrameworks>netcoreapp3.1;netstandard2.0</TargetFrameworks>`
-
-(Notice the added "s"!) - TargetFramework**s**
-
-- Use the AsDgml() extension method described below.
+See [this](https://learn.microsoft.com/en-us/ef/core/cli/dotnet#other-target-frameworks) or use the AsDgml() extension method described below.
 
 ## Add AsDgml() extension method
 
