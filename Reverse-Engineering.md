@@ -299,9 +299,9 @@ You can also do custom replacement of names using regular expressions, see [this
 
 **THIS FEATURE IS CURRRENTLY IN PREVIEW**
 
-Similar to renaming of tables and columns you can use a `efpt.config.json` file to rename navigation and collection properties after code generation is completed. Renaming will affect any references to these in both entity classes and the DbContext class(es).
+Similar to renaming of tables and columns you can use a `efpt.property-renaming.json` file to rename navigation and collection properties after code generation is completed. Renaming will affect any references to these in both entity classes and the DbContext class(es).
 
-This file must use this format:
+**`efpt.property-renaming.json` sample file:** 
 
 ```json
 [
