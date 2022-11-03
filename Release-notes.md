@@ -4,7 +4,8 @@
 
 **New features**
 
-* Enable NodaTime (SQL Server and Sqlite), HierarchyId and .dacpac support for EF Core 7 Rc2
+* Enable NodaTime (SQL Server and Sqlite), HierarchyId and .dacpac support for EF Core 7 RC2
+* Enable renaming of navigations and collections references #211
 
 **Improvements**
 
