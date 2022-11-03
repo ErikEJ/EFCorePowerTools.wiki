@@ -305,7 +305,6 @@ Similar to renaming of tables and columns you can use a `efpt.property-renaming.
 **`efpt.property-renaming.json` sample file:** 
 
 ```json
-[
   {
     "Classes": [
       {
@@ -328,7 +327,6 @@ Similar to renaming of tables and columns you can use a `efpt.property-renaming.
       }
     ]
   }
-]
 ```
 
 ## Using multiple DbContexts in the same project
