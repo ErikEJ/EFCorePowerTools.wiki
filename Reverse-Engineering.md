@@ -11,7 +11,7 @@
   * [SQL Server Database project (.dacpac) mapping](#sql-server-database-project-dacpac-mapping)
   * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Customize code using T4 templates](#customize-code-using-t4-templates)
-  * [Custom renaming with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
+  * [Custom renaming of tables and columns with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
   * [Using multiple DbContexts in the same project](#using-multiple-dbcontexts-in-the-same-project)
   * [Advanced Visual Studio options](#advanced-visual-studio-options)
 
@@ -294,6 +294,41 @@ For an example of a programmatic approach to create the efpt.renaming.json file,
 For an example of a SQL based approach to create the efpt.renaming.json file see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1222#issuecomment-998256869)
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
+
+## Custom renaming with efpt.property-renaming.json
+
+**THIS FEATURE IS CURRRENTLY IN PREVIEW**
+
+Similar to renaming of tables and columns you can use a `efpt.config.json` file to rename navigation and collection properties after code generation is completed. Renaming will affect any references to these in both entity classes and the DbContext class(es).
+
+This file must use this format:
+
+```json
+[
+  {
+    "Classes": [
+      {
+        "Name": "Customer",
+        "Properties": [
+          {
+            "Name": "Orders",
+            "NewName": "OrderLink",
+            "AlternateName": "OrdersNavigation"
+          },
+          {
+            "Name": "Country",
+            "NewName": "CountryRef"
+          }
+        ]
+      },
+      {
+        "Name": "Country",
+        "Properties": []
+      }
+    ]
+  }
+]
+```
 
 ## Using multiple DbContexts in the same project
 
