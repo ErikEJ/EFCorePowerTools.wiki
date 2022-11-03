@@ -12,6 +12,7 @@
   * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Customize code using T4 templates](#customize-code-using-t4-templates)
   * [Custom renaming of tables and columns with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
+  * [Custom renaming of navigation and reference properties with efpt.property-renaming.json](#custom-renaming-with-efptproperty-renamingjson)
   * [Using multiple DbContexts in the same project](#using-multiple-dbcontexts-in-the-same-project)
   * [Advanced Visual Studio options](#advanced-visual-studio-options)
 
