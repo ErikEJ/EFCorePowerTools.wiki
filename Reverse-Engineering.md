@@ -254,7 +254,7 @@ For an example of adding Enum mappings, see [this](https://github.com/ErikEJ/EFC
 
 ## Custom renaming with efpt.renaming.json
 
-To customize names of DbSets and entities/properties, you can place a file named **efpt.renaming.json** at the root of your project.
+To customize names of tables and columns, you can place a file named **efpt.renaming.json** at the root of your project.
 
 (This file will be created for you if you use the UI based renaming feature)
 
