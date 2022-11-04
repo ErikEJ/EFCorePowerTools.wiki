@@ -22,6 +22,7 @@
 
 **Bug fixes**
 
+* Compare was not showing all differences in collapsed mode #1564
 * Stored procedure parameter names were incorrect #1556
 * Prevent hang on Xamarin Andriod project context menu #1542
 * Prevent multiple custom connections with same name #1569
