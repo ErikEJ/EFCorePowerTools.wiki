@@ -4,20 +4,20 @@
 
 **New features**
 
-* Enable NodaTime (SQL Server and Sqlite), HierarchyId and .dacpac support for EF Core 7 RC2
-* Enable renaming of navigations and collections references **PREVIEW** #211
+* Enable NodaTime (SQL Server and Sqlite), HierarchyId and .dacpac support for EF Core 7
+* Enable renaming of collection and reference navigations **PREVIEW** #211
 
 **Improvements**
 
 * Default output path to "Models" #1540
 * Unneeded files not generated when using mapped entity types with stored procedures #1534
-* Update adv options label to clarify scope: "Remove default DbContext constructor (EF Core 3 & 6)" #1539
+* Update advanced options label to clarify scope: "Remove default DbContext constructor (EF Core 3 & 6)" #1539
 * Escape \ in PowerToolsReadMe.txt connection string #1548
 
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.0.1 for EF Core 7
-* Update to EF Core 7 RC2 #1541
+* Update to EF Core 7 RTM #1541
 * Removed support for EF Core 5 **BREAKING**
 
 **Bug fixes**
