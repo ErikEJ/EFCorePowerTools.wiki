@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1201 (November 8, 2022)
+
 **New features**
 
 * Enable NodaTime (SQL Server and Sqlite), HierarchyId and .dacpac support for EF Core 7
