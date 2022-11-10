@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* Updated NpgSQL EF Core 7 and DacFX 161 to RTM 
 
 # 2.5.1201 (November 8, 2022)
 
