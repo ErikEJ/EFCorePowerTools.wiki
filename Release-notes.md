@@ -6,6 +6,10 @@
 
 * Updated NpgSQL EF Core 7, Sqlite.NodaTime 7 and DacFX 161 to RTM
 
+**Bug fixes**
+
+* Visual Studio 2019 was broken #1580
+
 # 2.5.1201 (November 8, 2022)
 
 **New features**
