@@ -6,6 +6,10 @@
 
 * Updated NpgSQL EF Core 7, Sqlite.NodaTime 7 and DacFX 161 to RTM
 
+**Improvements**
+
+* Show .dacpac files in solution
+
 **Bug fixes**
 
 * Visual Studio 2019 was broken #1580
