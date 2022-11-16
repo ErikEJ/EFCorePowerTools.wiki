@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* Added MySQL Pomelo provider for EF Core 7
 
 # 2.5.1206 (November 14, 2022)
 
