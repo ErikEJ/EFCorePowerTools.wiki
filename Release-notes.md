@@ -4,11 +4,11 @@
 
 **Dependency updates**
 
-* Added MySQL Pomelo provider for EF Core 7 #1577
+* Added MySQL Pomelo provider for EF Core 7
 
 **Bug fixes**
 
-* Underscore '_' was unintentionally removed from DbContext name
+* Underscore '_' was unintentionally removed from DbContext name #1577
 
 # 2.5.1206 (November 14, 2022)
 
