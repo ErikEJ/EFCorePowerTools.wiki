@@ -9,6 +9,7 @@
 **Bug fixes**
 
 * Underscore '_' was unintentionally removed from DbContext name #1577
+* Check for 'view server' rights failed on uncommon database names #1588
 
 # 2.5.1206 (November 14, 2022)
 
