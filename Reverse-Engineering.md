@@ -328,6 +328,7 @@ Similar to renaming of tables and columns you can use a `efpt.property-renaming.
     ]
   }
 ```
+There is [CLI tooling](https://www.nuget.org/packages/EntityFrameworkRuler.Design/#readme-body-tab) available to help you migrate names from an Entity Framework 6 EDMX to EF Core.
 
 ## Using multiple DbContexts in the same project
 
