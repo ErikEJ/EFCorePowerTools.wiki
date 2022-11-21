@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Added trigger detection to EF Core 7 dacpac based DatabaseModel #1590
+
 **Dependency updates**
 
 * Added MySQL Pomelo provider for EF Core 7
