@@ -9,6 +9,7 @@
 **Dependency updates**
 
 * Added MySQL Pomelo provider for EF Core 7
+* Added Handlebars (preview) for EF Core 7
 
 **Bug fixes**
 
