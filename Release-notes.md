@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1219 (November 29, 2022)
+
 **Improvements**
 
 * Added trigger detection to EF Core 7 dacpac based DatabaseModel #1590
