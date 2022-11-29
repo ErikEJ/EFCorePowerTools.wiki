@@ -16,6 +16,7 @@
 * Underscore '_' was unintentionally removed from DbContext name #1577
 * Check for 'view server' rights failed on uncommon database names #1588
 * EF Core provider not installed for .NET 7 projects #1597
+* Default DbContext constructor was not properly removed in EF Core 7 #1539
 
 # 2.5.1206 (November 14, 2022)
 
