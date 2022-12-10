@@ -2,7 +2,13 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Missing Simplified Chinese localization added
+
+**Bug fixes**
+
+* Errors and warnings from scaffolding was not propagated #1602
 
 # 2.5.1219 (November 29, 2022)
 
