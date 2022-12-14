@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* When using T4 templates, the tool will now scan for all "CodeTemplates/EFCore" folders and run T4 scaffolding on each #1612
+
 **Improvements**
 
 * Missing Simplified Chinese localization added
