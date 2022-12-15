@@ -251,6 +251,12 @@ This only works for EF Core 7 projects.
 
 You can use [this extension](https://marketplace.visualstudio.com/items?itemName=bricelam.T4Language) for a better T4 editing experience.
 
+If you have multiple template folders with the same directory structure as mentioned above, they will all be processed, for example:
+
+`/CodeTemplates/EFCore`
+`/Views/CodeTemplates/EFCore`
+`/Services/CodeTemplates/EFCore`
+
 For an example of adding Enum mappings, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1472#issuecomment-1220273164)
 
 ## Custom renaming with efpt.renaming.json
