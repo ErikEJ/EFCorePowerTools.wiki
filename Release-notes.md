@@ -6,6 +6,12 @@
 
 * When using T4 templates, the tool will now scan for all "CodeTemplates/EFCore" folders and run T4 scaffolding on each #1612
 
+
+**Dependency updates**
+
+* Updated Postgres and Pomelo EF Core 7 
+* Update tools to EF Core 7.0.1
+
 **Improvements**
 
 * Missing Simplified Chinese localization added
