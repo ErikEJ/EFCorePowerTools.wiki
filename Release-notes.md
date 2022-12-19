@@ -9,7 +9,7 @@
 
 **Dependency updates**
 
-* Updated Postgres and Pomelo EF Core 7 
+* Updated Postgres and Pomelo EF Core 7 providers
 * Update tools to EF Core 7.0.1
 
 **Improvements**
