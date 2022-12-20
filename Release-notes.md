@@ -4,12 +4,12 @@
 
 * TBD
 
-# 2.5.1234 (December 19, 2022)
+# 2.5.123x (December 2x, 2022)
 
 **New features**
 
+* Added support for Oracle with EF Core 7
 * When using T4 templates, the tool will now scan for all "CodeTemplates/EFCore" folders and run T4 scaffolding on each #1612
-
 
 **Dependency updates**
 
