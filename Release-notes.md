@@ -23,6 +23,7 @@
 **Bug fixes**
 
 * Errors and warnings from scaffolding was not propagated #1602
+* Underscore '_' was unintentionally removed from function stub #1622
 
 # 2.5.1219 (November 29, 2022)
 
