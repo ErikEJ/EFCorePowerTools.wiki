@@ -8,7 +8,7 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 
 [Release notes](https://github.com/ErikEJ/EFCorePowerTools/wiki/Release-notes)
 
-EF Core versions supported: EF Core 3.1 and later
+EF Core versions supported: EF Core 3.1 & 6.0 and later
 
 ## Demo
 
