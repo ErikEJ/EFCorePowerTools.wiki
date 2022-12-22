@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Removed support for Visual Studio 2019 **BREAKING** #1620
 
 # 2.5.1236 (December 20, 2022)
 
