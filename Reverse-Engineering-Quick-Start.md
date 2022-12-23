@@ -4,7 +4,7 @@ A [10 minute YouTube based version](https://www.youtube.com/watch?v=1g79ZbeEeL8)
 
 - Install EF Core Power Tools via the `Extensions/Manage Extensions` menu inside Visual Studio.
 
-- Right click a project in Solution Explorer, select `EF Core Power Tools/Reverse Engineer` or press Ctrl+Shift+A, select the `Data folder, and select the `EF Core Database First Wizard`
+- Right click a project in Solution Explorer, select `EF Core Power Tools/Reverse Engineer` or press Ctrl+Shift+A, select the `Data` folder, and select the `EF Core Database First Wizard`
 
 - Connect to your existing database via the Add button (or pick an existing connection from the drop down list)
 
