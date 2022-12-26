@@ -164,7 +164,7 @@ If you wish to do some post processing, you can place a file named `efpt.postrun
 
 All the generated code files are generated a partial classes, which will allow you to extend both the entity classes and the generated DbContext class, with overrides of existing virtual methods on the DbContext and additional, non-mapped properties on you entity classes. In addition, you can customize the generated model further, by implementing the partial OnModelCreatingPartial method. An example of how this can be used is [available here](https://github.com/ErikEJ/EFCorePowerTools/issues/300#issuecomment-551172148). You can also add additional DataAnnotations to the entity classes in a "buddy" metadata class, as [described here](https://github.com/dotnet/aspnetcore/issues/39938#issuecomment-1097368085)
 
-### Pluralization
+## Pluralization
 
 The pluralizer will make names of DbSets plural, and names of Entity classes singular. The default pluralizer uses [Humanizer](https://github.com/Humanizr/Humanizer#inflector-methods) for pluralization. It is possible to [exclude words](https://github.com/Humanizr/Humanizer#adding-words) (for example Status and Data) from the pluralizer by modifying the `efpt.config.json` like this:
 
