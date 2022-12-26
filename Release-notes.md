@@ -6,6 +6,7 @@
 
 * Added Item Template: "EF Core Database First Wizard" #1620 #1630
 * Removed support for Visual Studio 2019 **BREAKING** #1620
+* Added the ability to exclude words from Pluralization #1624
 
 # 2.5.1236 (December 20, 2022)
 
