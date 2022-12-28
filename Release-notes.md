@@ -8,6 +8,10 @@
 * Removed support for Visual Studio 2019 **BREAKING** #1620
 * Added the ability to exclude words from [Pluralization](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#pluralization) #1624
 
+**Improvements**
+
+* Removed some database choices from Custom Connection dialog (use DDEX now)
+
 # 2.5.1236 (December 20, 2022)
 
 **New features**
