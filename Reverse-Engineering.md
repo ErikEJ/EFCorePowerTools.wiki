@@ -51,13 +51,11 @@ Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, Pos
 
 You can remove unwanted database connections from this dropdown by clicking the "X" button.
 
-To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, see below.
+To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. For MFA based login, use a custom connection as described below.
 
-To use **PostgreSQL**, install the [Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration) Postgres DDEX provider
+To use **PostgreSQL** or **SQLite** install the [EF Core Power Pack](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerPack)
 
-To use **SQLite**, install the [VS.Data.Sqlite](https://marketplace.visualstudio.com/items?itemName=bricelam.VSDataSqlite) DDEX provider
-
-To use **Oracle**, install the [Oracle Visual Studio Tools](https://www.oracle.com/database/technologies/developer-tools/visual-studio/), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
+To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=OracleCorporation.OracleDeveloperToolsForVisualStudio2022), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database
 
 To use **MySQL** or **Firebird**, use a custom connection as described below.
 
