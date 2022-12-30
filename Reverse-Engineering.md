@@ -271,6 +271,8 @@ If you have multiple template folders with the same directory structure as menti
 
 For an example of adding Enum mappings, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1472#issuecomment-1220273164)
 
+For an example of generating pure "POCO" classes for use with for example MicroORMs, see [this](https://github.com/ErikEJ/EFCorePowerTools/blob/master/test/Ef7Playground/Ef7Playground/POCO/CodeTemplates/EFCore/EntityType.t4)
+
 ## Custom renaming with efpt.renaming.json
 
 To customize names of tables and columns, you can place a file named **efpt.renaming.json** at the root of your project.
