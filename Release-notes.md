@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1254 (December 30, 2022)
+
 **New features**
 
 * Added Item Template: "EF Core Database First Wizard" #1620 #1630
