@@ -4,13 +4,14 @@
 
 * TBD
 
-# 2.5.1254 (December 30, 2022)
+# 2.5.1258 (January 2, 2023)
 
 **New features**
 
 * Added Item Template: "EF Core Database First Wizard" #1620 #1630
 * Added the ability to exclude words from [Pluralization](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#pluralization) #1624
 * Removed support for Visual Studio 2019 - update to VS 2022 **BREAKING** #1620
+* .NET Framework 4.8 is now required
 * Removed two POCO options - use T4 templates instead - sample in progress **BREAKING**
 
 **Improvements**
