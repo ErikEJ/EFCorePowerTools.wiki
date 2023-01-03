@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Mapping of `DateOnly` and `TimeOnly` types added to reverse engineering #1642
 
 # 2.5.1258 (January 2, 2023)
 
