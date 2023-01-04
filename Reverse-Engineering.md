@@ -140,13 +140,11 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
   * Use schema folders for generated entity classes
 * Mapping
-  * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
+  * Map DateOnly and TimeOnly with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
   * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime)
-* POCO entities
-  * Remove constructor from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
-  * Remove navigations from entity classes [More info](https://github.com/ErikEJ/EFCorePowerTools/wiki/Using-POCO-classes-with-micro-ORMs)
-
+  * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
+  
 Click OK, and C# code with the desired options will be generated in the current project.  
 
 ## Saving options and running the second time
