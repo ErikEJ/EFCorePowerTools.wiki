@@ -145,6 +145,8 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Map DateOnly and TimeOnly with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
   * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime)
   * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
+
+The POCO related options have been removed, you can use a T4 template instead, see below.
   
 Click OK, and C# code with the desired options will be generated in the current project.  
 
