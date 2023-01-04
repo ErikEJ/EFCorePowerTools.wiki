@@ -41,7 +41,12 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 ## Reverse Engineer - launch
 
-Right click a project in Solution Explorer, select "EF Core Power Tools" - "Reverse Engineer" (if the menu does not appear, please let me know your project type)
+Select a project in Solution Explorer.
+
+Right clikc the project and select Add, New Item, Data, (or press Ctrl+Shift+A) and pick `EF Core Database First Wizard`.
+
+Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`.
+
 
 ## Choose data source
 
