@@ -39,7 +39,7 @@ In addition, the reverse engineering offered in EF Core Power Tools has a number
 
 Select a project in Solution Explorer.
 
-Right clikc the project and select Add, New Item, Data, (or press Ctrl+Shift+A) and pick `EF Core Database First Wizard`.
+Right clikc the project and select Add, New Item, Data, (or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>) and pick `EF Core Database First Wizard`.
 
 Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`.
 
