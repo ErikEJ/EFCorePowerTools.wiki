@@ -5,7 +5,7 @@
 **New features**
 
 * Mapping of `DateOnly` and `TimeOnly` types added to reverse engineering #1642
-* Added new template option: C# - T4 (POCO) #1646
+* Added new template option: `C# - T4 (POCO)` #1646
 
 **Improvements**
 
