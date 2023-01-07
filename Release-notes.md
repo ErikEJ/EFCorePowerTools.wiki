@@ -5,6 +5,11 @@
 **New features**
 
 * Mapping of `DateOnly` and `TimeOnly` types added to reverse engineering #1642
+* Added new template option: C# - T4 (POCO) #1646
+
+**Improvements**
+
+* Make unzipping of tools .zip file more robust #1638
 
 # 2.5.1258 (January 2, 2023)
 
