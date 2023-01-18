@@ -11,6 +11,11 @@
 
 * Make unzipping of tools .zip file more robust #1638
 
+**Dependency updates**
+
+* Updated Pomelo EF Core 7 provider to RTM
+* Update tools to EF Core 7.0.2
+
 **Bug fixes**
 
 * SQLite DDEX connection was broken #1655
