@@ -11,6 +11,12 @@
 
 * Make unzipping of tools .zip file more robust #1638
 
+**Bug fixes**
+
+* SQLite DDEX connection was broken #1655
+* VS 2022 17.0 support was broken #1656
+* Default constructor was not being removed for EF Core 3.1 and 6 #1658
+
 # 2.5.1258 (January 2, 2023)
 
 **New features**
