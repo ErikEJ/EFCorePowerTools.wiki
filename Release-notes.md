@@ -14,9 +14,11 @@
 
 **Dependency updates**
 
-* Updated Pomelo EF Core 7 provider to RTM
 * Update Microsoft.Data.SqlClient to 5.1.0
 * Update tools to EF Core 7.0.2
+* Updated Oracle EF Core 6 & 7 providers
+* Updated Firebird EF Core 6 provider
+* Updated Pomelo EF Core 7 provider to RTM
 
 **Bug fixes**
 
