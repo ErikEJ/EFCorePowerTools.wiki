@@ -6,6 +6,7 @@
 
 * Mapping of `DateOnly` and `TimeOnly` types added to reverse engineering #1642
 * Added new template option: `C# - T4 (POCO)` #1646
+* Support for using the extension with ARM64 Visual Studio #1659
 
 **Improvements**
 
@@ -14,6 +15,7 @@
 **Dependency updates**
 
 * Updated Pomelo EF Core 7 provider to RTM
+* Update Microsoft.Data.SqlClient to 5.1.0
 * Update tools to EF Core 7.0.2
 
 **Bug fixes**
