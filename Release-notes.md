@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Dacpac reverse engineering NuGet package for EF Core 7 was broken
+
 # 2.5.1273 (January 20, 2023)
 
 **New features**
