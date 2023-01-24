@@ -5,6 +5,7 @@
 **Bug fixes**
 
 * Dacpac reverse engineering NuGet package for EF Core 7 was broken
+* Dacpac reverse engineering for EF Core 6 was broken #1667
 
 # 2.5.1273 (January 20, 2023)
 
