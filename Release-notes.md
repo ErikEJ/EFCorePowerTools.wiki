@@ -2,12 +2,9 @@
 
 # vNext (Daily build)
 
-**Bug fixes**
+* TBD
 
-* Dacpac reverse engineering NuGet package for EF Core 7 was broken
-* Dacpac reverse engineering for EF Core 6 was broken #1667
-
-# 2.5.1273 (January 20, 2023)
+# 2.5.1277 (January 24, 2023)
 
 **New features**
 
@@ -32,6 +29,8 @@
 * SQLite DDEX connection was broken #1655
 * VS 2022 17.0 support was broken #1656
 * Default constructor was not being removed for EF Core 3.1 and 6 #1658
+* Dacpac reverse engineering NuGet package for EF Core 7 was broken
+* Dacpac reverse engineering for EF Core 6 was broken #1667
 
 # 2.5.1258 (January 2, 2023)
 
