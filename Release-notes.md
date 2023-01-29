@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Add support for Microsoft.Data.SqlClient DDEX provider added in VS 17.5 #1672
 
 # 2.5.1277 (January 24, 2023)
 
