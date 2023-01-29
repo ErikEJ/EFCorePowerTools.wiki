@@ -50,7 +50,7 @@ Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, Pos
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
-You can remove unwanted database connections from this dropdown by clicking the "X" button.
+You can remove unwanted database connections from this dropdown by clicking the :heavy_minus_sign: button.
 
 To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. With Visual Studio 17.5 and later, choose the `Microsoft SqlClient Data Provider for SQL Server` for MFA based login (or use a custom provider as described below).
 
