@@ -5,6 +5,13 @@
 **New features**
 
 * Add support for Microsoft.Data.SqlClient DDEX provider added in VS 17.5 #1672
+* Add check for obsolete T4 template version in use #1601
+
+**Dependency updates**
+
+* Updated DacFX to latest
+* Updated tools to EF Core 7.0.3 #1677
+
 
 # 2.5.1277 (January 24, 2023)
 
