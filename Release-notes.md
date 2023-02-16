@@ -6,6 +6,7 @@
 
 * Add support for Microsoft.Data.SqlClient DDEX provider added in VS 17.5 #1672
 * Add check for obsolete T4 template version in use #1601
+* Remove useless Cancel button from messsage boxes #1147
 
 **Dependency updates**
 
