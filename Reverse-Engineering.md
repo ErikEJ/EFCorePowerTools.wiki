@@ -274,6 +274,10 @@ For an example of adding Enum mappings, see [this](https://github.com/ErikEJ/EFC
 
 You can also choose to generate "POCO" classes for use with for example micro ORMs, by picking the `C# - T4 (POCO)` option.
 
+If you have old templates, your will get this warning:
+
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/OldT4.png)
+
 ## Custom renaming with efpt.renaming.json
 
 To customize names of tables and columns, you can place a file named **efpt.renaming.json** at the root of your project.
