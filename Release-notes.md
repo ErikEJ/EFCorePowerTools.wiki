@@ -10,6 +10,7 @@
 **Improvements**
 
 * Remove useless Cancel button from messsage boxes #1147
+* Add setter to collections in T4
 
 **Dependency updates**
 
