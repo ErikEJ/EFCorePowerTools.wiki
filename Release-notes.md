@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Install explicit provider package based on chosen EF Core version #1697
+* Install explicit provider package version based on chosen EF Core version #1697
 
 **Bug fixes**
 
