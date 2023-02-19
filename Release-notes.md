@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1287 (February 19, 2023)
+
 **New features**
 
 * Add support for Microsoft.Data.SqlClient DDEX provider added in VS 17.5 #1672
@@ -16,7 +20,6 @@
 
 * Updated DacFX to latest
 * Updated tools to EF Core 7.0.3 #1677
-
 
 # 2.5.1277 (January 24, 2023)
 
