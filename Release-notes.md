@@ -2,7 +2,17 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Install additional packages based on mapping options chosen #1697
+
+**Improvements**
+
+* Install explicit provider package based on chosen EF Core version #1697
+
+**Bug fixes**
+
+* Package installation failed if project path contained spaces #1697
 
 # 2.5.1287 (February 19, 2023)
 
