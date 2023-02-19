@@ -4,7 +4,7 @@
 
 **New features**
 
-* Install additional packages based on mapping options chosen (spatial, NodaTime, DateOnly/TimeOnly, hierarchyid) #1697
+* Install additional packages based on mapping options chosen (spatial, Noda Time, DateOnly/TimeOnly, hierarchyid) #1697
 
 **Improvements**
 
