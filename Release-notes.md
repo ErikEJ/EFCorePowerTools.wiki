@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.1293 (February 20, 2023)
+
 **New features**
 
 * Install additional packages based on mapping options chosen (spatial, Noda Time, DateOnly/TimeOnly, hierarchyid) #1697
@@ -9,10 +11,12 @@
 **Improvements**
 
 * Install explicit provider package version based on chosen EF Core version #1697
+* Adding support for SQLite spatial 
 
 **Bug fixes**
 
 * Package installation failed if project path contained spaces #1697
+* Function scaffolding was broken #1699
 
 # 2.5.1287 (February 19, 2023)
 
