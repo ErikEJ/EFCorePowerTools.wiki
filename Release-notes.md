@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1296 (February 24, 2023)
+
 **Bug fixes**
 
 * Package install made VS process hang #1703
