@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Azure SQL MFA auth was completely broken #1701
+
 # 2.5.1293 (February 20, 2023)
 
 **New features**
