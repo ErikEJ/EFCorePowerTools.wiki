@@ -4,6 +4,7 @@
 
 **Bug fixes**
 
+* Package install made VS process hang #1703
 * Azure SQL MFA auth was completely broken #1701
 
 # 2.5.1293 (February 20, 2023)
