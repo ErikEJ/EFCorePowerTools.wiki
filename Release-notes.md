@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Update readme based on installed packages #1697
 
 # 2.5.1296 (February 24, 2023)
 
