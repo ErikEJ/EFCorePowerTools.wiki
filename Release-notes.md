@@ -6,6 +6,10 @@
 
 * Update readme based on installed packages #1697
 
+**Improvements**
+
+* Minimize vsix package size
+
 # 2.5.1296 (February 24, 2023)
 
 **Bug fixes**
@@ -22,7 +26,6 @@
 **Improvements**
 
 * Install explicit provider package version based on chosen EF Core version #1697
-* Adding support for SQLite spatial 
 
 **Bug fixes**
 
