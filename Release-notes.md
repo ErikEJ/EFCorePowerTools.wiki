@@ -8,6 +8,7 @@
 
 **Improvements**
 
+* Made package installer smarter
 * Minimize vsix package size
 
 # 2.5.1296 (February 24, 2023)
