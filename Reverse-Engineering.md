@@ -280,7 +280,7 @@ If you have old templates, your will get this warning:
 
 ## Custom renaming with efpt.renaming.json
 
-To customize names of tables and columns, you can place a file named **efpt.renaming.json** at the root of your project.
+To customize names of tables, stored procedures, functions and columns, you can place a file named **efpt.renaming.json** at the root of your project.
 
 (This file will be created for you if you use the UI based renaming feature)
 
