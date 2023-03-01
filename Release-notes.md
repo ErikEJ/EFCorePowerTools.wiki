@@ -5,6 +5,7 @@
 **New features**
 
 * Update readme based on installed packages #1697
+* Made settings dialog more readable
 
 **Improvements**
 
