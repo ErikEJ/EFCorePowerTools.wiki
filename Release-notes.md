@@ -6,6 +6,7 @@
 
 * Update readme based on installed packages #1697
 * Made settings dialog more readable
+* Set mapping options based on database types in use #1707
 
 **Improvements**
 
