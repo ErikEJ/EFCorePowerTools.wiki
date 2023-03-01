@@ -43,7 +43,6 @@ Right click the project and select Add, New Item, Data - (or <kbd>Ctrl</kbd>+<kb
 
 Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`.
 
-
 ## Choose data source
 
 Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
@@ -98,12 +97,7 @@ In the options dialog, you can choose
 
 * the name of the DbContext class [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
 * the namespace to be used for the generated code [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
-* custom sub-namespace for entity classes (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
-* custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
-
-**Optional custom path(s) for generated files**
-* optional subfolder path for entity classes in the current project (for example Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
-* optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
+* optional subfolder path for entity classes in the current project (by default Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
 
 See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. 
 
@@ -140,6 +134,10 @@ To use completely different namespaces for entities and DbContext, see [this sam
 * File layout  
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
   * Use schema folders for generated entity classes
+  * Custom sub-namespace for entity classes (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
+  * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
+  * Custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
+
 * Mapping
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
   * Map DateOnly and TimeOnly with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
