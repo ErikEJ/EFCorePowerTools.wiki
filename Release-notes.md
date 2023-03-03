@@ -10,7 +10,7 @@
 **Improvements**
 
 * Better Data Connection dialog UX #1714
-* Made settings dialog more readable
+* Better settings dialog UX
 * Made package installer smarter
 * Minimize vsix package size
 
