@@ -2,10 +2,6 @@
 
 # vNext (Daily build)
 
-* TBD
-
-# 2.5.1315 (March 3, 2023)
-
 **New features**
 
 * Update readme based on installed packages #1697
