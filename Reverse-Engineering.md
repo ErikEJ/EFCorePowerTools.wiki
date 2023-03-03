@@ -59,6 +59,8 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.
 
 To use **MySQL** or **Firebird**, use a custom connection as described below.
 
+The tool will list any .dacpac files and Database projects found in your solution, you can also choose an additional .dacpac file from disk.
+
 You can also target other EF Core versions from this dialog.
 
 ### Custom connections
