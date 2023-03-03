@@ -5,12 +5,12 @@
 **New features**
 
 * Update readme based on installed packages #1697
-* Made settings dialog more readable
 * Set mapping options based on database types in use #1707
 
 **Improvements**
 
 * Better Data Connection dialog UX #1714
+* Made settings dialog more readable
 * Made package installer smarter
 * Minimize vsix package size
 
