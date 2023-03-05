@@ -23,7 +23,7 @@ Reverse engineering requires Visual Studio 2022 and the [.NET Core 3.1 x64](http
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
-The core reverse engineering engine is also available as [an undocumented .NET command line tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
+The core reverse engineering engine is also available as [an undocumented .NET CLI tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
 
 # Generate entity classes, derived DbContext and mapping for an existing database
 
@@ -33,7 +33,7 @@ This approach has several disadvantages, however:
 - You must add design time components to your project, that you can easily end up deploying to production, thus increasing your app footprint (size) for no reason
 - It is not easy to specify which tables to scaffold, and there is no easy way to generate only entity or DbContext classes.
 
-In addition, the reverse engineering offered in EF Core Power Tools has a number of additional options, not available from the command line.
+In addition, the reverse engineering offered in EF Core Power Tools has a many additional options, so you can tailor the generated code.
 
 ## Reverse Engineer - launch
 
@@ -45,7 +45,7 @@ Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`
 
 ## Choose data source
 
-Connect to SQL Server 2012 or later, Azure SQL DB (incl. MFA login), SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
+Connect to SQL Server 2012 or later, Azure SQL DB (also MFA login), SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
@@ -59,15 +59,15 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.
 
 To use **MySQL** or **Firebird**, use a custom connection as described below.
 
-The tool will list any .dacpac files and Database projects found in your solution, you can also choose an additional .dacpac file from disk.
+To use a **.dacpac**, the tool will list any .dacpac files and Database projects found in your solution. You can also choose an additional .dacpac file from disk.
 
-You can also target other EF Core versions from this dialog.
+You can also target another EF Core version from this dialog.
 
 ### Custom connections
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5a.png)
 
-You can use the drop-down button to add additional data sources, for providers/database engines that do not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
+You can use the drop-down button to add custom data sources, for **Azure SQL DB with MFA**, **Firebird** and **MySQL** providers, that do not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
