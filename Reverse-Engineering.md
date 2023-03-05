@@ -10,8 +10,8 @@
   * [Pluralization](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#pluralization)
   * [SQL Server stored procedures and functions](#sql-server-stored-procedures)
   * [SQL Server Database project (.dacpac) mapping](#sql-server-database-project-dacpac-mapping)
-  * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Customize code using T4 templates](#customize-code-using-t4-templates)
+  * [Customize code using Handlebars](#customize-code-using-handlebars)
   * [Custom renaming of tables and columns with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
   * [Custom renaming of navigation and reference properties with efpt.property-renaming.json](#custom-renaming-with-efptproperty-renamingjson)
   * [Using multiple DbContexts in the same project](#using-multiple-dbcontexts-in-the-same-project)
@@ -234,27 +234,6 @@ using (var db = new NorthwindContext())
 
 The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class.
 
-## Customize code using Handlebars
-
-If you choose "Customize code using templates" and pick the Handlebars options, the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
-
-You can supply your own code templates, by placing a CodeTemplates.zip file at the root of your project.
-
-For example, there is a Properties.hbs template in CSharpEntityType/Partials that you can customize to use List<T> instead of ICollection<T>:
-`public List<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
-
-**Add support for Lazy Loading using Handlebars**
-
-You can add support for Lazy Loading using Handlebars templates (which is a new feature in EF Core 2.1, read more [here](https://docs.microsoft.com/en-us/ef/core/querying/related-data#lazy-loading) - as you can see, this feature requires that navigation properties to be "virtual" (can be overridden).
-
-In order to add support for Lazy Loading to the generated code, modify Properties.hbs template in CSharpEntityType/Partials like this:
-
-`{{spaces 8}}public virtual ICollection<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
-
-`{{spaces 8}}public virtual {{nav-property-type}} {{nav-property-name}} { get; set; }`
-
-Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
-
 ## Customize code using T4 templates
 
 If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and EntityType.t4 templates. The tool uses them to generate customizable context and entity classes.
@@ -278,6 +257,27 @@ You can also choose to generate "POCO" classes for use with for example micro OR
 If you have old templates, your will get this warning:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/OldT4.png)
+
+## Customize code using Handlebars
+
+If you choose "Customize code using templates" and pick the Handlebars options, the tool will add a CodeTemplates folder to your project, that contains CSharpDbContext and CSharpEntityType folders with Handlebars templates, and tool will use them to generate customizable context and entity classes.
+
+You can supply your own code templates, by placing a CodeTemplates.zip file at the root of your project.
+
+For example, there is a Properties.hbs template in CSharpEntityType/Partials that you can customize to use List<T> instead of ICollection<T>:
+`public List<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
+
+**Add support for Lazy Loading using Handlebars**
+
+You can add support for Lazy Loading using Handlebars templates (which is a new feature in EF Core 2.1, read more [here](https://docs.microsoft.com/en-us/ef/core/querying/related-data#lazy-loading) - as you can see, this feature requires that navigation properties to be "virtual" (can be overridden).
+
+In order to add support for Lazy Loading to the generated code, modify Properties.hbs template in CSharpEntityType/Partials like this:
+
+`{{spaces 8}}public virtual ICollection<{{nav-property-type}}> {{nav-property-name}} { get; set; }`
+
+`{{spaces 8}}public virtual {{nav-property-type}} {{nav-property-name}} { get; set; }`
+
+Likewise, you can also customize other aspects of the class, such as imports or the constructor, or you can inherit from a particular base class. This feature is based on the  [EntityFrameworkCore.Scaffolding.Handlebars](https://github.com/TrackableEntities/EntityFrameworkCore.Scaffolding.Handlebars) project from [Tony Sneed](https://github.com/tonysneed) 
 
 ## Custom renaming with efpt.renaming.json
 
