@@ -9,7 +9,7 @@
 
 **Bug fixes**
 
-* MDS keywords broke view access check #1725
+* Two MDS keywords that are breaking changes broke view access check and connection saving #1725
 * Some stored procdure result set name broke CreateIdentifier #1710
 
 # 2.5.1316 (March 3, 2023)
