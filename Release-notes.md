@@ -17,7 +17,7 @@
 **New features**
 
 * Update readme based on installed packages #1697
-* Set mapping options based on database types in use #1707
+* Set mapping options based on database types in use **BREAKING** #1707
 
 **Improvements**
 
