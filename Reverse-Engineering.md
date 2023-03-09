@@ -144,7 +144,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
   * Map hierarchyid with [SQL Server](https://github.com/efcore/EFCore.SqlServer.HierarchyId)
   * Map DateOnly (date) and TimeOnly (time) with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
-  * **NOTICE** The mappings above will be enabled automatially if any of the above times are in use on your database. Use the advanced option in Tools/Options to disable this behaviour, see below.
+  * **NOTICE** The mappings above will be enabled automatially if any of the above data types are in use on your database. Use the advanced option in Tools/Options to disable this behaviour, see below.
   * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime)
   * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
 
