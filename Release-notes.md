@@ -2,8 +2,14 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Visualize Database Schema (works with any provider) #1697
+* Set mapping options based on database types in use **BREAKING** #1707
+
 **Improvements**
 
+* Explain new auto mapping better #1731 #1734
 * Select M.D.S. provider in DDEX dialog by default if possible
 * Fixed some sizing issues with Settings dialog #1721
 
