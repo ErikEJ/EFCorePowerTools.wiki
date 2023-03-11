@@ -389,4 +389,4 @@ In addition to the options mentioned above, there are a couple of "global" optio
 - Use alternate result set discovery - use sp_describe_first_result_set to retrieve stored procedure result sets
 - Merge .dacpac files that depend on each other into a single file
 - Prefer async calls (for stored procedure code generation)
-- Set mappings based on data types in use - set to false to prevent this
+- Set mappings based on all data types in use - set to false to prevent this
