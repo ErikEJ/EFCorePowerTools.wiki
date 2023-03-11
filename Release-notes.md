@@ -4,8 +4,7 @@
 
 **New features**
 
-* Visualize Database Schema (works with any provider) #1697
-* Set mapping options based on database types in use **BREAKING** #1707
+* Visualize Database Schema (works with any provider) #1728
 
 **Improvements**
 
