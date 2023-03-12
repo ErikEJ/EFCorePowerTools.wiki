@@ -142,7 +142,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
 ### Mapping
-  * Use Smart Mapping for non-native types - if enabled, usage of types like spatial, date and time that are not natively supported will be detected, mapped and the related packages will be automatically intstalled.
+  * Use Smart Mapping of spatial etc. - if enabled, usage of types like spatial, date, time and hierarchyid that are not natively supported will be detected, mapped and the related packages will be automatically intstalled.
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
   * Map hierarchyid with [SQL Server](https://github.com/efcore/EFCore.SqlServer.HierarchyId)
   * Map DateOnly (date) and TimeOnly (time) with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
