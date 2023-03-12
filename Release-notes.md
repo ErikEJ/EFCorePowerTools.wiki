@@ -5,6 +5,7 @@
 **New features**
 
 * Visualize Database Schema (works with any provider) #1728
+* Added Use Smart Mapping advanced option to detect, map and install all possible mappings (spatial, date, time, hierarchyid)
 
 **Improvements**
 
