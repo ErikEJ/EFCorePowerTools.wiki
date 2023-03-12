@@ -5,6 +5,7 @@
   * [Choose database objects](#choose-database-objects)
   * [Choose options](#choose-options)
   * [Choose advanced options](#choose-advanced-options)
+     * [Mappings](#choose-advanced-options-mappings)
   * [Saving options and running the second time](#saving-options-and-running-the-second-time)
   * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
   * [Pluralization](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#pluralization)
@@ -127,7 +128,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
-* Code Generation
+### Code Generation
   * Remove Default DbContext constructor  - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
   * Remove SQL default from bool columns (to avoid them being bool? - see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160#issuecomment-453286573)
   * Use nullable reference types
@@ -140,7 +141,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
   * Custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
-* Mapping
+### Mapping
   * Use Smart Mapping for non-native types - if enabled, usage of types like spatial, date and time that are not natively supported will be detected, mapped and the related packages will be automatically intstalled.
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
   * Map hierarchyid with [SQL Server](https://github.com/efcore/EFCore.SqlServer.HierarchyId)
