@@ -4,6 +4,10 @@ Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect
 
 ![](https://github.com/ErikEJ/SqlCeToolbox/blob/master/img/efcreveng3.png)
 
+## Visualize Database Model
+
+Allows you to visualize the schema of the chosen database.
+
 ## View DbContext Model DDL SQL
 
 Allows you to view the SQL CREATE script in order to create the current DbContext Model.
