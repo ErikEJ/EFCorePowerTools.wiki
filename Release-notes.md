@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.1338 (March 13, 2023)
+
 **New features**
 
 * Visualize Database Schema (works with any provider) #1728
