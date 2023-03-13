@@ -5,13 +5,12 @@
 **New features**
 
 * Visualize Database Schema (works with any provider) #1728
-* Added Use Smart Mapping advanced option to detect, map and install all possible mappings (spatial, date, time, hierarchyid)
 
 **Improvements**
 
-* Explain new auto mapping better #1731 #1734
 * Select M.D.S. provider in DDEX dialog by default if possible
 * Fixed some sizing issues with Settings dialog #1721
+* Removed auto mapping #1731
 
 **Bug fixes**
 
