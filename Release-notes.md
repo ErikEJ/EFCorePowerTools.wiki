@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Made project menu items more context aware
+
 # 2.5.1338 (March 13, 2023)
 
 **New features**
