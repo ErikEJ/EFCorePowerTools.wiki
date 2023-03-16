@@ -5,6 +5,7 @@
 **Improvements**
 
 * Made project menu items more context aware
+* Update tools to EF Core 6.0.15 and 7.0.4
 
 # 2.5.1338 (March 13, 2023)
 
