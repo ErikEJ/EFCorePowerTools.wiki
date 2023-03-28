@@ -16,7 +16,7 @@
 
 **Bug fixes**
 
-* Report error if stored procedure result contains unnamed columns
+* Report error if stored procedure result contains only unnamed columns
 
 # 2.5.1338 (March 13, 2023)
 
