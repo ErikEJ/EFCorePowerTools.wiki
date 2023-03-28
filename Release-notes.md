@@ -6,7 +6,11 @@
 
 * Made project menu items more context aware
 * Update tools to EF Core 6.0.15 and 7.0.4
-* Improve message when attempting Compare with .NET 7 #1746
+* Implement Compare with .NET 7 #1746
+
+**Bug fixes**
+
+* Report error if stored procedure result contains unnamed columns
 
 # 2.5.1338 (March 13, 2023)
 
