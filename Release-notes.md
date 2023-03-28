@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Warn when types are in use but not mapped
+* Warn when additional types are in use but not mapped
 * Made project menu items more context aware
 * Naming of SQL Server Server Explorer connections aligned better with actual implementation
 * Allow functions only schema #1748
