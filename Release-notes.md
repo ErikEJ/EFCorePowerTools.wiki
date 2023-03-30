@@ -12,6 +12,7 @@
 * Made project menu items more context aware
 * Naming of SQL Server Server Explorer connections aligned better with actual implementation
 * Allow functions only schema #1748
+* Allow .NET 8 projects #1754
 * Update tools to EF Core 6.0.15 and 7.0.4
 
 **Bug fixes**
