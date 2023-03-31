@@ -9,6 +9,8 @@
 **Improvements**
 
 * Warn when additional types are in use but not mapped
+* Report error if stored procedure result contains only unnamed columns
+* Report error if stored procedure result contains unnamed columns
 * Made project menu items more context aware
 * Naming of SQL Server Server Explorer connections aligned better with actual implementation
 * Allow functions only schema #1748
@@ -16,8 +18,6 @@
 * Update tools to EF Core 6.0.15 and 7.0.4
 
 **Bug fixes**
-
-* Report error if stored procedure result contains only unnamed columns
 
 # 2.5.1338 (March 13, 2023)
 
