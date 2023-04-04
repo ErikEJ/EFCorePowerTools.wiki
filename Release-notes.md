@@ -16,6 +16,7 @@
 * Allow functions only schema #1748
 * Allow .NET 8 projects #1754
 * Update tools to EF Core 6.0.15 and 7.0.4
+* Update tools to Microsoft.Data.SqlClient 5.1.1
 
 **Bug fixes**
 
