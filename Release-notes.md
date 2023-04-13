@@ -12,7 +12,7 @@
 
 **Improvements**
 
-* Collection setters for EF Core 7 added back (via EF Core 7.0.5)
+* Collection setters for EF Core 7 added back (via tool now using EF Core 7.0.5)
 * Warn when additional types are in use but not mapped
 * Report error if stored procedure result contains only unnamed columns
 * Report error if stored procedure result contains unnamed columns
