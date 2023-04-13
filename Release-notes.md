@@ -21,6 +21,8 @@
 
 **Bug fixes**
 
+* Fix typo in PowerToolsReadme.md
+
 # 2.5.1338 (March 13, 2023)
 
 **New features**
