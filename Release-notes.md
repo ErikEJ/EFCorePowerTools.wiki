@@ -8,6 +8,7 @@
 
 **Improvements**
 
+* Collection setters for EF Core 7 added back (via EF Core 7.0.5)
 * Warn when additional types are in use but not mapped
 * Report error if stored procedure result contains only unnamed columns
 * Report error if stored procedure result contains unnamed columns
@@ -15,7 +16,7 @@
 * Naming of SQL Server Server Explorer connections aligned better with actual implementation
 * Allow functions only schema #1748
 * Allow .NET 8 projects #1754
-* Update tools to EF Core 6.0.15 and 7.0.4
+* Update tools to EF Core 6.0.15 and 7.0.5
 * Update tools to Microsoft.Data.SqlClient 5.1.1
 
 **Bug fixes**
