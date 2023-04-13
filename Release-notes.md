@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1372 (April 13, 2023)
+
 **New features**
 
 * Implement Compare with .NET 7 #1746
