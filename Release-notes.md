@@ -2,11 +2,11 @@
 
 # vNext (Daily build)
 
+* TBD
+
 **Bug fixes**
 
-* Query to get properly formatted server/database name couldreturn DBNull.Value #1770
-
-# 2.5.1372 (April 13, 2023)
+# 2.5.1378 (April 20, 2023)
 
 **New features**
 
@@ -28,6 +28,7 @@
 **Bug fixes**
 
 * Fix typo in PowerToolsReadme.md
+* Query to get properly formatted server/database name couldreturn DBNull.Value #1770
 
 # 2.5.1338 (March 13, 2023)
 
