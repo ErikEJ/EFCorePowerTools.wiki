@@ -2,7 +2,10 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bugs**
+
+* DateOnly and TimeOnly respected by stored procedure mapping #1771
+* Random usage of NUnit package caused context menu to not load #1775
 
 **Bug fixes**
 
