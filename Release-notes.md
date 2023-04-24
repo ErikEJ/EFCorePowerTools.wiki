@@ -6,11 +6,9 @@
 
 * DateOnly and TimeOnly respected by stored procedure mapping #1771
 
-**Bugs**
+**Bug fixes**
 
 * Random usage of NUnit package caused context menu to not load #1775
-
-**Bug fixes**
 
 # 2.5.1378 (April 20, 2023)
 
