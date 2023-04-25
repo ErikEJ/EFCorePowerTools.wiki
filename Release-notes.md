@@ -5,6 +5,7 @@
 **Improvements**
 
 * DateOnly and TimeOnly respected by stored procedure mapping #1771
+* List of DDEX providers in connection dialog filtered to supported providers
 
 **Bug fixes**
 
