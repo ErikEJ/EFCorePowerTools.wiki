@@ -6,6 +6,7 @@
 
 * DateOnly and TimeOnly respected by stored procedure mapping #1771
 * List of DDEX providers in connection dialog filtered to supported providers
+* Add Column attribute with scale and precision for decimal in sproc result sets #1784
 
 **Bug fixes**
 
