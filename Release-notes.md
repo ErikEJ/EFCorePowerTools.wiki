@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added new EF Core Power Tools CLI, which enables you to use most features of EF Core Power Tools reverse engineering from the command line
+
 **Improvements**
 
 * DateOnly and TimeOnly respected by stored procedure mapping #1771
