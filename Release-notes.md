@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1429 (May 3, 2023)
+
 **New features**
 
 * Added new EF Core Power Tools CLI, which enables you to use most features of EF Core Power Tools reverse engineering from the command line
@@ -14,7 +18,7 @@
 
 **Bug fixes**
 
-* Random usage of NUnit package caused context menu to not load #1775
+* Random usage of NUnit and other test packages caused context menu to not load #1775
 
 # 2.5.1378 (April 20, 2023)
 
