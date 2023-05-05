@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Azure SQL with AAD Password Auth was broken #1797
 
 # 2.5.1429 (May 3, 2023)
 
