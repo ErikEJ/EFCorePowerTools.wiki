@@ -5,6 +5,7 @@
 **Bug fixes**
 
 * Azure SQL with AAD Password Auth was broken #1797
+* [Column] attribute could appear twice on stored procedure result #1798
 
 # 2.5.1429 (May 3, 2023)
 
