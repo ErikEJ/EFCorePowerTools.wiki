@@ -8,6 +8,10 @@
 * [Column] attribute could appear twice on stored procedure result #1798
 * DbContext splitter was broken with self referencing table #1800
 
+**Improvements**
+
+* Use latest drivers in Tools and CLI 
+
 # 2.5.1429 (May 3, 2023)
 
 **New features**
