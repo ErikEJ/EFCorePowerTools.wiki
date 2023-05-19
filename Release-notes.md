@@ -2,6 +2,12 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Removed support for EF Core 3.1 **BREAKING**
+* List of DDEX providers in connection dialog filtered to supported providers
+* Add Column attribute with scale and precision for decimal in sproc result sets #1784
+
 **Bug fixes**
 
 * Azure SQL with AAD Password Auth was broken #1797
