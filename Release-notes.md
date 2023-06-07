@@ -8,6 +8,7 @@
 * List of DDEX providers in connection dialog filtered to supported providers
 * Add Column attribute with scale and precision for decimal in sproc result sets #1784
 * Removed SQL Server rights check, causing too much pain #1825
+* Better error reporting #1826
 
 **Bug fixes**
 
