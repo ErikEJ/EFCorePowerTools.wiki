@@ -16,7 +16,7 @@
 
 **Improvements**
 
-* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.6)
+* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.5)
 
 # 2.5.1429 (May 3, 2023)
 
