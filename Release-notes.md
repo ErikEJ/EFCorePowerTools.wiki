@@ -6,12 +6,11 @@
 
 * Removed support for EF Core 3.1 **BREAKING**
 * List of DDEX providers in connection dialog filtered to supported providers
-* Removed SQL Server rights check, causing too much pain #1825
+* Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
 
 **Bug fixes**
 
-* Azure SQL with AAD Password Auth was broken #1797
 * DbContext splitter was broken with self referencing table #1800
 
 **Improvements**
