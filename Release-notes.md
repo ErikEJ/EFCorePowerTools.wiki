@@ -8,6 +8,7 @@
 * List of DDEX providers in connection dialog filtered to supported providers
 * Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
+* Better target framework detection for multi-target projects #1808
 
 **Bug fixes**
 
