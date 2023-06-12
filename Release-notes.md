@@ -9,14 +9,11 @@
 * Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
 * Better target framework detection for multi-target projects #1808
+* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.5)
 
 **Bug fixes**
 
 * DbContext splitter was broken with self referencing table #1800
-
-**Improvements**
-
-* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.5)
 
 # 2.5.1429 (May 3, 2023)
 
