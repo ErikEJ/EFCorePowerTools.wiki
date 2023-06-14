@@ -12,7 +12,7 @@
 * Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
 * Better target framework detection for multi-target projects #1808
-* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.6)
+* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.7, 6.0.18)
 * Reverted #1784
 
 **Bug fixes**
