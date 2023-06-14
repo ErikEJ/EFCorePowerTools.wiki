@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added experimental support for entity schema namespaces
+
 **Improvements**
 
 * Removed support for EF Core 3.1 **BREAKING**
