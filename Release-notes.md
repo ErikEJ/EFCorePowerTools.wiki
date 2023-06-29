@@ -5,6 +5,7 @@
 **New features**
 
 * Added experimental support for entity schema namespaces
+* Add spanish localization, thanks @rasputino 
 
 **Improvements**
 
