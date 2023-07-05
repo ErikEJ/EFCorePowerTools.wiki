@@ -4,8 +4,9 @@
 
 **New features**
 
-* Added experimental support for entity schema namespaces
-* Add spanish localization, thanks @rasputino 
+* Added temporal support to .dacpac reverse engineering #1851 
+* Added experimental support for entity schema namespaces, thanks [@rasputino](https://github.com/rasputino)
+* Added spanish localization, thanks [@rasputino](https://github.com/rasputino)
 
 **Improvements**
 
