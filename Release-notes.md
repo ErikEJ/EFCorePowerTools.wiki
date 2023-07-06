@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1514 (July 6, 2023)
+
 **New features**
 
 * Added temporal support to .dacpac reverse engineering #1851 
