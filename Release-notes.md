@@ -15,11 +15,14 @@
 **Improvements**
 
 * Removed support for EF Core 3.1 **BREAKING**
+* Removed support for ARM64 **BREAKING** - use CLI instead
 * Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
+* Better OOB experience (Release notes and getting started)
 * Better target framework detection for multi-target projects #1808
 * Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.7, 6.0.18)
 * Reverted #1784
+
 
 **Bug fixes**
 
