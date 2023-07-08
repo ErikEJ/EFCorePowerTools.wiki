@@ -16,7 +16,7 @@
 
 **Improvements**
 
-* Removed support for EF Core 3.1 **BREAKING**
+* Removed support for EF Core 3.1 **BREAKING** - download older, unsupported version from tools folder in repo if needed
 * Removed support for ARM64 **BREAKING** - use CLI instead
 * Removed SQL Server rights check, causing too much pain #1825 #1797
 * Better error reporting #1826
