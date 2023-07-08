@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Fixed .dacpac temporal for non-hidden columns
 
 # 2.5.1514 (July 6, 2023)
 
