@@ -4,7 +4,11 @@
 
 **Improvements**
 
-* Fixed .dacpac temporal for non-hidden columns
+* Improved .dacpac temporal for non-hidden columns
+
+**Bug fixes**
+
+* Added fix for wrong detection of quirky FK duplicates #1861
 
 # 2.5.1514 (July 6, 2023)
 
