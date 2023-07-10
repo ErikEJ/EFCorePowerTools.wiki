@@ -31,7 +31,7 @@
 
 **Bug fixes**
 
-* DbContext splitter was broken with self referencing table  (+CLI) #1800
+* DbContext splitter was broken with self referencing table `+CLI` #1800
 * UiHint was wrong for .sqlproj with `.` in folder name #1850
 
 # 2.5.1429 (May 3, 2023)
