@@ -4,18 +4,18 @@
 
 **Improvements**
 
-* Improved .dacpac temporal for non-hidden columns (+CLI)
+* Improved .dacpac temporal for non-hidden columns `+CLI`
 
 **Bug fixes**
 
-* Added fix for wrong detection of quirky FK duplicates (+CLI) #1861
+* Added fix for wrong detection of quirky FK duplicates `+CLI` #1861
 
 # 2.5.1514 (July 6, 2023)
 
 **New features**
 
-* Added temporal support to .dacpac reverse engineering (+CLI) #1851 
-* Added experimental support for entity schema namespaces, thanks [@rasputino](https://github.com/rasputino) (+CLI)
+* Added temporal support to .dacpac reverse engineering `+CLI` #1851 
+* Added experimental support for entity schema namespaces `+CLI` - thanks [@rasputino](https://github.com/rasputino)
 * Added spanish localization, thanks [@rasputino](https://github.com/rasputino)
 
 **Improvements**
@@ -23,12 +23,11 @@
 * Removed support for EF Core 3.1 **BREAKING** - download older, unsupported version from tools folder in repo if needed
 * Removed support for ARM64 **BREAKING** - use CLI instead
 * Removed SQL Server rights check, causing too much pain #1825 #1797
-* Better error reporting (+CLI) #1826
+* Better error reporting `+CLI` #1826
 * Better OOB experience (Release notes and getting started)
 * Better target framework detection for multi-target projects #1808
-* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.7, 6.0.18)  (+CLI)
-* Reverted #1784
-
+* Use latest drivers in Tools and CLI (DacFX 162, EF Core 7.0.7, 6.0.18) `+CLI`
+* Reverted #1784 `+CLI`
 
 **Bug fixes**
 
