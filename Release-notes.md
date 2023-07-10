@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added Firebird support for EF Core 7 `+CLI`
+
 **Improvements**
 
 * Improved .dacpac temporal for non-hidden columns `+CLI`
