@@ -4,6 +4,7 @@
 
 **New features**
 
+* Added an option for a global T4 templates path `+CLI` #1868
 * Added Firebird support for EF Core 7 `+CLI`
 
 **Improvements**
