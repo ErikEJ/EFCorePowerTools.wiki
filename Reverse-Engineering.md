@@ -242,11 +242,17 @@ The tool can derive a model from a .dacpac file, this works very well for tables
 
 If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and EntityType.t4 templates. The tool uses them to generate customizable context and entity classes.
 
-This only works for EF Core 7 projects.
+This only works for EF Core 7 and later projects.
 
 You can use [this extension](https://marketplace.visualstudio.com/items?itemName=bricelam.T4Language) for a better T4 editing experience.
 
-If you have multiple template folders with the same directory structure as mentioned above, they will all be processed, for example:
+You can specify a single folder location for your templates in `efpt.config.json` like this :
+
+```json
+"T4TemplatePath": "C:\\code\\MySolution\\Templates",
+```
+
+If you have multiple template folders in your project with the same directory structure as mentioned above, they will all be processed, for example:
 
 ```
 /CodeTemplates/EFCore
