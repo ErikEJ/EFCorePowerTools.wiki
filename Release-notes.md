@@ -2,9 +2,7 @@
 
 # vNext (Daily build)
 
-**Improvements**
-
-* Only show efpt.config.json context menu on applicable project types
+* TBD
 
 # 2.5.1535 (July 13, 2023)
 
@@ -15,6 +13,8 @@
 
 **Improvements**
 
+* Only show efpt.config.json context menu on applicable project types (.NET 6+ and .NET Standard 2.x) 
+* Hide reverse engineer menu option on older project types
 * Improved .dacpac temporal for non-hidden columns `+CLI`
 * Use latest drivers in Tools and CLI (EF Core 7.0.9, 6.0.20) `+CLI`
 * Add explict reference to Microsoft.VisualStudio.SDK #1869
