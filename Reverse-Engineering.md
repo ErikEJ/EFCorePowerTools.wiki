@@ -249,7 +249,8 @@ You can use [this extension](https://marketplace.visualstudio.com/items?itemName
 You can specify a single folder location for your templates in `efpt.config.json` like this :
 
 ```json
-"T4TemplatePath": "C:\\code\\MySolution\\Templates",
+"UseT4": true,
+"T4TemplatePath": "C:\\code\\MySolution\\Shared",
 ```
 
 If you have multiple template folders in your project with the same directory structure as mentioned above, they will all be processed, for example:
