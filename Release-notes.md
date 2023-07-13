@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Only show efpt.config.json context menu on applicable project types
 
 # 2.5.1535 (July 13, 2023)
 
