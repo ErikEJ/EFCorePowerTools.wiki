@@ -10,6 +10,7 @@
 **Improvements**
 
 * Improved .dacpac temporal for non-hidden columns `+CLI`
+* Add explict reference to Microsoft.VisualStudio.SDK #1869
 
 **Bug fixes**
 
