@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1535 (July 13, 2023)
+
 **New features**
 
 * Added an option for a global T4 templates path `+CLI` #1868
