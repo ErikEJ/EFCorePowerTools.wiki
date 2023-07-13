@@ -14,6 +14,7 @@
 **Improvements**
 
 * Improved .dacpac temporal for non-hidden columns `+CLI`
+* Use latest drivers in Tools and CLI (EF Core 7.0.9, 6.0.20) `+CLI`
 * Add explict reference to Microsoft.VisualStudio.SDK #1869
 
 **Bug fixes**
