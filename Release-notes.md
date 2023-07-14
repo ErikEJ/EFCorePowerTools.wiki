@@ -6,6 +6,10 @@
 
 * Added an option for a global T4 templates path `+CLI` #1868
 
+**Bug fixes**
+
+* Attempt to fix crash on older VS 2022 versions #1874
+
 # 2.5.1538 (July 13, 2023)
 
 **New features**
