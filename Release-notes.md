@@ -2,18 +2,11 @@
 
 # vNext (Daily build)
 
+# 2.5.1544 (July 14, 2023)
+
 **New features**
 
 * Added an option for a global T4 templates path `+CLI` #1868
-
-**Bug fixes**
-
-* Attempt to fix crash on older VS 2022 versions #1874
-
-# 2.5.1538 (July 13, 2023)
-
-**New features**
-
 * Added Firebird support for EF Core 7 `+CLI`
 
 **Improvements**
@@ -26,6 +19,7 @@
 
 **Bug fixes**
 
+* Attempt to fix crash on older VS 2022 versions #1874
 * Added fix for wrong detection of quirky FK duplicates `+CLI` #1861
 
 # 2.5.1514 (July 6, 2023)
