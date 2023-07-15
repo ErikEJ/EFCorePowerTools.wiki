@@ -24,7 +24,7 @@ Reverse engineering requires Visual Studio 2022 and the [.NET 6 x64](https://dot
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
-The core reverse engineering engine is also available as [an undocumented .NET CLI tool](https://github.com/ErikEJ/EFCorePowerTools/issues/340#issuecomment-670929754).
+If you do not use Visual Studio, a cross platform dotnet tool for reverse engineering is currently in preview, more information [here](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/efcpt/readme.md)
 
 # Generate entity classes, derived DbContext and mapping for an existing database
 
