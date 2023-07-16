@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.5.1544 (July 14, 2023)
+# 2.5.1544 (July 14, 2023) + CLI x.0.0-rc.5
 
 **New features**
 
