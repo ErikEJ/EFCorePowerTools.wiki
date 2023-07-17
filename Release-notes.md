@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Relative template path was not working #1876
+
 # 2.5.1544 (July 14, 2023) + CLI x.0.0-rc.5
 
 **New features**
