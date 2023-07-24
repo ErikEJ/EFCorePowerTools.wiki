@@ -9,6 +9,7 @@
 **Bug fixes**
 
 * Relative T4 template path was not working `+CLI` #1876
+* Complex errors were not displayed in CLI `+CLI`
 
 # 2.5.1544 (July 14, 2023) + CLI x.0.0-rc.7
 
