@@ -5,6 +5,7 @@
 **Improvements**
 
 * Only load extension when relevant
+* Improve telemetry
 
 **Bug fixes**
 
