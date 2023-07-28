@@ -6,6 +6,7 @@
 
 * Only load extension when relevant
 * Improve telemetry
+* Improve performance of SQL Server scaffolding
 
 **Bug fixes**
 
