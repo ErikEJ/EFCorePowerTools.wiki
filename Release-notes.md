@@ -5,8 +5,6 @@
 **New features**
 
 * Added support for reverse engineering using EF Core 8 preview #1902
-* Added Firebird support for EF Core 7 `+CLI`
-
 
 **Improvements**
 
