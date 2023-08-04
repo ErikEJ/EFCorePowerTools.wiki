@@ -11,6 +11,7 @@
 
 * Only load extension when relevant
 * Improve telemetry
+* Port view rights fix 
 * Improve performance of SQL Server scaffolding
 * Default to EF Core 7
 
