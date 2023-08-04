@@ -11,9 +11,10 @@
 
 * Only load extension when relevant
 * Improve telemetry
-* Port view rights fix 
+* Port view rights fix for quirky database names
 * Improve performance of SQL Server scaffolding
 * Default to EF Core 7
+* Add warning for low database compatibility level
 
 **Bug fixes**
 
