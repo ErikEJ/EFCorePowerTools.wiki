@@ -5,16 +5,16 @@
 **New features**
 
 * Added support for reverse engineering using EF Core 8 preview (for supported providers) #1902
-* Handle DateOnly / TimeOnly well for EF Core 8 #1900
+* Handle DateOnly / TimeOnly well for EF Core 8 `+CLI` #1900
 
 **Improvements**
 
 * Only load extension when relevant
 * Improve telemetry
-* Port view rights fix for quirky database names
-* Improve performance of SQL Server scaffolding
+* Port view rights fix for quirky database names `+CLI`
+* Improve performance of SQL Server/Azure SQL scaffolding `+CLI`
 * Default to EF Core 7
-* Add warning for low database compatibility level
+* Add warning for low database compatibility level `+CLI`
 
 **Bug fixes**
 
