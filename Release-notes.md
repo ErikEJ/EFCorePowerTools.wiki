@@ -4,7 +4,7 @@
 
 **New features**
 
-* Added support for reverse engineering using EF Core 8 preview (for supported providers) #1902
+* Added support for reverse engineering using EF Core 8 preview 7 (for supported providers) #1902
 * Handle DateOnly / TimeOnly well for EF Core 8 `+CLI` #1900
 
 **Improvements**
