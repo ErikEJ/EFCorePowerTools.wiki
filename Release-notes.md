@@ -18,6 +18,7 @@
 
 **Bug fixes**
 
+* Table renamers to preserve casing were silently ignored #1919
 * Relative T4 template path was not working `+CLI` #1876
 * Complex errors were not displayed in CLI `+CLI`
 
