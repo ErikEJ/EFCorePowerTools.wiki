@@ -19,7 +19,7 @@
 
 **Bug fixes**
 
-* .dacpac temporal support broke some primary key scenarios #1920
+* .dacpac temporal support broke some primary key scenarios `+CLI` #1920
 * Table renamers to preserve casing were silently ignored #1919
 * Relative T4 template path was not working `+CLI` #1876
 * Complex errors were not displayed in CLI `+CLI`
