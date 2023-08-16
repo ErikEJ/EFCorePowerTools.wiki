@@ -5,7 +5,7 @@
 **New features**
 
 * Added support for reverse engineering using EF Core 8 preview 7 for supported providers - requires .NET 8 runtime `+CLI` #1902
-* Added support for model inspcection using EF Core 8 preview 7 for supported providers - requires .NET 8 runtime #1904
+* Added support for model inspection using EF Core 8 preview 7 for supported providers - requires .NET 8 runtime #1904
 * Handle DateOnly / TimeOnly well for EF Core 8 `+CLI` #1900
 
 **Improvements**
