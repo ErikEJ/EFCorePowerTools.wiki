@@ -16,13 +16,19 @@
 * Improve performance of SQL Server/Azure SQL scaffolding `+CLI`
 * Default to EF Core 7
 * Add warning for low database compatibility level `+CLI`
+* Add .dacpac support for UDT and user data types as stored procedure parameters `+CLI`
+
+**Dependency updates**
+
+* Updated tools to EF Core 7.0.10 #1677
+* Updated tools to EF Core 8.0-preview.7 #1677
 
 **Bug fixes**
 
 * .dacpac temporal support broke some primary key scenarios `+CLI` #1920
 * Table renamers to preserve casing were silently ignored #1919
 * Relative T4 template path was not working `+CLI` #1876
-* Complex errors were not displayed in CLI `+CLI`
+* Complex errors and warning were not displayed in CLI `+CLI`
 
 # 2.5.1544 + CLI x.0.0-rc.7 (July 14, 2023) 
 
