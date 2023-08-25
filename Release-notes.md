@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-# 2.5.1544 + CLI x.0.0-rc.7 (July 14, 2023) 
+* TBD
+
+# 2.5.1595 + CLI x.0.0-rc.10 (August 25, 2023) 
 
 **New features**
 
@@ -19,7 +21,6 @@
 * Default to EF Core 7
 * Add warning for low database compatibility level `+CLI`
 * Add .dacpac support for UDT and user data types as stored procedure parameters `+CLI`
-
 
 **Dependency updates**
 
