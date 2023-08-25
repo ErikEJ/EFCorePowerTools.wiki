@@ -29,6 +29,7 @@
 * Table renamers to preserve casing were silently ignored #1919
 * Relative T4 template path was not working `+CLI` #1876
 * Complex errors and warning were not displayed in CLI `+CLI`
+* DbContext default constructor was always removed in CLI `+CLI` #1924
 
 # 2.5.1544 + CLI x.0.0-rc.7 (July 14, 2023) 
 
