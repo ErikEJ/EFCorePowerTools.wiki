@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Allow .dacpac path in CLI with provider name `+CLI` #1972
 
 # 2.5.1595 + CLI x.0.0-rc.10 (August 25, 2023) 
 
