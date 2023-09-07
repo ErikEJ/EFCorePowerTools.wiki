@@ -20,7 +20,7 @@
 
 # Requirements
 
-Reverse engineering requires Visual Studio 2022 and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) runtime for EF Core 6 and 7.
+Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) runtime.
 
 I have blogged about some of the [known issues (and workarounds) here](https://erikej.github.io/efcore/2020/10/12/ef-core-sqlserver-scaffolding-gotchas.html).
 
