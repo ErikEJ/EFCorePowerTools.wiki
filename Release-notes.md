@@ -8,7 +8,7 @@
 
 **Bug fixes**
 
-* .dacpac files were not listed in Data Source dialog #1935
+* .dacpac files were not listed in Data Source dialog (requires lastest MsBuild.SqlProj) #1935
 
 # 2.5.1595 + CLI x.0.0-rc.10 (August 25, 2023) 
 
