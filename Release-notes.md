@@ -4,6 +4,7 @@
 
 **Improvements**
 
+* Full support for EF Core 8 RC 1
 * Allow .dacpac path in CLI without provider name `+CLI` #1972
 
 **Dependency updates**
