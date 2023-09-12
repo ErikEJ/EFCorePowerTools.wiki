@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1607 + CLI x.0.0-rc.11 (September 12, 2023) 
+
 **Improvements**
 
 * Full support for EF Core 8 RC 1
