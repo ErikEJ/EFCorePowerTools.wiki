@@ -6,6 +6,12 @@
 
 * Allow .dacpac path in CLI without provider name `+CLI` #1972
 
+**Dependency updates**
+
+* Updated tools to EF Core 6.0.22 
+* Updated tools to EF Core 7.0.11 
+* Updated tools to EF Core 8.0-rc.1 
+
 **Bug fixes**
 
 * .dacpac files were not listed in Data Source dialog #1935
