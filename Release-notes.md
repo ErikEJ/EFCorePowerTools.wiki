@@ -8,9 +8,9 @@
 
 **Dependency updates**
 
-* Updated tools to EF Core 6.0.22 
-* Updated tools to EF Core 7.0.11 
-* Updated tools to EF Core 8.0-rc.1 
+* Updated tools to EF Core 6.0.22 `+CLI`
+* Updated tools to EF Core 7.0.11 `+CLI`
+* Updated tools to EF Core 8.0-rc.1 `+CLI`
 
 **Bug fixes**
 
