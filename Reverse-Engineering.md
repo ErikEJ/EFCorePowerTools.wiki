@@ -100,7 +100,7 @@ In the options dialog, you can choose
 
 **DbContext class and namespaces**
 
-* the name of the DbContext class [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
+* the name of the DbContext class `CLI: names/dbcontext-name` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
 * the namespace to be used for the generated code [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
 * optional subfolder path for entity classes in the current project (by default Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
 
