@@ -4,11 +4,18 @@
 
 **Improvements**
 
+* UseNoNavigations feature was revived #1954
 * Use LoadFromAssembly in DbContext splitter `+CLI` #1950
+
+**Dependency updates**
+
+* Updated tools to EF Core 6.0.23 `+CLI`
+* Updated tools to EF Core 7.0.12 `+CLI`
+* Updated tools to EF Core 8.0-rc.2 `+CLI`
 
 **Bug fixes**
 
-* object entries were not properly cleared from CLI config file `+CLI` #1953
+* Database object entries were not properly cleared from CLI config file `+CLI` #1953
 
 # 2.5.1607 + CLI x.0.0-rc.11 (September 12, 2023) 
 
