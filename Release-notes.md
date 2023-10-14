@@ -4,7 +4,7 @@
 
 **Improvements**
 
-* Full support for EF Core 8 RC 2
+* Full support for EF Core 8 RC 2 `+CLI`
 * UseNoNavigations feature was revived `+CLI` #1954 #1962
 * Use LoadFromAssembly in DbContext splitter `+CLI` #1950
 
