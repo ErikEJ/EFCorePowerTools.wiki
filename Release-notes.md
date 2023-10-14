@@ -4,7 +4,7 @@
 
 **Improvements**
 
-* UseNoNavigations feature was revived #1954
+* UseNoNavigations feature was revived `+CLI` #1954 #1962
 * Use LoadFromAssembly in DbContext splitter `+CLI` #1950
 
 **Dependency updates**
