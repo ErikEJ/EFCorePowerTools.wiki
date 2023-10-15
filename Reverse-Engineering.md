@@ -119,17 +119,18 @@ To use completely different namespaces for entities and DbContext, see [this sam
 ### File layout  
 
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview) `CLI: file-layout/split-dbcontext-preview` 
-  * Use schema folders for generated entity classes (preview) `CLI: file-layout/use-schema-folders-preview` 
+  * Use schema folders for generated entity classes (preview) `CLI: file-layout/use-schema-folders-preview`
+  * Use schema namespaces for generated entity classes (preview) `CLI: file-layout/use-schema-namespaces-preview`  
   * Custom sub-namespace for entity classes (by default path will be used) (preview) `CLI: names/model-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
   * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk `CLI: file-layout/output-dbcontext-path` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
   * Custom sub-namespace for DbContext class (by default path will be used) `CLI: names/dbcontext-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
 ### Mapping
-  * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
-  * Map hierarchyid with [SQL Server](https://github.com/efcore/EFCore.SqlServer.HierarchyId)
-  * Map DateOnly (date) and TimeOnly (time) with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly)
-  * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime)
-  * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization
+  * Map spatial types with SQL Server, PostgreSQL and MySQL `CLI: type-mappings/use-spatial` [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
+  * Map hierarchyid with [SQL Server](https://github.com/efcore/EFCore.SqlServer.HierarchyId) `CLI: type-mappings/use-HierarchyId`
+  * Map DateOnly (date) and TimeOnly (time) with [SQL Server](https://github.com/ErikEJ/EFCore.SqlServer.DateOnlyTimeOnly) `CLI: type-mappings/use-DateOnly-TimeOnly`
+  * Map Noda Time types with [PostgreSQL](https://www.npgsql.org/efcore/mapping/nodatime.html), [SQL Server](https://github.com/StevenRasmussen/EFCore.SqlServer.NodaTime/) and [SQLite](https://github.com/khellang/EFCore.Sqlite.NodaTime) `CLI: type-mappings/use-NodaTime`
+  * Use EF6 Pluralizer - by default the tool uses the [Humanizer](https://github.com/Humanizr/Humanizer) package for pluralization `CLI: code-generation/use-legacy-inflector`
   
 Click OK, and C# code with the desired options will be generated in the current project.  
 
