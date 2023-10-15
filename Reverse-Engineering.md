@@ -137,7 +137,9 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Remove all navigations from entity classes (experimental)
   * Use many to many entity (EF Core 6 and later) - preserve a many to many entity instead of skipping it - see [#1148](https://github.com/ErikEJ/EFCorePowerTools/issues/1184)
   * Always include all objects, useful for the Refresh context menu item
-* File layout  
+
+### File layout  
+
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
   * Use schema folders for generated entity classes
   * Custom sub-namespace for entity classes (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
