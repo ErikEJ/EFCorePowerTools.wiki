@@ -120,9 +120,9 @@ To use completely different namespaces for entities and DbContext, see [this sam
 
   * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview) `CLI: file-layout/split-dbcontext-preview` 
   * Use schema folders for generated entity classes (preview) `CLI: file-layout/use-schema-folders-preview` 
-  * Custom sub-namespace for entity classes (by default path will be used) (preview) `CLI: file-layout/use-schema-namespaces-preview` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
-  * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
-  * Custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
+  * Custom sub-namespace for entity classes (by default path will be used) (preview) `CLI: names/model-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
+  * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk `CLI: file-layout/output-dbcontext-path` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
+  * Custom sub-namespace for DbContext class (by default path will be used) `CLI: names/dbcontext-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
 ### Mapping
   * Map spatial types with SQL Server, PostgreSQL and MySQL [More info](https://docs.microsoft.com/da-dk/ef/core/modeling/spatial)
