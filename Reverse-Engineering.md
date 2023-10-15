@@ -5,6 +5,8 @@
   * [Choose database objects](#choose-database-objects)
   * [Choose options](#choose-options)
   * [Choose advanced options](#choose-advanced-options)
+     * [Code generation](#code-generation)
+     * [File Layout](#file-layout)
      * [Mapping](#mapping)
   * [Saving options and running the second time](#saving-options-and-running-the-second-time)
   * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
