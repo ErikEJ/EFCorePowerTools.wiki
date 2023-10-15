@@ -109,18 +109,18 @@ To use completely different namespaces for entities and DbContext, see [this sam
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
 ### Code Generation
-  * Remove Default DbContext constructor (EF Core 6 and earlier)  - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
-  * Remove SQL default from bool columns (to avoid them being bool? - see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160#issuecomment-453286573)
-  * Use nullable reference types (experimental)
-  * Remove all navigations from entity classes (experimental)
-  * Use many to many entity (EF Core 6 and later) - preserve a many to many entity instead of skipping it - see [#1148](https://github.com/ErikEJ/EFCorePowerTools/issues/1184)
+  * Remove Default DbContext constructor (EF Core 6 and earlier) - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
+  * Remove SQL default from bool columns `CLI: code-generation/remove-defaultsql-from-bool-properties` (to avoid them being bool? - see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160#issuecomment-453286573)
+  * Use nullable reference types (experimental) `CLI: code-generation/use-nullable-reference-types`
+  * Remove all navigations from entity classes (experimental) `CLI: code-generation/use-no-navigations-preview`
+  * Use many to many entity (EF Core 6 and later) - preserve a many to many entity instead of skipping it - see [#1148](https://github.com/ErikEJ/EFCorePowerTools/issues/1184) `CLI: code-generation/use-many-to-many-entity`
   * Always include all objects, useful for the Refresh context menu item
 
 ### File layout  
 
-  * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext
-  * Use schema folders for generated entity classes
-  * Custom sub-namespace for entity classes (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
+  * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview) `CLI: file-layout/split-dbcontext-preview` 
+  * Use schema folders for generated entity classes (preview) `CLI: file-layout/use-schema-folders-preview` 
+  * Custom sub-namespace for entity classes (by default path will be used) (preview) `CLI: file-layout/use-schema-namespaces-preview` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
   * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
   * Custom sub-namespace for DbContext class (by default path will be used) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
 
