@@ -79,8 +79,8 @@ In the options dialog, you can choose
 **DbContext class and namespaces**
 
 * the name of the DbContext class `CLI: names/dbcontext-name` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
-* the namespace to be used for the generated code [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
-* optional subfolder path for entity classes in the current project (by default Models) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
+* the namespace to be used for the generated code `CLI: names/dbcontext-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
+* optional subfolder path for entity classes in the current project (by default Models) `CLI: file-layout/output-path` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
 
 See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. 
 
@@ -90,18 +90,18 @@ To use completely different namespaces for entities and DbContext, see [this sam
 
 **What to generate**
 
-* whether to generate both DbContext and entity classes, or just one or the other
+* whether to generate both DbContext and entity classes, or just one or the other `CLI: code-generation/type`
 
 **Naming of entity classes/DbSet**
 
-* pluralize or singularize generated names (entity class names singular and DbSet names plural) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/pluralize.md)
-* use table and column names from the database [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/databasenames.md)
+* pluralize or singularize generated names (entity class names singular and DbSet names plural) `CLI: code-generation/use-inflector` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/pluralize.md)
+* use table and column names from the database `CLI: code-generation/use-database-names` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/databasenames.md)
 
 **Other options** 
 
-* to use DataAnnotation attributes rather than the fluent API (as much as possible) [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/dataannotations.md)
-* to customize code using templates (see below)
-* to not include the current connection string in the generated code [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/connectionstring.md)
+* to use DataAnnotation attributes rather than the fluent API (as much as possible) `CLI: code-generation/use-data-annotations` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/dataannotations.md)
+* to customize code using templates `CLI: code-generation/use-t4` (see below)
+* to not include the current connection string in the generated code  `CLI: code-generation/enable-on-configuring` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/connectionstring.md)
 * optionally add the relevant EF Core packages to the project [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/provider.md)
 
 ## Choose advanced options
