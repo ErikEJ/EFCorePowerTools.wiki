@@ -1,25 +1,3 @@
-- [Requirements](#requirements)
-- [Generate entity classes, derived DbContext and mapping for an existing database](#generate-entity-classes-derived-dbcontext-and-mapping-for-an-existing-database)
-  * [Reverse Engineer - launch](#reverse-engineer---launch)
-  * [Choose data source](#choose-data-source)
-  * [Choose database objects](#choose-database-objects)
-  * [Choose options](#choose-options)
-  * [Choose advanced options](#choose-advanced-options)
-     * [Code generation](#code-generation)
-     * [File Layout](#file-layout)
-     * [Mapping](#mapping)
-  * [Saving options and running the second time](#saving-options-and-running-the-second-time)
-  * [Extending the generated DbContext class and entity classes](#extending-the-generated-dbcontext-class-and-entity-classes)
-  * [Pluralization](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#pluralization)
-  * [SQL Server stored procedures and functions](#sql-server-stored-procedures)
-  * [SQL Server Database project (.dacpac) mapping](#sql-server-database-project-dacpac-mapping)
-  * [Customize code using T4 templates](#customize-code-using-t4-templates)
-  * [Customize code using Handlebars](#customize-code-using-handlebars)
-  * [Custom renaming of tables and columns with efpt.renaming.json](#custom-renaming-with-efptrenamingjson)
-  * [Custom renaming of navigation and reference properties with efpt.property-renaming.json](#custom-renaming-with-efptproperty-renamingjson)
-  * [Using multiple DbContexts in the same project](#using-multiple-dbcontexts-in-the-same-project)
-  * [Advanced Visual Studio options](#advanced-visual-studio-options)
-
 # Requirements
 
 Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) runtime.
