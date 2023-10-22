@@ -34,7 +34,7 @@ To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add di
 
 To use **PostgreSQL** or **SQLite** install the [EF Core Power Pack](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerPack) which includes two DDEX providers: [VisualStudio.Data.Sqlite](https://marketplace.visualstudio.com/items?itemName=bricelam.VSDataSqlite) and [Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration).
 
-For SQLite use the **SQLite** Data Source when creating the connection.
+To use another DDEX provider than the default SQL Server provider, do as follows: Choose **Add** => **Add Database Connection** => **Change** button, and then pick either `PostgreSQL Database` or `SQLite`
 
 To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=OracleCorporation.OracleDeveloperToolsForVisualStudio2022), and make sure to use the [ODP.NET Managed driver](https://github.com/ErikEJ/EFCorePowerTools/pull/361#issuecomment-653413176) when connecting to the database.
 
