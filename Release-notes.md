@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1607 + CLI x.0.0-rc.13 (November 23, 2023) 
+
 **Improvements**
 
 * Full support for EF Core 8 RC 2 for supported providers, now including MySQL, NodaTime for SQL Server and SchemaCompare - requires .NET 8 runtime `+CLI`
