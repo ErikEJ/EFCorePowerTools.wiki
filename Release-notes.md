@@ -6,6 +6,10 @@
 
 * Added new context menu item: Options to open Tools/Options dialog #1973
 
+**Bug fixes**
+
+* Enter key was not working on Model Options dialog, and Esc key was not working in many places #1976
+
 # 2.5.1631 + CLI x.0.0-rc.13 (October 24, 2023) 
 
 **Improvements**
