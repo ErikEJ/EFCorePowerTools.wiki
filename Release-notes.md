@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Added new context menu item: Options to open Tools/Options dialog #1973
 
 # 2.5.1631 + CLI x.0.0-rc.13 (October 24, 2023) 
 
