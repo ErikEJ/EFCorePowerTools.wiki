@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.5.1626 + CLI x.0.0-rc.13 (October 23, 2023) 
+# 2.5.1631 + CLI x.0.0-rc.13 (October 24, 2023) 
 
 **Improvements**
 
@@ -22,7 +22,7 @@
 
 * Database object entries were not properly cleared from CLI config file `+CLI` #1953
 * List of provider packages was not up to date `+CLI`
-* Generate database diagram option was never shown
+* Generate database diagram & about menu items were never shown
 
 # 2.5.1607 + CLI x.0.0-rc.11 (September 12, 2023) 
 
