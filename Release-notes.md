@@ -8,6 +8,10 @@
 * Added the ability to limit tables by schema in Visualize Database Schema tool #1977
 * Filter template types based on chosen EF Core version #1978
 
+**Improvements**
+
+* EF Core 8 should only be available for .NET 8 projects #1979
+
 **Bug fixes**
 
 * Enter key was not working on Model Options dialog, and Esc key was not working in many places #1976
