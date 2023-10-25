@@ -6,6 +6,7 @@
 
 * Added new context menu item: Options to open Tools/Options dialog #1973
 * Added the ability to limit tables by schema in Visualize Database Schema tool #1977
+* Filter template types based on chosen EF Core version #1978
 
 **Bug fixes**
 
