@@ -10,6 +10,7 @@
 **Improvements**
 
 * EF Core 8 should only be available for .NET 8 projects #1979
+* EF Core 8 should only be available in Visual Studio 17.8 or later #1981
 * Filter template types based on chosen EF Core version #1978
 
 **Bug fixes**
