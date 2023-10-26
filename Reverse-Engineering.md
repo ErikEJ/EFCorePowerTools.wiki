@@ -109,7 +109,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4.png)
 
 ### Code Generation
-  * Remove Default DbContext constructor (EF Core 6 and earlier) - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
+  * Remove Default DbContext constructor (only generated if "Inlcude connection string" is selected in EF Core 7+) - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
   * Remove SQL default from bool columns `CLI: code-generation/remove-defaultsql-from-bool-properties` (to avoid them being bool? - see [#160](https://github.com/ErikEJ/EFCorePowerTools/issues/160#issuecomment-453286573)
   * Use nullable reference types (experimental) `CLI: code-generation/use-nullable-reference-types`
   * Remove all navigations from entity classes (experimental) `CLI: code-generation/use-no-navigations-preview`
