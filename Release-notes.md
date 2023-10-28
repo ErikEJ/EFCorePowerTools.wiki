@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.5.1643 + CLI x.0.0-rc.13 (October 26, 2023) 
+# 2.5.1643 + CLI x.0.0-rc.14 (October 26, 2023) 
 
 **New features**
 
