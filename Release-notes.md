@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Check for .NET 8 VS version was too strict, it has been removed #1988
 
 # 2.5.1643 + CLI x.0.0-rc.14 (October 26, 2023) 
 
