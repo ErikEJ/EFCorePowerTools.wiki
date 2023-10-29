@@ -2,11 +2,9 @@
 
 # vNext (Daily build)
 
-**Bug fixes**
+* TBD
 
-* Check for .NET 8 VS version was too strict, it has been removed #1988
-
-# 2.5.1643 + CLI x.0.0-rc.14 (October 26, 2023) 
+# 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
 **New features**
 
@@ -17,7 +15,6 @@
 **Improvements**
 
 * EF Core 8 should only be available for .NET 8 projects #1979
-* EF Core 8 should only be available in Visual Studio 17.8 or later #1981
 * Filter template types based on chosen EF Core version #1978
 * Better ordering of options in Advanced dialog
 
