@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* `+CLI` now drops a .vscode\tasks.json file to re-run and update #1987
 
 # 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
@@ -10,7 +12,7 @@
 
 * Added new context menu item: Options to open Tools/Options dialog #1973
 * Added the ability to limit tables by schema in Visualize Database Schema tool #1977
-* Added merge-dacpacs to CLI #1985 
+* Added merge-dacpacs to CLI `+CLI` #1985 
 
 **Improvements**
 
