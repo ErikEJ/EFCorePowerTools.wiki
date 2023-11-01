@@ -4,7 +4,7 @@
 
 **New features**
 
-* `+CLI` now drops a .vscode\tasks.json file to re-run and update #1987
+* `+CLI` now drops a .vscode\tasks.json file to re-run, edit configuration and update the tool #1987
 
 # 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
