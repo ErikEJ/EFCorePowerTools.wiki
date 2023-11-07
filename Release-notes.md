@@ -6,6 +6,10 @@
 
 * `+CLI` now drops a .vscode\tasks.json file to re-run, edit configuration and update the tool #1987
 
+**Improvements**
+
+* Pluralization is enabled by default (just like in the built-in tooling) `+CLI` #1996
+
 # 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
 **New features**
