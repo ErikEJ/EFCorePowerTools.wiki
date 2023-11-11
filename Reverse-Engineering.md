@@ -217,9 +217,7 @@ using (var db = new NorthwindContext())
 
 By default, to avoid runtime warnings, all decimal properties in the result set classes are decorated with a TypeName attribute, this can be disabled:
 
-```json
-    "UseDecimalDataAnnotationForSprocResult": false
-```
+`"UseDecimalDataAnnotationForSprocResult": false`
 
 `CLI: code-generation/use-decimal-data-annotation-for-sproc-results`
 
