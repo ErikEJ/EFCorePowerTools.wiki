@@ -215,6 +215,14 @@ using (var db = new NorthwindContext())
 }
 ```
 
+By default, to avoid runtime warnings, all decimal properties in the result set classes are decorated with a TypeName attribute, this can be disabled:
+
+```json
+    "UseDecimalDataAnnotationForSprocResult": false
+```
+
+`CLI: code-generation/use-decimal-data-annotation-for-sproc-results"
+
 ## SQL Server Database project (.dacpac) mapping
 
 The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class.
