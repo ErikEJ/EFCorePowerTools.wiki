@@ -221,7 +221,7 @@ By default, to avoid runtime warnings, all decimal properties in the result set 
     "UseDecimalDataAnnotationForSprocResult": false
 ```
 
-`CLI: code-generation/use-decimal-data-annotation-for-sproc-results"
+`CLI: code-generation/use-decimal-data-annotation-for-sproc-results`
 
 ## SQL Server Database project (.dacpac) mapping
 
