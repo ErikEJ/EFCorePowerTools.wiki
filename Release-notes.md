@@ -9,7 +9,11 @@
 **Improvements**
 
 * Pluralization is enabled by default (just like in the built-in tooling) `+CLI` #1996
-* Decimal annotation added to stored procedure result set classes - brings back #1784 but not optional (default on) `+CLI` #1998
+* Decimal annotation added to stored procedure result set classes - brings back #1784 but now optional (default on) `+CLI` #1998
+
+**Dependency updates**
+
+* Update Firebird E Core 7 provider `+CLI` 
 
 # 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
