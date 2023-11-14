@@ -13,7 +13,10 @@
 
 **Dependency updates**
 
-* Update Firebird E Core 7 provider `+CLI` 
+* Updated tools to EF Core 6.0.25 `+CLI`
+* Updated tools to EF Core 7.0.14 `+CLI`
+* Updated tools to EF Core 8.0.0 `+CLI`
+* Update Firebird EF Core 7 provider `+CLI` 
 
 # 2.5.1648 + CLI x.0.0-rc.14 (October 29, 2023) 
 
