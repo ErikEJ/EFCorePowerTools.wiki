@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1667 + CLI x.0.0 (November 15, 2023) 
+
 **New features**
 
 * `+CLI` now drops a .vscode\tasks.json file to re-run, edit configuration and update the tool #1987
