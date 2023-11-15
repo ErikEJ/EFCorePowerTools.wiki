@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Forcing DateTime and TimeSpan for date and time using EF Core 8 with .dacpac was broken #2002
 
 # 2.5.1678 + CLI 8.0.0 (November 15, 2023) 
 
