@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.5.1677 + CLI 8.0.0 (November 15, 2023) 
+# 2.5.1678 + CLI 8.0.0 (November 15, 2023) 
 
 **New features**
 
