@@ -14,8 +14,8 @@
 
 **Bug fixes**
 
-* Forcing DateTime and TimeSpan for date and time using EF Core 8 with .dacpac was broken #2002
-* Reverted #1987 which did not work in many scenarios
+* Forcing DateTime and TimeSpan for date and time using EF Core 8 with .dacpac was broken `+CLI` #2002
+* Reverted #1987 (VS Code support) which did not work in many scenarios `+CLI`
 
 # 2.5.1678 + CLI 8.0.0 (November 15, 2023) 
 
