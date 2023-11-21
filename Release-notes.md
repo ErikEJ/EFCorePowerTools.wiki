@@ -2,14 +2,20 @@
 
 # vNext (Daily build)
 
-**Bug fixes**
+**New features**
 
-* Forcing DateTime and TimeSpan for date and time using EF Core 8 with .dacpac was broken #2002
+* `+CLI` now has daily builds
 
 **Dependency updates**
 
 * Updated Postgres EF Core 8 provider `+CLI`
+* Updated MySQL EF Core 8 provider `+CLI`
 * Updated NodaTime EF Core 8 support `+CLI`
+
+**Bug fixes**
+
+* Forcing DateTime and TimeSpan for date and time using EF Core 8 with .dacpac was broken #2002
+* Reverted #1987 which did not work in many scenarios
 
 # 2.5.1678 + CLI 8.0.0 (November 15, 2023) 
 
