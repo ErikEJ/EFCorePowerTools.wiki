@@ -6,6 +6,7 @@
 
 * Support for Handlebars with EF Core 8 added 
 * `+CLI` now has daily builds
+* Add support for CLR types in a .dacpac (geometry, geography, hierarchyid)
 
 **Dependency updates**
 
