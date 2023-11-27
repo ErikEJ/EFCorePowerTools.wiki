@@ -4,6 +4,7 @@
 
 **New features**
 
+* Support for Handlebars with EF Core 8 added 
 * `+CLI` now has daily builds
 
 **Dependency updates**
