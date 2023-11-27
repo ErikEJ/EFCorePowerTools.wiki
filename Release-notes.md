@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1694 + CLI 8.0.1694 (November 27, 2023) 
+
 **New features**
 
 * Support for Handlebars with EF Core 8 added 
