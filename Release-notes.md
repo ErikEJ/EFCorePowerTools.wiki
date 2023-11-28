@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**New features**
+
+* Add support for sysname in a .dacpac  (geometry, geography, hierarchyid)
 
 # 2.5.1694 + CLI 8.0.1694 (November 27, 2023) 
 
@@ -10,7 +12,7 @@
 
 * Support for Handlebars with EF Core 8 added 
 * `+CLI` now has daily builds
-* Add support for CLR types in a .dacpac (geometry, geography, hierarchyid)
+* Add support for CLR types in a .dacpac (geometry, geography, hierarchyid) `+CLI`
 
 **Dependency updates**
 
