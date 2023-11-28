@@ -4,7 +4,7 @@
 
 **New features**
 
-* Add support for sysname in a .dacpac  (geometry, geography, hierarchyid)
+* Add support for sysname in a .dacpac `+CLI` #2020
 
 # 2.5.1694 + CLI 8.0.1694 (November 27, 2023) 
 
