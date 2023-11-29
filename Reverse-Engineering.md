@@ -1,6 +1,6 @@
 # Requirements
 
-Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) runtime.
+Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) (for EF Core 6 or 7) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (for EF Core 8) runtime.
 
 If you do not use Visual Studio, a cross platform dotnet tool for reverse engineering is currently in preview, more information [here](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/efcpt.7/readme.md)
 
