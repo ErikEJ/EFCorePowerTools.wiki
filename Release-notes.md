@@ -5,6 +5,11 @@
 **New features**
 
 * Add support for sysname in a .dacpac `+CLI` #2020
+* Add support for NodaTime with SQLite for EF Core 8 `+CLI`
+
+**Improvements**
+
+* Warn better when .NET runtime is not present #2024
 
 # 2.5.1694 + CLI 8.0.1694 (November 27, 2023) 
 
