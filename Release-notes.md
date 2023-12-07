@@ -11,6 +11,10 @@
 
 * Warn better when .NET runtime is not present #2024
 
+**Bug fixes**
+
+* DateOnly/TimeOnly was not properly mapped in SQL Server functions `+CLI` #2023
+
 # 2.5.1694 + CLI 8.0.1694 (November 27, 2023) 
 
 **New features**
