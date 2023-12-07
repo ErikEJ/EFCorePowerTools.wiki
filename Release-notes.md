@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.5.1707 + CLI x.0.1707 (December 7, 2023) 
+
 **New features**
 
 * Add support for sysname in a .dacpac `+CLI` #2020
