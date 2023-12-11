@@ -5,6 +5,13 @@
 **New features**
 
 * Add support for Oracle for EF Core 8 `+CLI`
+* Add zh-Hant localization - thanks @doggy8088 #2034
+* Add pt-BR localization - thanks @RecursosOnline #2034
+
+**Improvements**
+
+* Update Spanish localization - thanks @rasputino #2034
+* Update zh-Hans localization - thanks @Varorbc #2034
 
 # 2.5.1707 + CLI x.0.1707 (December 7, 2023) 
 
