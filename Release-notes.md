@@ -4,6 +4,7 @@
 
 **New features**
 
+* Visualize Database Schema now works with .dacpac #2042
 * Add support for Oracle for EF Core 8 `+CLI`
 * Add zh-Hant localization - thanks @doggy8088 #2034
 * Add pt-BR localization - thanks @RecursosOnline #2034
