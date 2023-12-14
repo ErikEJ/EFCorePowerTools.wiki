@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.5.1718 (December 14, 2023) 
+
 **New features**
 
 * Visualize Database Schema now works with .dacpac #2042
