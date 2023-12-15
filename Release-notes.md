@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* .dacpac model did not include triggers 
 
 # 2.5.1718 (December 14, 2023) 
 
