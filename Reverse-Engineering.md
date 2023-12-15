@@ -177,7 +177,7 @@ You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY 
 },
 ```
 
-If you know that your stored procedure does not return a result set, but an empty result set class is generated, you can add this line to the top of your stored procedure to prevent the empty result set from being generated:
+If you know that your stored procedure does not return a result set, but an empty result set class is still generated, you can add this line to the top of your stored procedure to prevent the empty result set class from being generated:
 
 ```sql
 IF NOT EXISTS(SELECT SESSIONPROPERTY('fmtonly')) 
