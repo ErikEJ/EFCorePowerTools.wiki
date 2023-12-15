@@ -177,6 +177,12 @@ You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY 
 },
 ```
 
+If you know that your stored procedure does not return a result set, but an empty result set class is generated, you can add this line to the top of your stored procedure to prevent the empty result set from being generated:
+
+```json
+IF NOT EXISTS(SELECT SESSIONPROPERTY('fmtonly')) BEGIN SET FMTONLY OFF; RETURN; END
+```
+
 If result set discovery still fails, please let me know. 
 
 As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
