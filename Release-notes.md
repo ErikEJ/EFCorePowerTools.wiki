@@ -2,9 +2,13 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Add de localization - thanks @rufer7 #2034
+
 **Bug fixes**
 
-* .dacpac model did not include triggers 
+* .dacpac model did not include triggers for EF Core 7+ `+CLI`
 
 # 2.5.1718 (December 14, 2023) 
 
