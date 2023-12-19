@@ -208,15 +208,19 @@ Sample usage of the generated code:
 ```csharp
 using (var db = new NorthwindContext())
 {
-        var orders = await db.GetProcedures().CustOrderHistAsync("ALFKI");
+        var orders = await db.Procedures.CustOrderHistAsync("ALFKI");
         foreach (var order in orders)
+        {
             Console.WriteLine($"{order.ProductName}: {order.Total}");
+        }
 
         var outOverallCount = new OutputParameter<int?>();
-        var customers = await db.GetProcedures().SP_GET_TOP_IDSAsync(10, outOverallCount);
+        var customers = await db.Procedures.SP_GET_TOP_IDSAsync(10, outOverallCount);
         Console.WriteLine($"Db contains {outOverallCount.Value} Customers.");
         foreach (var customer in customers)
+        {
             Console.WriteLine(customer.CustomerId);
+        }
 
         // Use scalar functions inline in queries:
         var result = db.Orders.Where(o => o.Reference == NorthWindContext.GetReference(o.OrderName)).ToList();
