@@ -4,7 +4,8 @@
 
 **New features**
 
-* Add de localization - thanks @rufer7 #2034
+* Add ability to disable ValueGeneratedOnAdd() (useful with Oracle) #2045
+* Add `de` localization - thanks @rufer7 #2034
 
 **Bug fixes**
 
@@ -16,13 +17,13 @@
 
 * Visualize Database Schema now works with .dacpac #2042
 * Add support for Oracle for EF Core 8 `+CLI`
-* Add zh-Hant localization - thanks @doggy8088 #2034
-* Add pt-BR localization - thanks @RecursosOnline #2034
+* Add `zh-Han`t localization - thanks @doggy8088 #2034
+* Add `pt-BR` localization - thanks @RecursosOnline #2034
 
 **Improvements**
 
-* Update Spanish localization - thanks @rasputino #2034
-* Update zh-Hans localization - thanks @Varorbc #2034
+* Update `es` localization - thanks @rasputino #2034
+* Update `zh-Hans` localization - thanks @Varorbc #2034
 
 # 2.5.1707 + CLI x.0.1707 (December 7, 2023) 
 
