@@ -4,7 +4,7 @@
 
 **New features**
 
-* Add ability to disable ValueGeneratedOnAdd() (useful with Oracle) #2045
+* Add ability to disable ValueGeneratedOnAdd() (useful with Oracle) #2054
 * Add `de` localization - thanks @rufer7 #2034
 
 **Bug fixes**
