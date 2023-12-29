@@ -6,7 +6,7 @@
 
 * Add option to generate Mermaid ER diagram from CLI `+CLI` #2052
 * Add `de` localization - thanks @rufer7 #2034
-* Add 'cs' localization - thanks @RaptorCZ #2034
+* Add `cs` localization - thanks @RaptorCZ #2034
 
 **Bug fixes**
 
