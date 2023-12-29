@@ -5,7 +5,6 @@
 **New features**
 
 * Add option to generate Mermaid ER diagram from CLI `+CLI` #2052
-* Add ability to disable ValueGeneratedOnAdd() (useful with Oracle) `+CLI` #2054
 * Add `de` localization - thanks @rufer7 #2034
 
 **Bug fixes**
