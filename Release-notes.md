@@ -4,13 +4,14 @@
 
 **New features**
 
+* Expose T4 template path option in UI - thanks @ClaudioBiagioli
 * Add option to generate Mermaid ER diagram from CLI `+CLI` #2052
 * Add `de` localization - thanks @rufer7 #2034
 * Add `cs` localization - thanks @RaptorCZ #2034
 
 **Improvements**
 
-* Update `it` localization #2034
+* Update `it` localization - thanks @ClaudioBiagioli #2034
 
 **Bug fixes**
 
