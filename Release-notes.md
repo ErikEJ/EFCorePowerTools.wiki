@@ -8,6 +8,10 @@
 * Add `de` localization - thanks @rufer7 #2034
 * Add `cs` localization - thanks @RaptorCZ #2034
 
+**Improvements**
+
+* Update `it` localization #2034
+
 **Bug fixes**
 
 * .dacpac model did not include triggers for EF Core 7+ `+CLI`
