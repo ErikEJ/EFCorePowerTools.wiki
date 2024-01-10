@@ -18,6 +18,8 @@
 * Updated tools to EF Core 6.0.26 `+CLI`
 * Updated tools to EF Core 7.0.15 `+CLI`
 * Updated tools to EF Core 8.0.1 `+CLI`
+* Updated DacFX to latest
+* Updated Microsoft.Data.SqlClient to 5.1.4
 
 **Bug fixes**
 
