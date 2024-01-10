@@ -13,6 +13,12 @@
 
 * Update `it` localization - thanks @ClaudioBiagioli #2034
 
+**Dependency updates**
+
+* Updated tools to EF Core 6.0.26 `+CLI`
+* Updated tools to EF Core 7.0.15 `+CLI`
+* Updated tools to EF Core 8.0.1 `+CLI`
+
 **Bug fixes**
 
 * .dacpac model did not include triggers for EF Core 7+ `+CLI`
