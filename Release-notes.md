@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.52 + CLI x.1.1 (January 11, 2024)
+# 2.6.52 + CLI x.1.40 (January 11, 2024)
 
 **New features**
 
