@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.52 + CLI x.1.12 (January 11, 2024)
+
 **New features**
 
 * Expose T4 template path option in UI - thanks @ClaudioBiagioli
