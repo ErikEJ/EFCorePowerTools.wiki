@@ -4,6 +4,12 @@
 
 * TBD
 
+# 2.6.66 + CLI x.1.40 (January 11, 2024)
+
+**New features**
+
+* Extension is now code signed
+
 # 2.6.52 + CLI x.1.40 (January 11, 2024)
 
 **New features**
