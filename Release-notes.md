@@ -2,9 +2,11 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
 
-# 2.6.66 + CLI x.1.40 (January 17, 2024)
+* Column names with spaces broke Mermaid diagram `+CLI`#2108
+
+# 2.6.72 + CLI x.1.41 (January 19, 2024)
 
 **New features**
 
