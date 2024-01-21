@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Add CLI option to not refresh object lists `+CLI`#2100
+
 **Bug fixes**
 
 * Column names with spaces broke Mermaid diagram `+CLI`#2108
