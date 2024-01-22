@@ -5,7 +5,7 @@
 **New features**
 
 * Add CLI option to not refresh object lists `+CLI`#2100
-* Add ability to exclude columns in CLI via `excluded-coulumns` list in config file `+CLI`#2106
+* Add ability to exclude columns in CLI via `excludedColumns` list in config file `+CLI`#2106
 
 **Bug fixes**
 
