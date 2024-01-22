@@ -8,7 +8,8 @@
 
 **Bug fixes**
 
-* Column names with spaces broke Mermaid diagram `+CLI`#2108
+* Column names with spaces broke Mermaid diagram `+CLI` #2108
+* Defautl string value in .dacpac was wrogly converted to lower case `+CLI` #2116
 
 # 2.6.72 + CLI x.1.41 (January 19, 2024)
 
