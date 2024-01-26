@@ -11,6 +11,7 @@
 
 * Column names with spaces broke Mermaid diagram `+CLI` #2108
 * Column default string value in .dacpac was wrongly converted to lower case `+CLI` #2116
+* Stored procedure result set names and namespaces were broken with schema folders #2123
 
 **Dependency updates**
 
