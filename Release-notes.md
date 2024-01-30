@@ -7,6 +7,11 @@
 * Add CLI option to not refresh object lists `+CLI`#2100
 * Add ability to exclude columns in CLI via `excludedColumns` list in config file `+CLI`#2106
 
+**Improvements**
+
+* Allow EF Core 7 to be used with .NET 8 projects #2132
+* Better formatting of Configuration files #2125
+
 **Bug fixes**
 
 * Column names with spaces broke Mermaid diagram `+CLI` #2108
