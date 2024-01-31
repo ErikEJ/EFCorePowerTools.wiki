@@ -4,19 +4,19 @@
 
 **New features**
 
-* Add CLI option to not refresh object lists `+CLI`#2100
+* Add CLI option to not refresh object lists `+CLI` #2100
 * Add ability to exclude columns in CLI via `excludedColumns` list in config file `+CLI`#2106
 
 **Improvements**
 
 * Allow EF Core 7 to be used with .NET 8 projects #2132
-* Better formatting of Configuration files #2125
+* Better formatting of EntityConfiguration files `+CLI` #2125
 
 **Bug fixes**
 
 * Column names with spaces broke Mermaid diagram `+CLI` #2108
 * Column default string value in .dacpac was wrongly converted to lower case `+CLI` #2116
-* Stored procedure result set names and namespaces were broken with schema folders #2123
+* Stored procedure result set names and namespaces were broken with schema folders `+CLI` #2123
 
 **Dependency updates**
 
