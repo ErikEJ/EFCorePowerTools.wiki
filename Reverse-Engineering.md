@@ -66,7 +66,7 @@ You can then choose which tables, views (and even SQL Server stored procedures a
 
 ![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
 
-You can also exclude individual columns via the checkboxes in this dialog, and rename tables/views and their columns by pressing the F2 key. For an example of mapping enum values to a column by excluding the base column, [see this](https://github.com/ErikEJ/EFCorePowerTools/issues/572#issuecomment-725603917).
+You can also exclude individual columns via the checkboxes in this dialog `CLI: excludedColumns` , and rename tables/views and their columns by pressing the F2 key. For an example of mapping enum values to a column by excluding the base column, [see this](https://github.com/ErikEJ/EFCorePowerTools/issues/572#issuecomment-725603917).
 
 Notice that any changes you make in this dialog will be persisted in .config.json files in your project.
 
