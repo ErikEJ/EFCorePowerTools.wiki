@@ -21,6 +21,7 @@
 **Dependency updates**
 
 * Updated Microsoft.Data.SqlClient to 5.2.preview5 `+CLI`
+* Updated Handlebars to 8.0.0 for EF Core 8
 
 # 2.6.72 + CLI x.1.41 (January 19, 2024)
 
