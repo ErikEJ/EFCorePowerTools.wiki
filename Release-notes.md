@@ -4,24 +4,29 @@
 
 **New features**
 
-* Add CLI option to not refresh object lists `+CLI` #2100
-* Add ability to exclude columns in CLI via `excludedColumns` list in config file `+CLI`#2106
+* CLI: Add option to not refresh object lists - thanks @jwyza-pi `+CLI` #2100
+* CLI: Add ability to exclude columns via `excludedColumns` list in config file - thanks @jwyza-pi `+CLI`#2106
+* Add `ja` localization - thanks @AndrewKeepCoding #2034
+* Add `ru` localization - thanks @AlexRadch #2034
+* Add `pl` localization - thanks @ChaosEngine #2034
 
 **Improvements**
 
+* Updated `fr` localization - thanks @agriffard and @jscarle #2034
 * Allow EF Core 7 to be used with .NET 8 projects #2132
 * Better formatting of EntityConfiguration files `+CLI` #2125
+* `View DbContext DDL SQL` now adds the .sql file to the project #2141
+
+**Dependency updates**
+
+* Updated Microsoft.Data.SqlClient to 5.2.preview5 `+CLI`
+* Updated Handlebars to 8.0.0 for EF Core 8
 
 **Bug fixes**
 
 * Column names with spaces broke Mermaid diagram `+CLI` #2108
 * Column default string value in .dacpac was wrongly converted to lower case `+CLI` #2116
 * Stored procedure result set names and namespaces were broken with schema folders `+CLI` #2123
-
-**Dependency updates**
-
-* Updated Microsoft.Data.SqlClient to 5.2.preview5 `+CLI`
-* Updated Handlebars to 8.0.0 for EF Core 8
 
 # 2.6.72 + CLI x.1.41 (January 19, 2024)
 
@@ -34,7 +39,7 @@
 **New features**
 
 * Expose T4 template path option in UI - thanks @ClaudioBiagioli
-* Add option to generate Mermaid ER diagram from CLI `+CLI` #2052
+* CLI: Add option to generate Mermaid ER diagram `+CLI` #2052
 * Add `de` localization - thanks @rufer7 #2034
 * Add `cs` localization - thanks @RaptorCZ #2034
 
