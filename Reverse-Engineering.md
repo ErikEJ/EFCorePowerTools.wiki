@@ -241,14 +241,14 @@ By default, to avoid runtime warnings, all decimal properties in the result set 
 
 The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class.
 
-The tool includes other features, that makes it easy for you to use a .dacpac file:
+The tool includes other features, that makes it easy for you to use a .dacpac file in your workflow:
 
-- If you have any empty C# projects in your solution, the tool can launch the reverse engineeering wizard for the context menu of a database project (.sqlproj)
+- If you have an empty C# project in your solution, the tool can launch the reverse engineeering wizard from the context menu of a Database Project (.sqlproj) - `Create EF Core DbContext...`
 
-- To create a database project from your model, you can do the following:
+- To create a database project from your EF Core model, you can do the following:
   - Right click the project conatining your DbContext, and select the `View DbContext DDL SQL` menu item
   - This will add a new .sql file to your DbContext project
-  - Add a new Database Project
+  - Add a new Database Project (.sqlproj)
   - Right click, and select `Import` and 'Script (*.sql)` and point to the .sql script generated above.
 
 ## Customize code using T4 templates
