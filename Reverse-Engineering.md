@@ -246,10 +246,10 @@ The tool includes other features, that makes it easy for you to use a .dacpac fi
 - If you have an empty C# project in your solution, the tool can launch the reverse engineeering wizard from the context menu of a Database Project (.sqlproj) - `Create EF Core DbContext...`
 
 - To create a database project from your EF Core model, you can do the following:
-  - Right click the project conatining your DbContext, and select the `View DbContext DDL SQL` menu item
+  - Right click the project with your DbContext, and select the `View DbContext DDL SQL` menu item
   - This will add a new .sql file to your DbContext project
   - Add a new Database Project (.sqlproj)
-  - Right click, and select `Import` and 'Script (*.sql)` and point to the .sql script generated above.
+  - Right click, and select `Import` and `Script (*.sql)` and point to the .sql script generated above.
 
 ## Customize code using T4 templates
 
