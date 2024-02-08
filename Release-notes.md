@@ -4,6 +4,8 @@
 
 **New features**
 
+* Add support for VS 2022 Firebird DDEX provider #2146
+* Add VS 2022 Firebird DDEX provider to EF Core Power Pack #2146
 * CLI: Add option to not refresh object lists - thanks @jwyza-pi `+CLI` #2100
 * CLI: Add ability to exclude columns via `excludedColumns` list in config file - thanks @jwyza-pi `+CLI`#2106
 * Add `ja` localization - thanks @AndrewKeepCoding #2034
