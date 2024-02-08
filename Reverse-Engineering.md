@@ -56,7 +56,7 @@ To use **Azure SQL DB with MFA**, choose Azure SQL DB, with a connection string 
 
 To connect to **Azure SQL DB** with stored credentials, choose Azure SQL DB, with a connection string like: `Server=demo.database.windows.net;Authentication=Active Directory Default;Database=testdb`
 
-To use **Firebird** or **MySQL** (that do not have current Visual Studio tooling), manually add a connection string.
+To use **MySQL** (that do not have current Visual Studio tooling), manually add a connection string.
 
 ## Choose database objects
 
