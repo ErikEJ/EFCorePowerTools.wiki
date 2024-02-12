@@ -26,6 +26,7 @@
 * Updated tools to EF Core 8.0.2 `+CLI`
 * Updated Microsoft.Data.SqlClient to 5.2 preview 5 `+CLI`
 * Updated Handlebars to 8.0.0 for EF Core 8
+* Updated Oracle driver to latest for EF Core 6 and 7 `+CLI` 
 
 **Bug fixes**
 
