@@ -4,8 +4,8 @@
 
 **New features**
 
-* Add support for VS 2022 Firebird DDEX provider #2146
-* Add VS 2022 Firebird DDEX provider to EF Core Power Pack #2146
+* Add support for new Firebird DDEX provider #2146
+* Add new Firebird DDEX provider to EF Core Power Pack #2146
 * CLI: Add option to not refresh object lists - thanks @jwyza-pi `+CLI` #2100
 * CLI: Add ability to exclude columns via `excludedColumns` list in config file - thanks @jwyza-pi `+CLI`#2106
 * Add `ja` localization - thanks @AndrewKeepCoding #2034
@@ -21,7 +21,10 @@
 
 **Dependency updates**
 
-* Updated Microsoft.Data.SqlClient to 5.2.preview5 `+CLI`
+* Updated tools to EF Core 6.0.27 `+CLI`
+* Updated tools to EF Core 7.0.16 `+CLI`
+* Updated tools to EF Core 8.0.2 `+CLI`
+* Updated Microsoft.Data.SqlClient to 5.2 preview 5 `+CLI`
 * Updated Handlebars to 8.0.0 for EF Core 8
 
 **Bug fixes**
