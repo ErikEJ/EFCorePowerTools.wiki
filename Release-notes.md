@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.140 + CLI x.1.100 (February 14, 2024)
+
 **New features**
 
 * CLI: Add option to not refresh object lists - thanks @jwyza-pi `+CLI` #2100
