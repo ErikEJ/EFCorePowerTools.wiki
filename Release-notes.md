@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* .dacpac stored procedure mapping returnValue was wrong `+CLI` #2161
 
 # 2.6.140 + CLI x.1.100 (February 14, 2024)
 
