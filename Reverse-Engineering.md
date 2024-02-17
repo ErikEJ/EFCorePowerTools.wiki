@@ -274,7 +274,7 @@ If you have multiple template folders in your project with the same directory st
 /Services/CodeTemplates/EFCore
 ```
 
-For an example of adding Enum mappings, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1472#issuecomment-1220273164)
+For an example of adding Enum mappings and replacing property names, see [the sample templates here](https://github.com/ErikEJ/EFCorePowerTools/tree/master/samples/CodeTemplates/EFCore)
 
 You can also choose to generate "POCO" classes for use with for example micro ORMs, by picking the `C# - T4 (POCO)` option.
 
