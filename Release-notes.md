@@ -5,6 +5,7 @@
 **Improvements**
 
 * **BREAKING** Roslyn based property renaming removed, it was a pit of failure - use T4 instead #2171
+* Use SqlQuery for stored procedure queries with EF Core 8 `+CLI` #2062
 * CLI: Soft delete on by default `+CLI`
 
 **Bug fixes**
