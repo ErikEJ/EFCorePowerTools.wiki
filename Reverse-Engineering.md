@@ -348,40 +348,6 @@ For an example of a SQL based approach to create the efpt.renaming.json file see
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
 
-## Custom renaming with efpt.property-renaming.json
-
-**THIS FEATURE IS CURRENTLY EXPERIMENTAL**
-
-Similar to renaming of tables and columns you can use a `efpt.property-renaming.json` file to rename navigation and collection properties after code generation is completed. Renaming will affect any references to these in both entity classes and the DbContext class(es).
-
-**`efpt.property-renaming.json` sample file:** 
-
-```json
-  {
-    "Classes": [
-      {
-        "Name": "Customer",
-        "Properties": [
-          {
-            "Name": "Orders",
-            "NewName": "OrderLink",
-            "AlternateName": "OrdersNavigation"
-          },
-          {
-            "Name": "Country",
-            "NewName": "CountryRef"
-          }
-        ]
-      },
-      {
-        "Name": "Country",
-        "Properties": []
-      }
-    ]
-  }
-```
-There is [CLI tooling](https://www.nuget.org/packages/EntityFrameworkRuler.Design/#readme-body-tab) available to help you migrate names from an Entity Framework 6 EDMX to EF Core.
-
 ## Using multiple DbContexts in the same project
 
 To generate code for multiple DbContexts in the same project, make sure to use a separate project folder for each DbContext and set of Entity classes, so the files do not overlap and get overwritten.
