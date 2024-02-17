@@ -193,7 +193,7 @@ END
 
 If result set discovery still fails, please let me know. 
 
-It is also possible to map the result of a stored procedure to a class (DbSet) in your DbContext as follows:
+It is also possible to map the result of a stored procedure to a class (DbSet) (or any class with EF Core 8 or later) in your DbContext as follows:
 
 ```json
 {
