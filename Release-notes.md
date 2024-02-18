@@ -8,6 +8,10 @@
 * Use SqlQuery for stored procedure queries with EF Core 8 `+CLI` #2062
 * CLI: Soft delete on by default `+CLI`
 
+**Dependency updates**
+
+* Updated Npgsql provider to 8.0.2 for EF Core 8 `+CLI`
+
 **Bug fixes**
 
 * .dacpac stored procedure mapping returnValue was wrong `+CLI` #2161
@@ -39,7 +43,7 @@
 * Updated tools to EF Core 8.0.2 `+CLI`
 * Updated Microsoft.Data.SqlClient to 5.2 preview 5 `+CLI`
 * Updated Handlebars to 8.0.0 for EF Core 8
-* Updated Pomelo provider to 8.0.0 for EF Core 8
+* Updated Pomelo provider to 8.0.0 for EF Core 8 `+CLI`
 * Updated Oracle driver to latest for EF Core 6 and 7 `+CLI`
 
 **Bug fixes**
