@@ -11,6 +11,7 @@
 **Dependency updates**
 
 * Updated Npgsql provider to 8.0.2 for EF Core 8 `+CLI`
+* Updated DacFX to 162.2.111 `+CLI`
 
 **Bug fixes**
 
