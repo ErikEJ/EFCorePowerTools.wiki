@@ -7,6 +7,7 @@
 * **BREAKING** Roslyn based property renaming removed, it was a pit of failure - use T4 instead #2171
 * Use SqlQueryRaw() for stored procedure queries with EF Core 8 `+CLI` #2062
 * CLI: Soft delete on by default `+CLI`
+* Allow use of .NET 9.0 for reverse engineering #2216
 
 **Dependency updates**
 
@@ -17,7 +18,7 @@
 
 * .dacpac stored procedure mapping returnValue was wrong `+CLI` #2161
 * CLI: Avoid writing efcpt-config.json if not needed `+CLI`
-* CLI: merge-dacpacs was always true #2241
+* CLI: merge-dacpacs was always true #2214
 
 # 2.6.140 + CLI x.1.100 (February 14, 2024)
 
