@@ -13,6 +13,9 @@
 **Dependency updates**
 
 * Updated Npgsql provider to 8.0.2 for EF Core 8 `+CLI`
+* Updated tools to EF Core 6.0.28 `+CLI`
+* Updated tools to EF Core 7.0.17 `+CLI`
+* Updated tools to EF Core 8.0.3 `+CLI`
 * Updated DacFX to 162.2.111 `+CLI`
 
 **Bug fixes**
