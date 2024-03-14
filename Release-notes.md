@@ -8,6 +8,7 @@
 * Use SqlQueryRaw() for stored procedure queries with EF Core 8 `+CLI` #2062
 * CLI: Soft delete on by default `+CLI`
 * Allow use of .NET 9.0 for reverse engineering #2216
+* Code and build health updates from @SimonCropp - thanks!
 
 **Dependency updates**
 
