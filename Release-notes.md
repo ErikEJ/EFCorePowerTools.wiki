@@ -5,7 +5,7 @@
 **Improvements**
 
 * **BREAKING** Roslyn based property renaming removed, it was a pit of failure - use T4 instead #2171
-* UiHint is no longer stored in efpt.config.json, but in .user file (that is hidden and excluded from source control) #2237
+* UiHint is no longer stored in efpt.config.json, but in .user file (hidden and excluded from source control) #2237
 * Use SqlQueryRaw() for stored procedure queries with EF Core 8 `+CLI` #2062
 * CLI: Soft delete on by default `+CLI`
 * Allow use of .NET 9.0 for reverse engineering #2216
