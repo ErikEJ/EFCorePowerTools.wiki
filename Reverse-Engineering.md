@@ -348,6 +348,13 @@ For an example of a SQL based approach to create the efpt.renaming.json file see
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
 
+You can force EF Core 8 to use the legacy, prefix based navigation naming with:
+
+```json
+"UsePrefixNavigationNaming": true,
+```
+`CLI: code-generation/use-prefix-navigation-naming`
+
 ## Using multiple DbContexts in the same project
 
 To generate code for multiple DbContexts in the same project, make sure to use a separate project folder for each DbContext and set of Entity classes, so the files do not overlap and get overwritten.
