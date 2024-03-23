@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.198 + CLI x.1.100 (March 23, 2024)
+
 **Improvements**
 
 * **BREAKING** Roslyn based property renaming removed, it was a pit of failure - use T4 instead #2171
