@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.198 + CLI x.1.148 (March 23, 2024)
+# 2.6.199 + CLI x.1.148 (March 24, 2024)
 
 **Improvements**
 
