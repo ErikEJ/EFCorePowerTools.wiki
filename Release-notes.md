@@ -4,7 +4,7 @@
 
 **Bug fixes**
 
-* .dacpac reverse enginnering was broken with EF Core 6 and 7 #2246
+* .dacpac reverse engineering was broken with EF Core 6 and 7 #2246
 
 # 2.6.199 + CLI x.1.148 (March 24, 2024)
 
