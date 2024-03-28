@@ -2,11 +2,9 @@
 
 # vNext (Daily build)
 
-**Bug fixes**
+* TBD
 
-* .dacpac reverse engineering was broken with EF Core 6 and 7 #2246
-
-# 2.6.199 + CLI x.1.148 (March 24, 2024)
+# 2.6.200 + CLI x.1.148 (March 28, 2024)
 
 **Improvements**
 
@@ -31,6 +29,7 @@
 * .dacpac stored procedure mapping returnValue was wrong `+CLI` #2161
 * CLI: Avoid writing efcpt-config.json if not needed `+CLI`
 * CLI: merge-dacpacs was always true `+CLI` #2214
+* .dacpac reverse engineering was broken with EF Core 6 and 7 #2246
 
 # 2.6.140 + CLI x.1.100 (February 14, 2024)
 
