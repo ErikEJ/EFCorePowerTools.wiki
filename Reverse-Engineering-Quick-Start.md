@@ -29,4 +29,4 @@ using var db = new ChinookContext();
 var hairAlbum = db.Albums.Where(a => a.Title == "Hair").FirstOrDefault();
 ```
 
-If you do not use Visual Studio, I also have a [command line version](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/GUI/efcpt.7/readme.md) of this tool
+If you do not use Visual Studio, I also have a [command line version](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.7/readme.md) of this tool
