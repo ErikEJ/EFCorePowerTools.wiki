@@ -7,6 +7,7 @@
 * SQL Server stored procedure call signature made more resilient an better formatted, thanks https://github.com/spaasis #2259
 * Fix OOM bug for large DbContexts #2247
 * Remove template version warning for POCO templates #2254
+* Use #nullable disable annotation for stored procedure classes, thanks https://github.com/spaasis #2261
 
 # 2.6.200 + CLI x.1.148 (March 28, 2024)
 
