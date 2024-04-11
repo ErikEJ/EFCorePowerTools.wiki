@@ -32,7 +32,7 @@ You can remove unwanted database connections from this dropdown by clicking the 
 
 To use **SQL Server/Azure SQL DB**, choose the SQL Server provider in the Add dialog. With Visual Studio 17.5 and later, choose the `Microsoft SqlClient Data Provider for SQL Server` for MFA based login (or use a custom provider as described below).
 
-To use **PostgreSQL**, **SQLite** or **Firebird** install the [EF Core Power Pack](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerPack) which includes these DDEX providers: [VisualStudio.Data.Sqlite](https://marketplace.visualstudio.com/items?itemName=bricelam.VSDataSqlite) and [Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
+To use **PostgreSQL** or **SQLite** install the [EF Core Power Pack](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerPack) which includes these DDEX providers: [VisualStudio.Data.Sqlite](https://marketplace.visualstudio.com/items?itemName=bricelam.VSDataSqlite) and [Npgsql PostgreSQL Integration](https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration)
 
 To use another DDEX provider than the default SQL Server provider, do as follows: Choose **Add** => **Add Database Connection** => **Change** button, and then pick either `PostgreSQL Database` or `SQLite` or `Firebird` or `Oracle ODP.NET`
 
