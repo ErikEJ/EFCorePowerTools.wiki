@@ -14,6 +14,12 @@
 * Fix OOM bug for large DbContexts #2247
 * Remove template version warning for POCO templates #2254
 
+**Dependency updates**
+
+* Updated tools to EF Core 6.0.29 `+CLI`
+* Updated tools to EF Core 7.0.18 `+CLI`
+* Updated tools to EF Core 8.0.4 `+CLI`
+
 # 2.6.200 + CLI x.1.148 (March 28, 2024)
 
 **Improvements**
