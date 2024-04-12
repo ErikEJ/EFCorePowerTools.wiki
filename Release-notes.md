@@ -4,6 +4,7 @@
 
 **New features**
 
+* Support for Visual Studio ARM64 #2276
 * Launch reverse engineering from Server Explorer context menu
 
 **Improvements**
