@@ -42,7 +42,7 @@
 **Bug fixes**
 
 * .dacpac stored procedure mapping returnValue was wrong `+CLI` #2161
-* CLI: Avoid writing efcpt-config.json if not needed `+CLI`
+* CLI: Avoid writing efcpt-config.json if not needed `+CLI` - thanks https://github.com/fredyadriano90
 * CLI: merge-dacpacs was always true `+CLI` #2214
 * .dacpac reverse engineering was broken with EF Core 6 and 7 #2246
 
