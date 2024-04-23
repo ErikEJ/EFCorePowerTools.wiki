@@ -48,8 +48,6 @@ You can also target another EF Core version from this dialog.
 
 ### Custom connections
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5a.png)
-
 You can use the drop-down button to add custom data sources, for **MySQL**, that does not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
