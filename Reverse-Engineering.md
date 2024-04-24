@@ -52,8 +52,6 @@ You can use the drop-down button to add custom data sources, for **MySQL**, that
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
-To use **MySQL** (that do not have current Visual Studio tooling), manually add a connection string.
-
 ## Choose database objects
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4small.png)
