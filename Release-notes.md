@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* Improve database diagram labels and legend #2290
 * SQL Server stored procedure call signature made more resilient and better formatted `+CLI`, thanks https://github.com/spaasis #2259
 * Use #nullable disable annotation for stored procedure classes `+CLI`, thanks https://github.com/spaasis #2261
 * Remove template version warning for POCO templates #2254
