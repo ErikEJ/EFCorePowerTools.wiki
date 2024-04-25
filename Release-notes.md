@@ -5,7 +5,8 @@
 **New features**
 
 * Support for Visual Studio ARM64 #2276
-* Launch reverse engineering from Server Explorer context menu
+* Launch reverse engineering directly from Server Explorer context menu
+* Launch Visualize Database  directly from Server Explorer context menu #2272
 
 **Improvements**
 
