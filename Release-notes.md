@@ -1,4 +1,4 @@
-[Reverse engineering Quick Start](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering-Quick-Start) | [Reverse engineering guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering) | [Latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f) | [Latest daily CLI build](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.7/readme.md#getting-the-latest-daily-build)
+[Latest daily build](https://www.vsixgallery.com/extension/f4c4712c-ceae-4803-8e52-0e2049d5de9f) | [Latest daily CLI build](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.7/readme.md#getting-the-latest-daily-build) | [Reverse engineering Quick Start](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering-Quick-Start) | [Reverse engineering guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
 
 # vNext (Daily build)
 
