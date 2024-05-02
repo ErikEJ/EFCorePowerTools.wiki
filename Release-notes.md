@@ -4,6 +4,7 @@
 
 **New features**
 
+* Map Postgres [SQL Functions returning sets](https://www.postgresql.org/docs/current/xfunc-sql.html#XFUNC-SQL-FUNCTIONS-RETURNING-SET) `+CLI` #2251
 * Support for Visual Studio ARM64 #2276
 * Launch reverse engineering directly from Server Explorer context menu
 * Launch Visualize Database  directly from Server Explorer context menu #2272
