@@ -9,9 +9,10 @@
 **New features**
 
 * Generate ER diagram directly from Server Explorer context menu (install [EF Core Power Pack]( https://www.vsixgallery.com/extension/EFCorePowerToolsExtensionPack.b2aaf4e1-5424-4a30-9228-7fe89f03f816) to get a viewer) #2272 #2290
-* Launch reverse engineering directly from Server Explorer context menu
 * Map Postgres [SQL Functions returning sets](https://www.postgresql.org/docs/current/xfunc-sql.html#XFUNC-SQL-FUNCTIONS-RETURNING-SET) `+CLI` #2251
 * Support for Visual Studio ARM64 #2276
+* VS extension can now read CLI configuration file #2102
+* Launch reverse engineering directly from Server Explorer context menu
 
 **Improvements**
 
