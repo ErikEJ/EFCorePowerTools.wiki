@@ -6,7 +6,11 @@ Adds a DGML graph of the DbContext(s) in you project, that allows you to inspect
 
 ## Visualize Database Model
 
-Allows you to visualize the schema of the chosen database.
+Allows you to visualize the schema of the chosen database. Requires the Visual Studio DGML viewer component (not available for ARM64)
+
+## Generate ER Diagram
+
+Right click a database connection in Server Explorer to generate an ER diagram of your database. Requires the [Mermaid editor extension](https://marketplace.visualstudio.com/items?itemName=NeVeS.MermaidEditorForVisualStudio)
 
 ## View DbContext Model DDL SQL
 
