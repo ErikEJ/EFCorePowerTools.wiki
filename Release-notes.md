@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TDB
+**New features**
+
+* "Generate ER diagram" added to Project context menu (to support .dacpac better) (install [EF Core Power Pack]( https://www.vsixgallery.com/extension/EFCorePowerToolsExtensionPack.b2aaf4e1-5424-4a30-9228-7fe89f03f816) to get a viewer) #2315
 
 # 2.6.262 + CLI x.1.206 (May 9, 2024)
 
