@@ -2,6 +2,12 @@
 
 # vNext (Daily build)
 
+**Dependency updates**
+
+* Updated tools with variuos provider updates for EF Core 6 and 7 `+CLI`
+
+# 2.6.268 + CLI x.1.206 (May 12, 2024)
+
 **New features**
 
 * "Analyze this!" - static T-SQL analysis of database projects added to database project context menu #2316
@@ -10,10 +16,6 @@
 **Improvements**
 
 * Database diagrams now uses Database project info for launch #2316
-
-**Dependency updates**
-
-* Updated tools with variuos provider updates for EF Core 6 and 7 `+CLI`
 
 **Bug fixes**
 
