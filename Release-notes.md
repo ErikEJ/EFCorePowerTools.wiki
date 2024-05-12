@@ -11,6 +11,12 @@
 
 * Database diagrams now uses Database project info for launch #2316
 
+**Dependency updates**
+
+* Updated tools with variuos provider updates for EF Core 6 and 7 `+CLI`
+* Updated tools to EF Core 7.0.18 `+CLI`
+* Updated tools to EF Core 8.0.4 `+CLI`
+
 **Bug fixes**
 
 * SQL Server user defined function table valued result sets were not generated `+CLI` #2317
