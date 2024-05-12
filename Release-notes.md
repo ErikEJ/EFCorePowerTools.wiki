@@ -13,7 +13,7 @@
 
 **Bug fixes**
 
-* SQl Server user defined function table valued result sets were not generated `+CLI` #2317
+* SQL Server user defined function table valued result sets were not generated `+CLI` #2317
 
 # 2.6.262 + CLI x.1.206 (May 9, 2024)
 
