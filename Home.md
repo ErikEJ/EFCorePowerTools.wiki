@@ -5,6 +5,7 @@ Useful design-time DbContext features, added to the Visual Studio Solution Explo
 * [Reverse Engineering Full Guide](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering)
 * [Migrations Tool - preview](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool)
 * [Model graphing and scripting](https://github.com/ErikEJ/EFCorePowerTools/wiki/Inspect-your-DbContext-model)
+* [Database project tools](https://github.com/ErikEJ/EFCorePowerTools/wiki/Database-project-tools)
 
 [Release notes](https://github.com/ErikEJ/EFCorePowerTools/wiki/Release-notes)
 
