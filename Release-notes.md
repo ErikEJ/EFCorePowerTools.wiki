@@ -7,6 +7,10 @@
 * "Analyze this!" - static T-SQL analysis of database projects added to database project context menu #2316
 * "Generate ER diagram" added to Project context menu (to support .dacpac better) (install [EF Core Power Pack]( https://www.vsixgallery.com/extension/EFCorePowerToolsExtensionPack.b2aaf4e1-5424-4a30-9228-7fe89f03f816) to get a viewer) #2315
 
+**Improvements**
+
+* Database diagrams now uses Database project info for launch #2316
+
 **Bug fixes**
 
 * SQl Server user defined function table valued result sets were not generated `+CLI` #2317
