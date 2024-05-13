@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Support for mapping stored procedures with tvp parameters from a .dacpac #2322
+
 **Dependency updates**
 
 * Updated tools with variuos provider updates for EF Core 6 and 7 `+CLI`
