@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* "Analyze this!" - static T-SQL analysis of a live database added to Server Explorer context menu #2316
+
 **Improvements**
 
 * Support for mapping stored procedures with tvp parameters from a .dacpac #2322
