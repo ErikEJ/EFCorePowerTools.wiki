@@ -12,6 +12,9 @@
 
 **Dependency updates**
 
+* Updated tools to EF Core 6.0.30 `+CLI`
+* Updated tools to EF Core 7.0.19 `+CLI`
+* Updated tools to EF Core 8.0.5 `+CLI`
 * Updated tools with variuos provider updates for EF Core 6 and 7 `+CLI`
 
 # 2.6.268 + CLI x.1.206 (May 12, 2024)
