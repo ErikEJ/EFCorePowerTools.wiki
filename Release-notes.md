@@ -8,7 +8,8 @@
 
 **Improvements**
 
-* Support for mapping stored procedures with tvp parameters from a .dacpac #2322
+* Support for mapping stored procedures with tvp parameters from a .dacpac `+CLI` #2322
+* Expose new menu items in localized package #2331
 
 **Dependency updates**
 
