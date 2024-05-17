@@ -4,7 +4,7 @@
 
 **New features**
 
-* "Analyze this!" - static T-SQL analysis (experimental) of a live database added to Server Explorer context menu #2316
+* Static T-SQL analysis (experimental) of a live database added to Server Explorer context menu #2316
 
 **Improvements**
 
