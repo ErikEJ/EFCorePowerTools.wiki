@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.287 + CLI x.1.220 (May 20, 2024)
+
 **New features**
 
 * Static T-SQL analysis (experimental) of a live database added to Server Explorer context menu #2316
