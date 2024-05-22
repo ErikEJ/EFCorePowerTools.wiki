@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Migrations tool now creates the database if it does not exist #2344
 
 # 2.6.287 + CLI x.1.220 (May 20, 2024)
 
