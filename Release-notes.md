@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Firebird EF Core 8 provider support added #2350
+
 **Improvements**
 
 * Script database DDL is now creating an idempotent script #2348
