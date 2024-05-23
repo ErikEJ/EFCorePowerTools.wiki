@@ -4,7 +4,8 @@
 
 **Improvements**
 
-* Migrations tool now creates the database if it does not exist #2344
+* Script database DDL is now creating an idempotent script #2348
+* **BREAKING** Migrations tool (preview) removed, see [docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool) #2348
 
 # 2.6.287 + CLI x.1.220 (May 20, 2024)
 
