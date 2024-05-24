@@ -5,6 +5,7 @@
 **New features**
 
 * Firebird EF Core 8 provider support added #2350
+* Add Refresh project menu item if project contains a single efpt.config.json file #2346
 
 **Improvements**
 
