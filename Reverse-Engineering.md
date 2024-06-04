@@ -197,7 +197,7 @@ It is also possible to map the result of a stored procedure to a class (DbSet) (
 },
 ```
 
-Support for mapping **multiple result sets** per procedure is currently in preview and you must opt-in via the global Visual Studio option, see below. This feature depends on Dapper.
+Support for mapping **multiple result sets** per procedure is currently in preview and you must opt-in via the global Visual Studio option, [see below](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#advanced-visual-studio-options). This feature depends on Dapper.
 
 Sample usage of the generated code:
 
@@ -369,7 +369,7 @@ Once you have multiple `efpt.*.config.json` files in your project, you will be p
 
 ## Advanced Visual Studio options
 
-In addition to the options mentioned above, there are a couple of "global" options available, that affects the behaviour of the reverse engineering process:
+In addition to the options mentioned above, there are a couple of "global" options available, that affects the behaviour of the reverse engineering process. Reach these via the `Options` menu item or via `Tools`, `Options`.
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/options2.png)
 
