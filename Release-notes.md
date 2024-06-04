@@ -12,6 +12,7 @@
 * Script database DDL is now creating an idempotent script #2348
 * Disable stored procedure support for Postgres 10 or earlier #2362
 * **BREAKING** Migrations tool (preview) removed, see [docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool) #2348
+* SDK build tools updated to 17.11 preview 1
 
 # 2.6.287 + CLI x.1.220 (May 20, 2024)
 
