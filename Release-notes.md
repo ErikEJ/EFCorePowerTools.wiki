@@ -24,7 +24,8 @@
 **Bug fixes**
 
 * .user file writing conflict with Web App project system #2389
-* Column removals did not remove unique constraints involved #2388
+* Column removal did not remove unique constraints involved #2388
+* Column removal did not remove foreign keys involved #2391
 
 # 2.6.287 + CLI x.1.220 (May 20, 2024)
 
