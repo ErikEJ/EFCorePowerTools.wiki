@@ -257,7 +257,7 @@ This only works for EF Core 7 and later projects.
 
 You can use [this extension](https://marketplace.visualstudio.com/items?itemName=bricelam.T4Language) for a better T4 editing experience.
 
-You can specify a single folder location for your templates in `efpt.config.json` like this (a relative path to the current project or a full path):
+You can specify a custom location for your `CodeTemplates` folder in `efpt.config.json` like this (a relative path to the current project or a full path):
 
 ```json
 "UseT4": true,
