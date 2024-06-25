@@ -9,9 +9,10 @@
 
 **Improvements**
 
+* **BREAKING** Migrations tool (preview) removed, see [docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool) #2348
+* Smoother typing and search in database object filter #2413
 * Script database DDL is now creating an idempotent script #2348
 * Disable stored procedure support for Postgres 10 or earlier #2362
-* **BREAKING** Migrations tool (preview) removed, see [docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool) #2348
 
 **Dependency updates**
 
