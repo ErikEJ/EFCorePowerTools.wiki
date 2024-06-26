@@ -6,6 +6,7 @@
 
 * Firebird EF Core 8 provider support added #2350
 * Add Refresh project menu item if project contains a single efpt.config.json file #2346
+* Korean (ko) localization added, thanks @KOZ39 @domicmeia @LocketGoma @utilForever @preco21 #2034
 
 **Improvements**
 
