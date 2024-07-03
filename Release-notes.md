@@ -14,6 +14,7 @@
 * Smoother typing and search in database object filter #2413
 * Script database DDL is now creating an idempotent script #2348
 * Disable stored procedure support for Postgres 10 or earlier #2362
+* Localized button texts moved to a .resx file #2378
 
 **Dependency updates**
 
