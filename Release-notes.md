@@ -4,8 +4,8 @@
 
 **New features**
 
-* Firebird EF Core 8 provider support added #2350
-* Postgres classic stored procedure (scalar function) mapping added #2395 #2338
+* Firebird EF Core 8 provider support added `+CLI` #2350
+* Postgres classic stored procedure (scalar function) mapping added `+CLI` #2395 #2338
 * Korean (ko) localization added, thanks @KOZ39 @domicmeia @LocketGoma @utilForever @preco21 #2034
 * Add Refresh project menu item if project contains a single efpt.config.json file #2346
 
@@ -14,7 +14,7 @@
 * **BREAKING** Migrations tool (preview) removed, see [docs](https://github.com/ErikEJ/EFCorePowerTools/wiki/Migrations-Tool) #2348
 * Smoother typing and search in database object filter #2413
 * Script database DDL is now creating an idempotent script #2348
-* Disable stored procedure support for Postgres 10 or earlier #2362
+* Disable stored procedure support for Postgres 10 or earlier `+CLI` #2362
 * Localized button texts moved to a .resx file #2378
 
 **Dependency updates**
