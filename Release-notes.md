@@ -19,9 +19,9 @@
 
 **Dependency updates**
 
-* Updated tools to EF Core 6.0.31 `+CLI`
+* Updated tools to EF Core 6.0.32 `+CLI`
 * Updated tools to EF Core 7.0.20 `+CLI`
-* Updated tools to EF Core 8.0.6 `+CLI`
+* Updated tools to EF Core 8.0.7 `+CLI`
 * DacFX updated to 162.3 `+CLI`
 * SDK build tools updated to 17.11 preview 1
 
