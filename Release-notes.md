@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.398 + CLI x.1.220 (July 14, 2024)
+
 **New features**
 
 * Firebird EF Core 8 provider support added `+CLI` #2350
