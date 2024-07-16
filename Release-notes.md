@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* SDK build tools updated to 17.11.141
 
 # 2.6.398 + CLI x.1.309 (July 14, 2024)
 
