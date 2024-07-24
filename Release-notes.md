@@ -6,6 +6,10 @@
 
 * SDK build tools updated to 17.11.141
 
+**Bug fixes**
+
+* `time` columns were not be excluded from mapping to TimeOnly when asked for `+CLI` #2436
+
 # 2.6.403 + CLI x.1.309 (July 14, 2024)
 
 **New features**
