@@ -8,7 +8,7 @@
 
 **Bug fixes**
 
-* `time` columns were not properly excluded from mapping with EF Core 8 `+CLI` #2436
+* `time` columns were not properly excluded from mapping to TimeOnly with EF Core 8 `+CLI` #2436
 
 # 2.6.403 + CLI x.1.309 (July 14, 2024)
 
