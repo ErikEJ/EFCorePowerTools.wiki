@@ -4,7 +4,7 @@
 
 **New features**
 
-* Scaffold a [Data API Builder](https://learn.microsoft.com/en-us/azure/data-api-builder/) configuration from a database #2393
+* Scaffold a [Data API Builder](https://learn.microsoft.com/en-us/azure/data-api-builder/) configuration from a database or .dacpac #2393
 
 **Dependency updates**
 
