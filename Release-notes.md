@@ -8,6 +8,7 @@
 
 **Dependency updates**
 
+* Oracle EF Core 6 and 8 providers updated to latest
 * SDK build tools updated to 17.11.141
 
 **Bug fixes**
