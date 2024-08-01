@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Scaffold a [Data API Builder](https://learn.microsoft.com/en-us/azure/data-api-builder/) configuration from a database #2393
+
 **Dependency updates**
 
 * SDK build tools updated to 17.11.141
