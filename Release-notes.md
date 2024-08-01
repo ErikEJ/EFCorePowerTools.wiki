@@ -11,6 +11,10 @@
 * Oracle EF Core 6 and 8 providers updated to latest
 * SDK build tools updated to 17.11.141
 
+**Improvements**
+
+* Support for MySQL added to `UseBoolPropertiesWithoutDefaultSql` `+CLI` #2443
+
 **Bug fixes**
 
 * `time` columns were not properly excluded from mapping to TimeOnly with EF Core 8 `+CLI` #2436
