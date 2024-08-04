@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.417 + CLI x.1.309 (August 4, 2024)
+
 **New features**
 
 * Scaffold a [Data API Builder](https://learn.microsoft.com/en-us/azure/data-api-builder/) configuration from a database or .dacpac #2393
