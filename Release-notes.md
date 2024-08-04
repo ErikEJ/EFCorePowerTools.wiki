@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.417 + CLI x.1.309 (August 4, 2024)
+# 2.6.417 + CLI x.1.330 (August 4, 2024)
 
 **New features**
 
