@@ -8,7 +8,7 @@
 
 **Improvements**
 
-* Some DAB improvements / breaking changes #2443
+* Some DAB improvements / breaking changes #2448
 
 # 2.6.417 + CLI x.1.330 (August 4, 2024)
 
