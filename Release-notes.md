@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.420 + CLI x.1.330 (August 12, 2024)
+
 **Improvements**
 
 * Some DAB improvements / breaking changes #2443
