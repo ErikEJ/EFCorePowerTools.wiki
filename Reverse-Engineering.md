@@ -185,6 +185,8 @@ BEGIN
 END
 ```
 
+If you use #temp tables in your stored procedure, and that prevents result set discovery, you can use the [tip here](https://github.com/ErikEJ/EFCorePowerTools/issues/539#issuecomment-2286376051) to "help" expose the result set shape.
+
 If result set discovery still fails, please let me know. 
 
 It is also possible to map the result of a stored procedure to a class (DbSet) (or any class with EF Core 8 or later) in your DbContext as follows:
