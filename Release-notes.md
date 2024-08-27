@@ -9,6 +9,7 @@
 **Bug fixes**
 
 * Support CDATA without N' prefix for comments in .dacpac `+CLI` #2475
+* Fix for Error: Could not open options file: dabbuilder #2459
 
 # 2.6.420 + CLI x.1.330 (August 12, 2024)
 
