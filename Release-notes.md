@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.437 + CLI x.1.330 (August 28, 2024)
+
 **Improvements**
 
 * Add SQL Formatter to EF Core Power Pack #2457
