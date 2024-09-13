@@ -4,7 +4,7 @@
 
 **Improvements**
 
-* Use defined default with .dacpac in EF Core 8 #2448
+* Use defined default with .dacpac in EF Core 8 #2478
 
 # 2.6.437 + CLI x.1.330 (August 28, 2024)
 
