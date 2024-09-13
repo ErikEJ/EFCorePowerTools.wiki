@@ -5,6 +5,7 @@
 **Improvements**
 
 * Use defined default with .dacpac in EF Core 8 #2478
+* Removed manual tools build steps, makes contributions much easier #2483 
 
 # 2.6.437 + CLI x.1.330 (August 28, 2024)
 
