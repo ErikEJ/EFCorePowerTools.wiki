@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* .dacpac reverse engineering now includes scalar and table valued functions #2393
+
 **Improvements**
 
 * Use defined default with .dacpac in EF Core 8 #2478
