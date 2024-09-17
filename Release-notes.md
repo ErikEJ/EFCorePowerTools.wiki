@@ -8,7 +8,7 @@
 * Removed manual tools build steps, makes contributions much easier #2483
 * EF Core 7 CLI tool and some EF Core 7 NuGet packages removed
 
-# 2.6.437 + CLI x.1.330 (August 28, 2024)
+# 2.6.437 + CLI x.1.343 (August 28, 2024)
 
 **Improvements**
 
