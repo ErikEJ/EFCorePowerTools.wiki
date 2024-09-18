@@ -7,7 +7,7 @@
 * EF Core 9 RC 1 modelling support
 * EF Core 9 RC 1 reverse engineering support `+CLI`
 * .dacpac reverse engineering now includes scalar and table valued functions `+CLI` #2393
-* DataVerse reverse engineering now supports keys `+CLI` #2516
+* Dataverse reverse engineering now supports keys `+CLI` #2516
 
 **Improvements**
 
