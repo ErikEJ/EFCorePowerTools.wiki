@@ -15,6 +15,10 @@
 * Removed manual tools build steps, makes contributions much easier #2483
 * EF Core 7 CLI tools and some EF Core 7 NuGet packages removed
 
+**Dependency updates**
+
+* DacFX updated to 162.4.92
+
 # 2.6.437 + CLI x.1.343 (August 28, 2024)
 
 **Improvements**
