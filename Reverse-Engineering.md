@@ -62,6 +62,8 @@ You can then choose which tables, views (and even SQL Server stored procedures a
 
 You can also exclude individual columns via the checkboxes in this dialog `CLI: excludedColumns` , and rename tables/views and their columns by pressing the F2 key. For an example of mapping enum values to a column by excluding the base column, [see this](https://github.com/ErikEJ/EFCorePowerTools/issues/572#issuecomment-725603917).
 
+You can also exclude indexes, for example to work around this [EF Core bug](https://github.com/dotnet/efcore/issues/11298) - add a list of ExcludedIndexes strings to your table object in efpt.config.json. `CLI: excludedIndexes`
+
 Notice that any changes you make in this dialog will be persisted in .config.json files in your project.
 
 ## Choose options
