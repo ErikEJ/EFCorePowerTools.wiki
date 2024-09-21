@@ -8,6 +8,7 @@
 * EF Core 9 RC 1 reverse engineering support `+CLI`
 * .dacpac reverse engineering now includes scalar and table valued functions `+CLI` #2393
 * Dataverse reverse engineering now supports keys `+CLI` #2516
+* Added the ability to exclude indexes from the discovered database model (SQL Server only) `+CLI` - thanks @jwyza-pi #2518 
 
 **Improvements**
 
