@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.486 + CLI x.1.391 (September 24, 2024)
+
 **New features**
 
 * EF Core 9 RC 1 modelling support
