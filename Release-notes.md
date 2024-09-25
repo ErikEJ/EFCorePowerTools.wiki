@@ -8,7 +8,7 @@
 
 **New features**
 
-* EF Core 9 RC 1 modelling support
+* EF Core 9 RC 1 modelling support `+CLI`
 * EF Core 9 RC 1 reverse engineering support `+CLI`
 * .dacpac reverse engineering now includes scalar and table valued functions `+CLI` #2393
 * Dataverse reverse engineering now supports keys `+CLI` #2516
@@ -16,7 +16,7 @@
 
 **Improvements**
 
-* Use defined default with .dacpac in EF Core 8 #2478
+* Use defined default with .dacpac in EF Core 8 `+CLI` #2478
 * Removed manual tools build steps, makes contributions much easier #2483
 * EF Core 7 CLI tools and some EF Core 7 NuGet packages removed
 
