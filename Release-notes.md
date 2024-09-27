@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
 
 # 2.6.497 + CLI x.1.391 (September 26, 2024)
 
