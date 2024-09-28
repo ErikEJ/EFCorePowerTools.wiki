@@ -4,7 +4,7 @@ Right click a project in Solution Explorer and select a tool:
 
 ## Data API Builder Scaffold (preview)
 
-This feature allows you to generate a .cmd file to run the [Data API Builder](https://learn.microsoft.com/azure/data-api-builder/overview) `dab` CLI tool to quickly configure a CRUD Web API with REST and GraphQL endpoints. Read more in [my blog post](https://erikej.github.io/dotnet/sqlserver/powertools/2024/08/05/powertools-dab.html)
+This feature allows you to generate a .cmd file to run the [Data API Builder](https://learn.microsoft.com/azure/data-api-builder/overview) `dab` CLI tool to quickly configure a CRUD Web API with REST and GraphQL endpoints. Read more in [my blog post](https://erikej.github.io/dotnet/sqlserver/powertools/2024/08/13/powertools-dab.html)
 
 ## Visualize Database Model
 
