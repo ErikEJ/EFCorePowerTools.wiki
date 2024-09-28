@@ -19,7 +19,3 @@ Right click a database connection in Server Explorer and select a tool:
 ## Analyze database (experimental)
 
 Runs T-SQL static code analysis against your SQL Server / Azure SQL database, and displays the results in html format. If you want to add this to a database project during build, follow the guide in [my blog post](https://erikej.github.io/dacfx/codeanalysis/sqlserver/2024/04/02/dacfx-codeanalysis.html). Thanks to the [SqlServer.Rules project](https://github.com/tcartwright/SqlServer.Rules) for sharing the building blocks for this feature.
-
-## Generate ER Diagram
-
-Generate a [Mermaid ER diagram](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) of your database. Requires the [Mermaid editor extension](https://marketplace.visualstudio.com/items?itemName=NeVeS.MermaidEditorForVisualStudio)
