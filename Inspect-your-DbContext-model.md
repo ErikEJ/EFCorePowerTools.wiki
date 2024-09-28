@@ -35,4 +35,4 @@ See [this](https://learn.microsoft.com/en-us/ef/core/cli/dotnet#other-target-fra
 
 ## Add AsDgml() extension method
 
-See [the dedicated readme](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Packages/ErikEJ.EntityFrameworkCore.DgmlBuilder/readme.md)
+See [the dedicated readme](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Nupkg/ErikEJ.EntityFrameworkCore.DgmlBuilder/readme.md)
