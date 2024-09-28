@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* EF Core 9 support for NodaTime with SQL Server added
+
 **Improvements**
 
 * Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
