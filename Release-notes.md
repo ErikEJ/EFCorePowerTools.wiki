@@ -5,6 +5,7 @@
 **New features**
 
 * EF Core 9 support for NodaTime with SQL Server added
+* Support the SDK style SQL projects added #2552
 
 **Improvements**
 
