@@ -12,6 +12,10 @@
 
 * Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
 
+**Bug fixes**
+
+* Made Mermaid diagram identifiers follow strict rules for allowed characters
+
 # 2.6.497 + CLI x.1.391 (September 26, 2024)
 
 **New features**
