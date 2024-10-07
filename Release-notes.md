@@ -4,6 +4,7 @@
 
 **New features**
 
+* ER diagram feature now allows you to pick objects to include #2558
 * Add support for reverse engineering from an Azure Data Explorer (ADX) SQL endpoint `+CLI` - thanks @barnuri #2557
 * Add EF Core 9 support for NodaTime with SQL Server
 * Add support the SDK style SQL projects #2552
