@@ -6,16 +6,21 @@
 
 * ER diagram feature now allows you to pick objects to include #2558
 * Add support for reverse engineering from an Azure Data Explorer (ADX) SQL endpoint `+CLI` - thanks @barnuri #2557
-* Add EF Core 9 support for NodaTime with SQL Server
+* Add EF Core 9 support for NodaTime with SQL Server `+CLI`
 * Add support the SDK style SQL projects #2552
 
 **Improvements**
 
 * Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
 
+**Dependency updates**
+
+* EF Core tools updated to latest release (6.0.35/8.0.10/9.0-rc2) `+CLI`
+* SDK build tools updated to 17.11.141
+
 **Bug fixes**
 
-* Made Mermaid diagram identifiers follow strict rules for allowed characters
+* Made Mermaid diagram identifiers follow strict rules for allowed characters `+CLI`
 
 # 2.6.497 + CLI x.1.391 (September 26, 2024)
 
