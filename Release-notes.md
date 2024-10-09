@@ -13,6 +13,7 @@
 **Improvements**
 
 * Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
+* Add support for multiple exclusion wildcards in CLI object filters `+CLI`- thanks @barnuri #2750
 
 **Dependency updates**
 
