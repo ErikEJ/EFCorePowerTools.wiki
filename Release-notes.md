@@ -22,6 +22,7 @@
 **Bug fixes**
 
 * Made Mermaid diagram identifiers follow strict rules for allowed characters `+CLI`
+* .dacpac table valued function result set discovery was broken #2573
 
 # 2.6.497 + CLI x.1.391 (September 26, 2024)
 
