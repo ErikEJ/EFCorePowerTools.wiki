@@ -16,13 +16,14 @@
 
 **Dependency updates**
 
-* EF Core tools updated to latest release (6.0.35/8.0.10/9.0-rc2) `+CLI`
+* EF Core tools updated to latest release (6.0.35/8.0.10) `+CLI`
 * SDK build tools updated to 17.11.141
 
 **Bug fixes**
 
 * Made Mermaid diagram identifiers follow strict rules for allowed characters `+CLI`
-* .dacpac table valued function result set discovery was broken #2573
+* .dacpac table valued function result set discovery was broken `+CLI` #2573
+* .dacpac support with EF Core 7 was broken #2574
 
 # 2.6.497 + CLI x.1.391 (September 26, 2024)
 
