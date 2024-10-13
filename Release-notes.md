@@ -5,7 +5,7 @@
 **New features**
 
 * ER diagram feature now allows you to pick objects to include #2558
-* ~~Add support for reverse engineering from an Azure Data Explorer (ADX) SQL endpoint `+CLI` - thanks @barnuri #2557~~
+* Add support for reverse engineering from an Azure Data Explorer (ADX) SQL endpoint `+CLI` - thanks @barnuri #2557
 * Add EF Core 9 support for NodaTime with SQL Server `+CLI`
 * Add support the SDK style SQL projects #2552
 
@@ -13,6 +13,7 @@
 
 * Warn if `UseDatabaseNames` is used together with efpt.renaming.json `+CLI` - thanks @jwyza-pi #2478
 * Add support for multiple exclusion wildcards in CLI object filters `+CLI`- thanks @barnuri #2750
+* MsBuild and .sqlprojx projects displayed same way a .sqlproj in database selection dialog #2562
 
 **Dependency updates**
 
