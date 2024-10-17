@@ -6,6 +6,10 @@
 
 * Support a custom name for the renaming file in the CLI `+CLI` #2579
 
+**Bug fixes**
+
+* Add proper T4 support to EF Core 9 CLI `+CLI` #2584
+
 # 2.6.577 + CLI x.1.463 (October 14, 2024)
 
 **New features**
