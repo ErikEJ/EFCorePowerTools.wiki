@@ -10,7 +10,7 @@
 **Bug fixes**
 
 * Add proper T4 support to EF Core 9 CLI `+CLI` #2584
-* Use schema names preview wa failing on Linux `+CLI` #2592
+* Use schema names preview was failing on Linux `+CLI` #2592
 
 # 2.6.577 + CLI x.1.463 (October 14, 2024)
 
