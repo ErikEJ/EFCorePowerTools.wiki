@@ -5,6 +5,7 @@
 **Improvements**
 
 * Support a custom name for the renaming file in the CLI `+CLI` #2579
+* Update json schema for CLI config to support VS `+CLI` #2593
 
 **Bug fixes**
 
