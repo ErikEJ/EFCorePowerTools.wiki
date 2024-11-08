@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Full support for EF Core 9 RTW
+* Ability to use t4 templates to split the DbContext into EntityTypeConfiguration files - currrently CLI only #2582
+
 **Improvements**
 
 * Support a custom name for the renaming file in the CLI `+CLI` #2579
