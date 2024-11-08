@@ -4,8 +4,8 @@
 
 **New features**
 
-* Full support for EF Core 9 RTW
-* Ability to use t4 templates to split the DbContext into EntityTypeConfiguration files - currrently CLI only #2582
+* Full support for EF Core 9 RTW `+CLI`
+* Ability to use t4 templates to split the DbContext into EntityTypeConfiguration files - currrently CLI only `+CLI` #2582
 
 **Improvements**
 
