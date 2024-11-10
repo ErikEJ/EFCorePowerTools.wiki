@@ -393,4 +393,3 @@ In addition to the options mentioned above, there are a couple of "global" optio
 - Discover multiple result sets from SQL stored procedures (preview) `CLI: code-generation/discover-multiple-stored-procedure-resultsets-preview`
 - Use alternate result set discovery - use sp_describe_first_result_set to retrieve stored procedure result sets `CLI: code-generation/use-alternate-stored-procedure-resultset-discovery`
 - Merge .dacpac files that depend on each other into a single file `CLI: code-generation/merge-dacpacs`
-- Set mappings based on all data types in use - set to false to prevent this
