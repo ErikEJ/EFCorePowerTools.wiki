@@ -117,7 +117,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Custom sub-namespace for entity classes (by default path will be used) (preview) `CLI: names/model-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitynamespace.md)
   * Optional subfolder path for DbContext class in the current project, or even a full path to anywhere on your disk `CLI: file-layout/output-dbcontext-path` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextpath.md)
   * Custom sub-namespace for DbContext class (by default path will be used) `CLI: names/dbcontext-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/contextnamespace.md)
-  * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview) `CLI: file-layout/split-dbcontext-preview` 
+  * Split DbContext into IEntityConfiguration classes in a Configurations folder below the DbContext (preview) `CLI: file-layout/split-dbcontext-preview`  **OBSOLETE**: the supported way of doing this will be via the new T4 template option, see below
   * Use schema folders for generated entity classes (experimental) `CLI: file-layout/use-schema-folders-preview`
   * Use schema namespaces for generated entity classes (experimental) `CLI: file-layout/use-schema-namespaces-preview`  
 
@@ -259,7 +259,7 @@ The tool includes other features, that makes it easy for you to use a .dacpac fi
 
 If you choose "Customize code using templates" and choose `C# - T4` the tool will add a CodeTemplates folder to your project, that contains an EFCore folder with DbContext.t4 and EntityType.t4 templates. The tool uses them to generate customizable context and entity classes.
 
-This only works for EF Core 7 and later projects.
+This only works for EF Core 8 and later projects.
 
 You can use [this extension](https://marketplace.visualstudio.com/items?itemName=bricelam.T4Language) for a better T4 editing experience.
 
@@ -281,6 +281,8 @@ If you have multiple template folders in your project with the same directory st
 For an example of adding Enum mappings, using comments in other places and replacing property names, see [the sample templates here](https://github.com/ErikEJ/EFCorePowerTools/tree/master/samples/CodeTemplates/EFCore)
 
 There are links to many other customization samples in [this issue](https://github.com/ErikEJ/EFCorePowerTools/issues/1499)
+
+To split your DbContext into EntityTypeConfiguration classes, use the `C# - T4 (DbContext split)` option. This will create Entity configuration files in a Configurations folder under your DbContext class.
 
 You can also choose to generate "POCO" classes for use with for example micro ORMs, by picking the `C# - T4 (POCO)` option.
 
