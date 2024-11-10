@@ -5,7 +5,7 @@
 **New features**
 
 * Full support for EF Core 9 RTW `+CLI`
-* Ability to use t4 templates to split the DbContext into EntityTypeConfiguration files - currrently CLI only `+CLI` #2582
+* Preview of ability to use t4 templates to split the DbContext into EntityTypeConfiguration files `+CLI` #2582 #2606
 
 **Improvements**
 
@@ -16,6 +16,7 @@
 
 * Add proper T4 support to EF Core 9 CLI `+CLI` #2584
 * Use schema names preview was failing on Linux `+CLI` #2592
+* Stored procedure and function DbContext name was not normalized `+CLI` #2608
 * Sproc and function result files were placed wrong with EF Core 9 `+CLI` #2603
 
 # 2.6.577 + CLI x.1.463 (October 14, 2024)
