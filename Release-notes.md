@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.632 + CLI x.1.517 (November 19, 2024)
+
 **New features**
 
 * Full support for EF Core 9 RTW `+CLI`
