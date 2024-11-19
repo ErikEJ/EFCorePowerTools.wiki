@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
+
 * TBD
 
 # 2.6.632 + CLI x.1.517 (November 19, 2024)
