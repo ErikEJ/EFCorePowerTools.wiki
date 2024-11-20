@@ -4,7 +4,7 @@
 
 **New features**
 
-* Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines=false' **BREAKING CHANGE**
+* Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines=false` **BREAKING CHANGE**
 
 **Improvements**
 
