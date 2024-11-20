@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines=false' **BREAKING CHANGE**
+
 **Improvements**
 
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
