@@ -233,13 +233,19 @@ using (var db = new NorthwindContext())
 
 To generate synchronous procedures signatures, you can set this option:
 
-`"UseAsyncStoredProcedureCalls": false`
+`"UseAsyncStoredProcedureCalls": false` (not available in the CLI)
 
 By default, to avoid runtime warnings, all decimal properties in the result set classes are decorated with a TypeName attribute, this can be disabled:
 
 `"UseDecimalDataAnnotationForSprocResult": false`
 
 `CLI: code-generation/use-decimal-data-annotation-for-sproc-results`
+
+To use names directly from the database objects, you can set this option:
+
+`"UseDatabaseNamesForRoutines": true` 
+
+`CLI: code-generation/use-database-names-for-routines`
 
 ## SQL Server Database project (.dacpac) mapping
 
