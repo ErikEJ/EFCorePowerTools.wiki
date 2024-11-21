@@ -10,6 +10,10 @@
 
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
 
+**Dependency updates**
+
+* Added Sqlite NodaTime support for EF Core 9 `+CLI`
+
 # 2.6.632 + CLI x.1.517 (November 19, 2024)
 
 **New features**
