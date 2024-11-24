@@ -4,6 +4,7 @@
 
 **New features**
 
+* Added ability to launch Data API Builder from the context menu of dad-config.json #2635
 * Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines=false` **BREAKING** - revert by setting to `true` `+CLI` #2623
 
 **Improvements**
@@ -13,6 +14,11 @@
 **Dependency updates**
 
 * Added Sqlite NodaTime support for EF Core 9 `+CLI`
+* Added Schema Compare support for EF Core 9
+
+**Bug fixes**
+
+* Index exclusion was not working in the VS extension and for a .dacpac #2640
 
 # 2.6.632 + CLI x.1.517 (November 19, 2024)
 
