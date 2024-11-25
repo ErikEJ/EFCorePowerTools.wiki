@@ -4,7 +4,7 @@
 
 **New features**
 
-* Added ability to launch Data API Builder from the context menu of dad-config.json #2635
+* Added ability to launch Data API Builder from the context menu of `dab-config.json` #2635
 * Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines=false` **BREAKING** - revert by setting to `true` `+CLI` #2623
 
 **Improvements**
