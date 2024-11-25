@@ -10,6 +10,7 @@
 **Improvements**
 
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
+* Make DAB entity type names more unique
 
 **Dependency updates**
 
