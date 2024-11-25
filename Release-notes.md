@@ -18,7 +18,7 @@
 
 **Bug fixes**
 
-* Index exclusion was not working in the VS extension and for a .dacpac #2640
+* Index exclusion was not working in the VS extension and for a .dacpac `+CLI` #2640
 
 # 2.6.632 + CLI x.1.517 (November 19, 2024)
 
