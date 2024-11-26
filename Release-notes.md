@@ -9,6 +9,7 @@
 
 **Improvements**
 
+* If a UI hint is available, do not preselect any connection if the UI hint cannot be found #2647
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
 * Make DAB entity type names more unique
 
