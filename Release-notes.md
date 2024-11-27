@@ -10,6 +10,7 @@
 **Improvements**
 
 * If a UI hint is present, do not preselect any connection if the UI hint cannot be found #2647
+* Show a warning message box if any issues are encountered during reverse engineering
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
 * Make DAB entity type names more unique
 
