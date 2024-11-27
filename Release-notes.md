@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.694 + CLI x.1.573 (November 27, 2024)
+
 **New features**
 
 * Added ability to start Data API Builder from the context menu of `dab-config.json` #2635
