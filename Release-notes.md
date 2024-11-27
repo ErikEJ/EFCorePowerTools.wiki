@@ -16,9 +16,9 @@
 **Dependency updates**
 
 * Added Sqlite NodaTime support for EF Core 9 `+CLI`
-* Added Schema Compare support for EF Core 9
 * Update DacFX to 162.5 `+CLI`
-
+* Added Schema Compare support for EF Core 9
+* Added Handlebars support for EF Core 9
 
 **Bug fixes**
 
