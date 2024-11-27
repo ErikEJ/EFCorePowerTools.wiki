@@ -4,12 +4,12 @@
 
 **New features**
 
-* Added ability to launch Data API Builder from the context menu of `dab-config.json` #2635
+* Added ability to start Data API Builder from the context menu of `dab-config.json` #2635
 * Added support for proper naming of routines and routine results: `UseDatabaseNamesForRoutines: false` - defaults to current behaviour: `true` `+CLI` #2623
 
 **Improvements**
 
-* If a UI hint is available, do not preselect any connection if the UI hint cannot be found #2647
+* If a UI hint is present, do not preselect any connection if the UI hint cannot be found #2647
 * Allow passing null as OutParameter value when calling stored procedure `+CLI` #2619
 * Make DAB entity type names more unique
 
