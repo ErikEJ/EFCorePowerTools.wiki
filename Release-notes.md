@@ -25,6 +25,7 @@
 
 * Index exclusion was not working in the VS extension and for a .dacpac `+CLI` #2640
 * DbContext name in functions and stored procedures DbContext had wrong casing #2644
+* Reverted Oracle provider update, it was causing hangs #2668
 
 # 2.6.632 + CLI x.1.517 (November 19, 2024)
 
