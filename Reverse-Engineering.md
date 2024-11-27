@@ -241,9 +241,9 @@ By default, to avoid runtime warnings, all decimal properties in the result set 
 
 `CLI: code-generation/use-decimal-data-annotation-for-sproc-results`
 
-To use names directly from the database objects, you can set this option:
+To use better names than directly from the database objects, you can set this option:
 
-`"UseDatabaseNamesForRoutines": true` 
+`"UseDatabaseNamesForRoutines": false` 
 
 `CLI: code-generation/use-database-names-for-routines`
 
