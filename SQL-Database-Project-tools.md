@@ -1,4 +1,4 @@
-The SQL Database Project tools are a set of tools to enhance your development experience with SQL Database Projects in Visual Studio. In addition to the traditional SQL Database Project (.sqlproj) projects, projects based on the [MSBuild.SDK.SqlProj](https://github.com/rr-wfm/MSBuild.Sdk.SqlProj) and the [Microsoft.Build.Sql](https://github.com/microsoft/DacFx) SDKs are supported.
+The SQL Database Project tools are a set of tools to enhance your development experience with SQL Database Projects in Visual Studio. In addition to the traditional SQL Database Project _.sqlproj_ projects, also projects based on the [MSBuild.SDK.SqlProj](https://github.com/rr-wfm/MSBuild.Sdk.SqlProj) and the [Microsoft.Build.Sql](https://github.com/microsoft/DacFx) SDKs are supported.
 
 Right click the SQL Database Project in Solution Explorer and select a tool:
 
