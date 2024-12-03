@@ -5,6 +5,11 @@
 **Dependency updates**
 
 * Updated SchemaCompare to 8.2.0
+* Add [StringLength] attribute to result classes if using DataAnnotationsForDecimal
+
+**Bug fixes**
+
+* DataAnnotationsForDecimal was not respected in function results
 
 # 2.6.698 + CLI x.1.573 (November 28, 2024)
 
