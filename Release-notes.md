@@ -9,6 +9,7 @@
 **Dependency updates**
 
 * Updated SchemaCompare to 8.2.0
+* Final update of the EF Core 6 reveng tools
 
 **Bug fixes**
 
