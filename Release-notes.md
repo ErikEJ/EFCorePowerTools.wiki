@@ -2,10 +2,13 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Add [StringLength] attribute to result classes when `UseDecimalDataAnnotationForSprocResult=true` `+CLI`
+
 **Dependency updates**
 
 * Updated SchemaCompare to 8.2.0
-* Add [StringLength] attribute to result classes when `UseDecimalDataAnnotationForSprocResult=true` `+CLI`
 
 **Bug fixes**
 
