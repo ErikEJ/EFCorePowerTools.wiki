@@ -5,6 +5,7 @@
 **New features**
 
 * Add [StringLength] attribute to result classes when `UseDecimalDataAnnotationForSprocResult=true` `+CLI`
+* Add EF Core 9 support for Oracle
 * Make it clear that EF Core 6 and EF Core 7 are unsupported 
 
 **Dependency updates**
