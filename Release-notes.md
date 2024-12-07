@@ -5,9 +5,9 @@
 **New features**
 
 * Add [StringLength] attribute to result classes when `UseDecimalDataAnnotationForSprocResult=true` `+CLI`
-* Add EF Core 9 support for Oracle
+* Add EF Core 9 support for Oracle `+CLI`
 * Make it clear that EF Core 6 and EF Core 7 are unsupported
-* Major improvements to DataVerse reverse engineering by using DataVerse metadata #2535
+* Major improvements to DataVerse reverse engineering by using DataVerse metadata - thanks @MarkMpn `+CLI` #2535
 
 **Dependency updates**
 
