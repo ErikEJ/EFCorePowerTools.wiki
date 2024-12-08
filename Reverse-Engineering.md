@@ -1,6 +1,6 @@
 # Requirements
 
-Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) (for EF Core 6 or 7) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (for EF Core 8) runtime.
+Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) (for EF Core 6 **unsupported**) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (for EF Core 8 and 9) runtime.
 
 If you do not use Visual Studio, a cross platform dotnet tool for reverse engineering is available, more information [here](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md)
 
@@ -24,7 +24,7 @@ Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`
 
 ## Choose data source
 
-Connect to SQL Server 2012 or later, Azure SQL DB (also MFA login), SQLite, PostgreSQL, MySQL, Firebird or Oracle, a SQL Server Database project or a .dacpac file:
+Connect to SQL Server 2012 or later, Azure SQL DB (also MFA login), SQLite, PostgreSQL, MySQL, Firebird, Oracle or Snowflake, a SQL Database project or a .dacpac file:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
 
@@ -40,7 +40,7 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.
 
 To use **FireBird**, install the [BlackbirdSql DDEX and SqlEditor for Firebird](https://marketplace.visualstudio.com/items?itemName=BlackbirdSql.BlackbirdSqlVisualStudioDdex).
 
-To use **MySQL**, use a custom connection as described below.
+To use **MySQL** or *Snowflake**, use a custom connection as described below.
 
 To use a **.dacpac**, the tool will list any .dacpac files and Database projects found in your solution. You can also choose an additional .dacpac file from disk.
 
@@ -48,7 +48,7 @@ You can also target another EF Core version from this dialog.
 
 ### Custom connections
 
-You can use the drop-down button to add custom data sources, for **MySQL**, that does not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
+You can use the drop-down button to add custom data sources, for **MySQL** and **Snowflake**, that do not have a proper or current DDEX provider. The connections created with this dialog are stored securely in [Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng5.png)
 
