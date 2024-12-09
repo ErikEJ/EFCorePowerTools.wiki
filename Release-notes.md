@@ -8,12 +8,12 @@
 
 **New features**
 
-* Add EF Core 8 support for Snowflake #2704
+* Add EF Core 8 support for Snowflake `+CLI` #2704
 * Add EF Core 9 support for Oracle `+CLI`
 * Major improvements to Dataverse reverse engineering by using Dataverse metadata - thanks @MarkMpn `+CLI` #2535
+* Make it clear that EF Core 6 and EF Core 7 are unsupported `+CLI`
+* Removed support for targeting EF Core 7 `+CLI` **BREAKING**
 * Add [StringLength] attribute to result classes when `UseDecimalDataAnnotationForSprocResult=true` `+CLI`
-* Make it clear that EF Core 6 and EF Core 7 are unsupported
-* Removed support for targeting EF Core 7 **BREAKING**
 
 **Dependency updates**
 
