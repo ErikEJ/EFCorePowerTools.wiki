@@ -64,6 +64,18 @@ You can also exclude individual columns via the checkboxes in this dialog `CLI: 
 
 You can also exclude indexes (SQL Server only), for example to work around this [EF Core bug](https://github.com/dotnet/efcore/issues/11298) - add a list of ExcludedIndexes strings to your table object in `efpt.config.json`. `CLI: excludedIndexes`
 
+Sample:
+
+```json
+{
+   "Name": "[dbo].[my_table]",
+   "ObjectType": 0,
+   "ExcludedIndexes": [
+       "IX_name_of_the_index"
+   ]
+}
+```
+
 Notice that any changes you make in this dialog will be persisted in .config.json files in your project.
 
 ## Choose options
