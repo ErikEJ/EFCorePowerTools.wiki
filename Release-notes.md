@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Add EF Core 9 support for MySql `+CLI`
+
 **Bug fixes**
 
 * Using T4 Context Splitting when the entity has "Configuration" at the end of the name, incorrectly moves file `+CLI` #2724
