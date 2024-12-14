@@ -12,6 +12,8 @@
 
 **Bug fixes**
 
+* Lower case parameter identifiers in stored proc DbContext `+CLI` #2730
+* Support all documented connection string changes for MDS #2722
 * Using T4 Context Splitting when the entity has "Configuration" at the end of the name, incorrectly moves file `+CLI` #2724
 
 # 2.6.750 + CLI x.1.624 (December 9, 2024)
