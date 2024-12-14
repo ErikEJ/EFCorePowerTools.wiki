@@ -370,6 +370,8 @@ For an example demonstrating how to override casing and being compatible with so
 
 For an example of a programmatic approach to create the efpt.renaming.json file, see [this](https://gist.github.com/hastarin/7e61d262171a73ec95fe938abf729085)
 
+For an example of a programmatic approach to create the efpt.renaming.json and table list from an EDMX (EF 6 Classic) file, see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1331#issuecomment-2541640864)
+
 For an example of a SQL based approach to create the efpt.renaming.json file see [this](https://github.com/ErikEJ/EFCorePowerTools/issues/1222#issuecomment-998256869)
 
 You can also do custom replacement of names using regular expressions, see [this](https://github.com/ErikEJ/EFCorePowerTools/pull/496#issue-482834979) and [this](https://github.com/ErikEJ/EFCorePowerTools/issues/553#issuecomment-721050385)
