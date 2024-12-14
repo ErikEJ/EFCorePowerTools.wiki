@@ -6,6 +6,10 @@
 
 * Add EF Core 9 support for MySql `+CLI`
 
+**Improvements**
+
+* Make stored procedure result property parsing more robust `+CLI` #2727 #2729
+
 **Bug fixes**
 
 * Using T4 Context Splitting when the entity has "Configuration" at the end of the name, incorrectly moves file `+CLI` #2724
