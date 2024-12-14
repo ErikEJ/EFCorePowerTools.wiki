@@ -12,7 +12,7 @@
 
 **Bug fixes**
 
-* Lower case parameter identifiers in stored proc DbContext `+CLI` #2730
+* Use lower case parameter identifiers in stored proc DbContext `+CLI` #2730
 * Support all documented connection string changes for MDS #2722
 * Using T4 Context Splitting when the entity has "Configuration" at the end of the name, incorrectly moves file `+CLI` #2724
 
