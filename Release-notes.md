@@ -11,7 +11,7 @@
 **Improvements**
 
 * Make stored procedure result property parsing more robust `+CLI` #2727 #2729
-* List less .dacpac files in dropdown and make SDK SQL Projects more first citizen
+* List less .dacpac files in dropdown and make SDK SQL Projects more first class citizen
 
 **Bug fixes**
 
