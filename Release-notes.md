@@ -4,12 +4,14 @@
 
 **New features**
 
+* Support for Edit and Refresh of CLI config file in VS extension #2736
 * Add EF Core 9 support for MySql `+CLI`
 * Add EF Core 9 support for Firebird `+CLI`
 
 **Improvements**
 
 * Make stored procedure result property parsing more robust `+CLI` #2727 #2729
+* List less .dacpac files in dropdown
 
 **Bug fixes**
 
