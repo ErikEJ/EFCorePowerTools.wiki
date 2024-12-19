@@ -12,6 +12,7 @@
 
 * Make stored procedure result property parsing more robust `+CLI` #2727 #2729
 * List less .dacpac files in dropdown and make SDK SQL Projects more first class citizen
+* Support money data type in DataAnnotiation for stored procedure results to avoid warnings `+CLI` #2746
 
 **Bug fixes**
 
