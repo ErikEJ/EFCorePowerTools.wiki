@@ -7,6 +7,7 @@
 * Support for Edit and Refresh of CLI config file in VS extension #2736
 * Add EF Core 9 support for MySql `+CLI`
 * Add EF Core 9 support for Firebird `+CLI`
+* Add ability to make stored procedure and function classes internal - `+CLI` - thanks @jwyza-pi #2741
 
 **Improvements**
 
