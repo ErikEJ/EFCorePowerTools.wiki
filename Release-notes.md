@@ -15,6 +15,10 @@
 * List less .dacpac files in dropdown and make SDK SQL Projects more first class citizen
 * Support money data type in DataAnnotiation for stored procedure results to avoid warnings `+CLI` #2746
 
+**Dependency updates**
+
+* EF Core tools updated to latest release (8.0.11/9.0.1) `+CLI`
+
 **Bug fixes**
 
 * Use lower case parameter identifiers in stored proc DbContext `+CLI` #2730
