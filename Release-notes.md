@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.820 + CLI x.1.688 (January 15, 2025)
+
 **New features**
 
 * Support for Edit and Refresh of CLI config file in VS extension #2736
