@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* MySQL was not working with EF Core 9 `+CLI` #2781
 
 # 2.6.820 + CLI x.1.688 (January 15, 2025)
 
