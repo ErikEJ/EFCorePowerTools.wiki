@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* **Reverse Engineer Wizard UI** - better feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+
 **Bug fixes**
 
 * MySQL was not working with EF Core 9 `+CLI` #2781
