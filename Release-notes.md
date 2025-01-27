@@ -4,7 +4,9 @@
 
 **New features**
 
-* **Reverse Engineer Wizard UI** - better feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+* **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+
+* EF Core 9 support for Snowflake `+CLI`
 
 **Bug fixes**
 
