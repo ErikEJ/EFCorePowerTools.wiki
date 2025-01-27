@@ -11,6 +11,7 @@
 **Bug fixes**
 
 * MySQL was not working with EF Core 9 `+CLI` #2781
+* Reading a CLI config file from the VS extension crashed - feature removed for now **BREAKING**
 
 # 2.6.820 + CLI x.1.688 (January 15, 2025)
 
