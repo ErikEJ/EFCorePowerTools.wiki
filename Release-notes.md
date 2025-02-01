@@ -2,13 +2,13 @@
 
 # vNext (Daily build)
 
-* TBD
-
-# 2.6.874 + CLI x.1.731 (February 1, 2025)
-
 **New features**
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+
+# 2.6.879 + CLI x.1.731 (February 1, 2025)
+
+**New features**
 
 * EF Core 9 support for Snowflake `+CLI`
 
