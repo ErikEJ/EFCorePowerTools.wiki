@@ -6,6 +6,10 @@
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
 
+**Bug fixes**
+
+* Dacpac html report was broken, and now fixed
+
 # 2.6.879 + CLI x.1.731 (February 1, 2025)
 
 **New features**
