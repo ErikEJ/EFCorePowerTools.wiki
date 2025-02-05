@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Add option to CLI to output  more info, initially a list of the generated files `+CLI` #2831
+
 # 2.6.893 + CLI x.1.731 (February 1, 2025)
 
 **New features**
