@@ -5,6 +5,7 @@
 **New features**
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+* Added ability to map computed columns in a .dacpac by creating a similar named table type with the correct data types
 
 **Bug fixes**
 
