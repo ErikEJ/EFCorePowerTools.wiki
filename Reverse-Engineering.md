@@ -40,7 +40,7 @@ To use **Oracle**, install the [Oracle Visual Studio Tools](https://marketplace.
 
 To use **FireBird**, install the [BlackbirdSql DDEX and SqlEditor for Firebird](https://marketplace.visualstudio.com/items?itemName=BlackbirdSql.BlackbirdSqlVisualStudioDdex).
 
-To use **MySQL** or *Snowflake**, use a custom connection as described below.
+To use **MySQL** or **Snowflake**, use a custom connection as described below.
 
 To use a **.dacpac**, the tool will list any .dacpac files and Database projects found in your solution. You can also choose an additional .dacpac file from disk.
 
