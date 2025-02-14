@@ -6,7 +6,7 @@
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
 
-# 2.6.90x + CLI x.1.731 (February 14, 2025)
+# 2.6.91 + CLI x.1.761 (February 14, 2025)
 
 **New features**
 
