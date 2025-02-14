@@ -10,16 +10,13 @@
 
 **New features**
 
-* Add option to CLI to output  more info, initially a list of the generated files `+CLI` #2831
+* Add option to CLI to output more info, initially a list of the generated files `+CLI` #2831
 
 **Bug fixes**
 
 * .dacpac diagrams were broken for a .dacpac with reference to other .dacpacs `+CLI` #2835
 
 # 2.6.893 + CLI x.1.731 (February 5, 2025)
-
-**New features**
-
 
 **Bug fixes**
 
