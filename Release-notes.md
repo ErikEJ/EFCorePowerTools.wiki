@@ -16,7 +16,7 @@
 
 * .dacpac diagrams were broken for a .dacpac with reference to other .dacpacs `+CLI` #2835
 
-# 2.6.893 + CLI x.1.731 (February 1, 2025)
+# 2.6.893 + CLI x.1.731 (February 5, 2025)
 
 **New features**
 
