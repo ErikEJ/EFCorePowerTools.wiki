@@ -4,6 +4,12 @@
 
 **New features**
 
+* **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+
+# 2.6.90x + CLI x.1.731 (February 14, 2025)
+
+**New features**
+
 * Add option to CLI to output  more info, initially a list of the generated files `+CLI` #2831
 
 **Bug fixes**
@@ -14,7 +20,6 @@
 
 **New features**
 
-* **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
 
 **Bug fixes**
 
