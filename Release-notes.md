@@ -7,6 +7,10 @@
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
 * Enable generating an "empty" DbContext using CLI `+CLI` #2849
 
+**Improvements**
+
+* Improve CLI provider detection for .dacpac files `+CLI` #2861
+
 **Bug fixes**
 
 * Fix error when excluding columns in CLI #2853
