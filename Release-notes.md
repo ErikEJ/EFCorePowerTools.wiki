@@ -14,6 +14,7 @@
 **Bug fixes**
 
 * Fix error when excluding columns in CLI `CLI` #2853
+* Fix .dacpac stored procedure mapping issues `CLI` #2870
 
 # 2.6.91 + CLI x.1.761 (February 14, 2025)
 
