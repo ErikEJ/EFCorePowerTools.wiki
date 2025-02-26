@@ -9,7 +9,9 @@
 
 **Improvements**
 
+* Improve default root namespace to a proper C# identifier `+CLI` #2884
 * Improve CLI provider detection for .dacpac files `CLI` #2861
+
 
 **Bug fixes**
 
