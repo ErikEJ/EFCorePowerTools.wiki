@@ -19,7 +19,7 @@
 **Bug fixes**
 
 
-* T4 split template was broken with many to many tables `CLI` 
+* T4 split template was broken with many to many tables `+CLI` 
 * Fix error when excluding columns in CLI `CLI` #2853
 * Fix .dacpac stored procedure mapping issues `+CLI` #2870
 * Fix localization issue in Reverse engineering https://github.com/dotnet/efcore/issues/35654 `+CLI` #2874
