@@ -5,6 +5,7 @@
 **New features**
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
+* EF Core Power Pack now support ARM64 #2845
 * Enable generating an "empty" DbContext using CLI `CLI` #2849
 
 **Improvements**
