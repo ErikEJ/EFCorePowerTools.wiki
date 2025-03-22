@@ -4,8 +4,8 @@
 
 **New features**
 
-* **Reverse Engineer Wizard UI (preview)** - better more visible feedback, run multiple code gens in same session, more natural approach - thanks @BillKrat #2626
-* EF Core Power Pack now support ARM64 #2845
+* **Reverse Engineer Wizard UI (preview)** - better more visible feedback, multiple code generation runs in same session, more natural approach - thanks @BillKrat #2626
+* EF Core Power Pack now supports ARM64 #2845
 * Enable generating an "empty" DbContext using CLI `CLI` #2849
 
 **Improvements**
@@ -15,10 +15,9 @@
 
 **Dependency updates**
 
-* EF Core tools updated to latest release (8.0.13/9.0.2) `+CLI`
+* EF Core tools updated to latest release (8.0.14/9.0.3) `+CLI`
 
 **Bug fixes**
-
 
 * T4 split template was broken with many to many tables `+CLI` 
 * Fix error when excluding columns in CLI `CLI` #2853
