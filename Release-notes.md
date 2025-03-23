@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TDB 
+
+# 2.6.957 + CLI x.1.xxx (March 23, 2025)
+
 **New features**
 
 * **Reverse Engineer Wizard UI (preview)** - better more visible feedback, multiple code generation runs in same session, more natural approach - thanks @BillKrat #2626
@@ -24,7 +28,7 @@
 * Fix .dacpac stored procedure mapping issues `+CLI` #2870
 * Fix localization issue in Reverse engineering https://github.com/dotnet/efcore/issues/35654 `+CLI` #2874
 
-# 2.6.91 + CLI x.1.761 (February 14, 2025)
+# 2.6.911 + CLI x.1.761 (February 14, 2025)
 
 **New features**
 
