@@ -4,7 +4,7 @@
 
 * TDB 
 
-# 2.6.957 + CLI x.1.802 (March 23, 2025)
+# 2.6.961 + CLI x.1.806 (March 25, 2025)
 
 **New features**
 
