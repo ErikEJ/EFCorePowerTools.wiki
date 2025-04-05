@@ -4,7 +4,7 @@
 
 **New features**
 
-* SQL Server scalar functions are not directly callable from the DbContext - thanks @JanRomero #2921
+* SQL Server scalar functions without parameters are now directly callable from the DbContext - thanks @JanRomero #2921
 
 
 # 2.6.961 + CLI x.1.806 (March 25, 2025)
