@@ -6,6 +6,9 @@
 
 * SQL Server scalar functions without parameters are now directly callable from the DbContext - thanks @JanRomero #2921
 
+**Bug fixes**
+
+* PostgresSQL `date` was not mapped to DateOnly when asked for #2935 `+CLI` 
 
 # 2.6.961 + CLI x.1.806 (March 25, 2025)
 
