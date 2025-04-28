@@ -8,7 +8,8 @@
 
 **Bug fixes**
 
-* PostgresSQL `date` was not mapped to DateOnly when asked for #2935 `+CLI` 
+* PostgresSQL `date` was not mapped to DateOnly when asked for #2935 `+CLI`
+* .dacpac stored procedure result set mapping was broken `+CLI` #2945 
 
 # 2.6.961 + CLI x.1.806 (March 25, 2025)
 
