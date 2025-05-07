@@ -5,6 +5,7 @@
 **New features**
 
 * SQL Server scalar functions without parameters are now directly callable from the DbContext - thanks @JanRomero #2921
+* Allow reverse engineeering with .NET 10 projects
 
 **Bug fixes**
 
