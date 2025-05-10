@@ -7,9 +7,15 @@
 * SQL Server scalar functions without parameters are now directly callable from the DbContext - thanks @JanRomero #2921
 * Allow reverse engineeering with .NET 10 projects
 
+**Improvements**
+
+* Improve .dacpac fidelity compared to live database `+CLI` #2956 #2957
+* Improve CLI provider detection for .dacpac files `CLI` #2861
+
+
 **Bug fixes**
 
-* PostgresSQL `date` was not mapped to DateOnly when asked for #2935 `+CLI`
+* PostgreSQL `date` was not mapped to DateOnly when asked for #2935 `+CLI`
 * .dacpac stored procedure result set mapping was broken `+CLI` #2945
 * Reverse engineer wizard caused VS crash if no connection was selected when pressing Next #2931
 
