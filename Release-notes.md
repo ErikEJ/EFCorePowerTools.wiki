@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.994 + CLI x.1.834 (May 14, 2025)
+
 **New features**
 
 * SQL Server scalar functions without parameters are now directly callable from the DbContext - thanks @JanRomero #2921
