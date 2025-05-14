@@ -12,6 +12,9 @@
 * Improve .dacpac fidelity compared to live database `+CLI` #2956 #2957
 * Improve CLI provider detection for .dacpac files `CLI` #2861
 
+**Dependency updates**
+
+* EF Core tools updated to latest release (8.0.16/9.0.5) `+CLI`
 
 **Bug fixes**
 
