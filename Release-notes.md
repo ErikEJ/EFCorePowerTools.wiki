@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* Oracle providers updated to x.23.80 `+CLI`
 
 # 2.6.999 + CLI x.1.834 (May 15, 2025)
 
