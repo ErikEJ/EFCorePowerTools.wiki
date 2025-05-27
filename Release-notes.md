@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Support VS 18
+
 **Dependency updates**
 
 * Oracle providers updated to x.23.80 `+CLI`
