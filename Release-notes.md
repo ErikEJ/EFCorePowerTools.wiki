@@ -10,6 +10,10 @@
 
 * Oracle providers updated to x.23.80 `+CLI`
 
+**Bug fixes**
+
+* "Merge dacpacs" was broken in CLI #2996 `+CLI`
+
 # 2.6.999 + CLI x.1.834 (May 15, 2025)
 
 **New features**
