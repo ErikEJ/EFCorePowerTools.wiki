@@ -9,6 +9,7 @@
 **Dependency updates**
 
 * Oracle providers updated to x.23.80 `+CLI`
+* Update some dependencies `+CLI`
 
 **Bug fixes**
 
