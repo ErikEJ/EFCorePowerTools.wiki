@@ -9,6 +9,7 @@
 **Dependency updates**
 
 * Oracle providers updated to x.23.80 `+CLI`
+* EF Core tools updated to latest release (8.0.17/9.0.6) `+CLI`
 * Update some dependencies `+CLI`
 
 **Bug fixes**
