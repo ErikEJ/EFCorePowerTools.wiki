@@ -10,6 +10,7 @@
 
 * Oracle providers updated to x.23.80 `+CLI`
 * EF Core tools updated to latest release (8.0.17/9.0.6) `+CLI`
+* Use latest preview of M.D.S`+CLI`
 * Update some dependencies `+CLI`
 
 **Bug fixes**
