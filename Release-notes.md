@@ -17,6 +17,7 @@
 **Bug fixes**
 
 * "Merge dacpacs" was broken in CLI #2996 `+CLI`
+* Support for database projects was broken in Wizard #3010
 
 # 2.6.999 + CLI x.1.834 (May 15, 2025)
 
