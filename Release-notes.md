@@ -5,6 +5,7 @@
 **New features**
 
 * Support VS 18
+* Add most recent version stamp to config file #3010
 
 **Dependency updates**
 
