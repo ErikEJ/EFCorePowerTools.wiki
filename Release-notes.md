@@ -11,6 +11,11 @@
 * Support for VS 18
 * Add most recent version stamp to config file #3010
 
+**Improvements**
+
+* Wizard is now the default experience
+
+
 **Dependency updates**
 
 * Oracle providers updated to x.23.90 `+CLI`
