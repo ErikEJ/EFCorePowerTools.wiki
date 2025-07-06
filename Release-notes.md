@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1031 + CLI x.1.834 (July 6, 2025)
+# 2.6.1031 + CLI x.1.869 (July 6, 2025)
 
 **New features**
 
