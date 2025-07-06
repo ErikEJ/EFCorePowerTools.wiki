@@ -2,16 +2,20 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1031 + CLI x.1.834 (July 6, 2025)
+
 **New features**
 
-* Support VS 18
+* Support for VS 18
 * Add most recent version stamp to config file #3010
 
 **Dependency updates**
 
 * Oracle providers updated to x.23.90 `+CLI`
 * EF Core tools updated to latest release (8.0.17/9.0.6) `+CLI`
-* Use latest preview of M.D.S`+CLI`
+* Use latest preview of M.D.S `+CLI`
 * Update some dependencies `+CLI`
 
 **Bug fixes**
