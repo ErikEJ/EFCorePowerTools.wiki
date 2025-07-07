@@ -2,7 +2,11 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Support TsQuery data type with Postgres (mapping to string) #2995 `+CLI`
+
+* Wizard is now the default experience
 
 # 2.6.1031 + CLI x.1.869 (July 6, 2025)
 
@@ -14,7 +18,6 @@
 **Improvements**
 
 * Wizard is now the default experience
-
 
 **Dependency updates**
 
