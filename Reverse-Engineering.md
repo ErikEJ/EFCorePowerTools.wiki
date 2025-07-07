@@ -26,7 +26,7 @@ Or right click the project and select `EF Core Power Tools` - `Reverse Engineer`
 
 Connect to SQL Server 2012 or later, Azure SQL DB (also MFA login), SQLite, PostgreSQL, MySQL, Firebird, Oracle or Snowflake, a SQL Database project or a .dacpac file:
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/wiz1.png)
 
 You can remove unwanted database connections from this dropdown by clicking the :heavy_minus_sign: button.
 
@@ -54,11 +54,7 @@ You can use the drop-down button to add custom data sources, for **MySQL** and *
 
 ## Choose database objects
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4small.png)
-
-You can then choose which tables, views (and even SQL Server stored procedures and functions) to include in your model. If you are adding or removing items, make sure to select **all** the items that you want to be part of your DbContext in this dialog.
-
-![](https://user-images.githubusercontent.com/4169187/101766977-df1ae100-3ae3-11eb-864a-2bc4d010a81b.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/wiz2.png)
 
 You can also exclude individual columns via the checkboxes in this dialog `CLI: excludedColumns` , and rename tables/views and their columns by pressing the F2 key. For an example of mapping enum values to a column by excluding the base column, [see this](https://github.com/ErikEJ/EFCorePowerTools/issues/572#issuecomment-725603917).
 
@@ -82,7 +78,7 @@ Notice that any changes you make in this dialog will be persisted in .config.jso
 
 ## Choose options
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
+![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/wiz3.png)
 
 In the options dialog, you can choose 
 
