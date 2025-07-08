@@ -6,7 +6,7 @@
 
 * Support TsQuery data type with Postgres (mapping to string) #2995 `+CLI`
 
-# 2.6.1031 + CLI x.1.869 (July 6, 2025)
+# 2.6.1031 + CLI x.1.874 (July 6, 2025)
 
 **New features**
 
