@@ -10,6 +10,10 @@
 
 * EF Core tools updated to latest release (8.0.18/9.0.7) `+CLI`
 
+**Bug fixes**
+
+* Support for database projects was stil broken in Wizard #3028
+
 # 2.6.1031 + CLI x.1.874 (July 6, 2025)
 
 **New features**
