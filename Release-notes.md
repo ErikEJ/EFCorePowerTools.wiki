@@ -6,6 +6,10 @@
 
 * Support TsQuery data type with Postgres (mapping to string) #2995 `+CLI`
 
+**Dependency updates**
+
+* EF Core tools updated to latest release (8.0.18/9.0.7) `+CLI`
+
 # 2.6.1031 + CLI x.1.874 (July 6, 2025)
 
 **New features**
