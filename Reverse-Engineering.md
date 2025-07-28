@@ -2,7 +2,7 @@
 
 Reverse engineering requires Visual Studio 2022 (amd64) and the [.NET 6 x64](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) (for EF Core 6 **unsupported**) or [.NET 8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (for EF Core 8 and 9) runtime.
 
-If you do not use Visual Studio, a cross platform dotnet tool for reverse engineering is available, more information [here](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md)
+If you do not use Visual Studio, a cross platform command line tool for reverse engineering is available, more information [here](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md)
 
 # Generate entity classes, derived DbContext and mapping for an existing database
 
