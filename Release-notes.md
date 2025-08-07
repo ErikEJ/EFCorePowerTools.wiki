@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1044 + CLI x.1.874 (August 7, 2025)
+
 **New features**
 
 * Includes MsBuild.Sdk.SqlProj templates #3040
