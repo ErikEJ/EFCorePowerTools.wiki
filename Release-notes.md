@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Includes MsBuild.Sdk.SqlProj templates
+
 **Improvements**
 
 * Support TsQuery data type with Postgres (mapping to string) #2995 `+CLI`
