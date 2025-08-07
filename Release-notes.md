@@ -4,7 +4,7 @@
 
 **New features**
 
-* Includes MsBuild.Sdk.SqlProj templates
+* Includes MsBuild.Sdk.SqlProj templates #3040
 
 **Improvements**
 
