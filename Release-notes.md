@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Fix hang when reverse engineering large SQL Server databases #3043
 
 # 2.6.1044 + CLI x.1.874 (August 7, 2025)
 
