@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Improvements**
+
+* Support Mermaid ER diagram in .md files with VS 18
+
 **Bug fixes**
 
 * Fix hang when reverse engineering large SQL Server databases #3043 `+CLI`
