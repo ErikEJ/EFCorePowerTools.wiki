@@ -5,6 +5,7 @@
 **Improvements**
 
 * Support Mermaid ER diagram in .md files with VS 18
+* Proper support for nullable types in the generated stored procedure mappings #2937 `+CLI` - thanks @iamwyza 
 
 **Bug fixes**
 
