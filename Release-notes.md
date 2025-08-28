@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1080 + CLI x.1.915 (August 28, 2025)
+
 **Improvements**
 
 * Support Mermaid ER diagram in .md files with VS 18
