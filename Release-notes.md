@@ -5,10 +5,12 @@
 **Improvements**
 
 * Support Mermaid ER diagram in .md files with VS 18
+* Handle Enter key better in Wizard #3046
 * Proper support for nullable types in the generated stored procedure mappings #2937 `+CLI` - thanks @iamwyza 
 
 **Bug fixes**
 
+* Fix various Wizard issues #3045 #3050 #3063
 * Fix hang when reverse engineering large SQL Server databases #3043 `+CLI`
 * Version was not written correctly to config #3010
 
