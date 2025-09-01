@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Bug fixes**
+
+* Fix .dacpac "Analyze" feature
 
 # 2.6.1080 + CLI x.1.915 (August 28, 2025)
 
