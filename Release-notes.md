@@ -5,7 +5,7 @@
 **Bug fixes**
 
 * Fix .dacpac "Analyze" feature
-* Fix issue with ExecuteSqlRawAsync due to new overloads in EF Core 9 #3073
+* Fix issue with ExecuteSqlRawAsync due to new overloads in EF Core 9 `+CLI` #3073
 
 # 2.6.1080 + CLI x.1.915 (August 28, 2025)
 
