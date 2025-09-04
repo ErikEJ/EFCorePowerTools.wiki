@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1080 + CLI x.1.915 (September 4, 2025)
+# 2.6.1091 + CLI x.1.922 (September 4, 2025)
 
 **Bug fixes**
 
