@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* EF Core 6 support removed `+CLI` #2476
 
 # 2.6.1093 + CLI x.1.924 (September 7, 2025)
 
