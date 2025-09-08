@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Enable EF Core 10 reverse engineer `+CLI` #3084
+
 **Dependency updates**
 
 * EF Core 6 support removed `+CLI` #2476 **BREAKING CHANGE** [Final unsupported release](https://github.com/ErikEJ/EFCorePowerTools/releases/edit/efcore6-eol)
