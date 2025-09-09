@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.6.1130 + CLI x.1.924 (September 9, 2025)
+
 **New features**
 
 * Enable EF Core 10 reverse engineer `+CLI` #3084
