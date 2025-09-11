@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+* Enable EF Core 10 T4 support `+CLI` #3106
+
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
 **New features**
