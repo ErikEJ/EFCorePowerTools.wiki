@@ -12,6 +12,10 @@
 * Update EF Core tools to RC 1
 * Update Xceed.Wpf.Toolkit to latest (5.0.0)
 
+**Bug fixes**
+
+* Fixed some minor Wizard bugs
+
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
 **New features**
