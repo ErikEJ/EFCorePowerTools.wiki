@@ -2,7 +2,15 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Enable EF Core 10 modelling support
 * Enable EF Core 10 T4 support `+CLI` #3106
+
+**Dependency updates**
+
+* Update EF Core tools to RC 1
+* Update Xceed.Wpf.Toolkit to latest (5.0.0)
 
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
@@ -13,7 +21,6 @@
 **Dependency updates**
 
 * EF Core 6 support removed `+CLI` #2476 **BREAKING CHANGE** [Final unsupported release](https://github.com/ErikEJ/EFCorePowerTools/releases/edit/efcore6-eol)
-
 
 # 2.6.1093 + CLI x.1.924 (September 7, 2025)
 
