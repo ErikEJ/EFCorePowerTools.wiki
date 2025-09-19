@@ -10,7 +10,6 @@
 **Dependency updates**
 
 * Update EF Core tools to RC 1
-* Update Xceed.Wpf.Toolkit to latest (5.0.0)
 
 **Bug fixes**
 
