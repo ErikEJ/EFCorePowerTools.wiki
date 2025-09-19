@@ -14,7 +14,9 @@
 
 **Bug fixes**
 
+* Crashed in Visual Studio 2026 Insiders #3125
 * Fixed some minor Wizard bugs
+
 
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
