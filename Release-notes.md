@@ -13,6 +13,7 @@
 
 **Bug fixes**
 
+* EF Core 10 reverse engineer was broken
 * Crashed in Visual Studio 2026 Insiders #3125
 * Fixed some minor Wizard bugs
 
