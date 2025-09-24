@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1186 + CLI x.1.988 (September 21, 2025)
+# 2.6.1186 + CLI x.1.988 (September 24, 2025)
 
 **New features**
 
