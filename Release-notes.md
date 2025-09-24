@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1166 + CLI x.1.988 (September 21, 2025)
+# 2.6.1186 + CLI x.1.988 (September 21, 2025)
 
 **New features**
 
@@ -21,6 +21,7 @@
 * Crashed in Visual Studio 2026 Insiders #3125
 * Fixed some minor Wizard bugs
 * Fixed stored procedure scaffolding bug due to introduction of support for #nullable `+CLI`
+* ARM64 support was broken
 
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
