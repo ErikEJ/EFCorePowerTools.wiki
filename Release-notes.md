@@ -20,6 +20,7 @@
 * EF Core 10 reverse engineer was broken
 * Crashed in Visual Studio 2026 Insiders #3125
 * Fixed some minor Wizard bugs
+* Fixed stored procedure scaffolding bug due to introduction of support for #nullable `+CLI`
 
 # 2.6.1130 + CLI x.1.924 (September 9, 2025)
 
