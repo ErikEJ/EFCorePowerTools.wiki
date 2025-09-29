@@ -33,7 +33,7 @@
 
 **Dependency updates**
 
-* EF Core 6 support removed `+CLI` #2476 **BREAKING CHANGE** [Final unsupported release](https://github.com/ErikEJ/EFCorePowerTools/releases/edit/efcore6-eol)
+* EF Core 6 support removed `+CLI` #2476 **BREAKING CHANGE** [Final unsupported release](https://github.com/ErikEJ/EFCorePowerTools/releases/tag/efcore6-eol)
 
 # 2.6.1093 + CLI x.1.924 (September 7, 2025)
 
