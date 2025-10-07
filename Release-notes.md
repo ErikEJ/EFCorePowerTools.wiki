@@ -4,7 +4,7 @@
 
 **New features**
 
-* Access to all Humanizer settings `+CLI` #3167 #3171
+* Access to all [Humanizer settings](https://github.com/Humanizr/Humanizer?tab=readme-ov-file#adding-words) `+CLI` #3167 #3171
 
 **Bug fixes**
 
