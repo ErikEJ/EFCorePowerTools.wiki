@@ -5,7 +5,7 @@
 **Bug fixes**
 
 * Template type selection was not persisted in Wizard
-* Access to all Humanizer settings `+CLI` 
+* Access to all Humanizer settings `+CLI` #3167 #3171
 
 # 2.6.1186 + CLI x.1.988 (September 24, 2025)
 
