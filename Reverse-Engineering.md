@@ -162,7 +162,7 @@ All the generated code files are generated a partial classes, which will allow y
 
 ## Pluralization
 
-The pluralizer will make names of DbSets plural, and names of Entity classes singular. The default pluralizer uses [Humanizer](https://github.com/Humanizr/Humanizer#inflector-methods) for pluralization. It is possible to [exclude words](https://github.com/Humanizr/Humanizer#adding-words) (for example Status and Data) from the pluralizer by modifying the `efpt.config.json` like this:
+The pluralizer will make names of DbSets plural, and names of Entity classes singular. The default pluralizer uses [Humanizer](https://github.com/Humanizr/Humanizer#inflector-methods) for pluralization. It is possible to [exclude](https://github.com/Humanizr/Humanizer#adding-words) (for example Status and Data) from the pluralizer by modifying the `efpt.config.json` like this:
 
 ```json
 "UncountableWords": [
@@ -170,6 +170,8 @@ The pluralizer will make names of DbSets plural, and names of Entity classes sin
       "Data"
    ],
 ```
+
+Notice that all [possible options](https://github.com/Humanizr/Humanizer?tab=readme-ov-file#adding-words) for adding words are available.
 
 ## SQL Server stored procedures
 
