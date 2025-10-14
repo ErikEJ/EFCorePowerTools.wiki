@@ -304,7 +304,16 @@ To split your DbContext into EntityTypeConfiguration classes, use the `C# - T4 (
 
 You can also choose to generate "POCO" classes for use with for example micro ORMs, by picking the `C# - T4 (POCO)` option.
 
-If you have old templates, your will get this warning:
+### Template Versioning
+
+Each T4 template **must** include a version comment so EF Core Power Tools can recognize and validate it:
+
+```csharp
+// Template version: X00
+```
+Where **X00** is the dotnet major version you're using the template for, i.e. .NET 8 -> 800
+
+If it’s missing, or your version is out of date, you’ll see a warning like this:
 
 ![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/OldT4.png)
 
