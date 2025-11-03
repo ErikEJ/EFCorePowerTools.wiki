@@ -175,7 +175,7 @@ Notice that all [possible options](https://github.com/Humanizr/Humanizer?tab=rea
 
 ## SQL Server stored procedures
 
-The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold. Support for these database object types in .dacpac's is currently in preview.
+The tool can map SQL Server stored procedures, scalar and table valued functions, by selecting them from the list of objects to scaffold.
 
 The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. 
 
