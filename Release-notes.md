@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1222 + CLI x.1.1024 (November 12, 2025)
+# 2.6.1222 + CLI x.1.1033 (November 12, 2025)
 
 **New features**
 
