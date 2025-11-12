@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1222 + CLI x.1.1024 (September 24, 2025)
+
 **New features**
 
 * Access to all [Humanizer settings](https://github.com/Humanizr/Humanizer?tab=readme-ov-file#adding-words) `+CLI` #3167 #3171
@@ -12,7 +16,7 @@
 
 **Dependency updates**
 
-* Update EF Core tools to latest for EF Core 8 and 9
+* Update EF Core tools to latest for EF Core 8 and 9, and EF Core 10 RC 2
 
 # 2.6.1186 + CLI x.1.988 (September 24, 2025)
 
