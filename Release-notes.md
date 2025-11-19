@@ -2,6 +2,12 @@
 
 # vNext (Daily build)
 
+# 2.6.1244 + CLI x.1.1047 (November 19, 2025)
+
+**Dependency updates**
+
+* Update EF Core tools to latest for EF Core 8 and 9, and EF Core 10 RC 2
+
 **Bug fixes**
 
 * Code was missing from the EntityTypeConfiguration.t4 template #3188 #3208
@@ -18,7 +24,7 @@
 
 **Dependency updates**
 
-* Update EF Core tools to latest for EF Core 8 and 9, and EF Core 10 RC 2
+* Update EF Core tools to latest for EF Core 8 and 9, and EF Core 10 RC 1
 
 # 2.6.1186 + CLI x.1.988 (September 24, 2025)
 
