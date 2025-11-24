@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Dependency updates**
+
+* Added SqlServer NodaTime support to EF Core 10 Tools `+CLI` #3200
 
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
