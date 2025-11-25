@@ -4,7 +4,8 @@
 
 **Dependency updates**
 
-* Added SqlServer NodaTime support to EF Core 10 Tools `+CLI` #3200
+* Add SqlServer NodaTime support to EF Core 10 Tools `+CLI` #3200
+* Add Oracle support to EF Core 10 Tools `+CLI` #3224
 
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
