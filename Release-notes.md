@@ -2,11 +2,15 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Added support for IBM Db2 databases 
+* Default to EF Core 10 in UI
+
 **Dependency updates**
 
 * Add SqlServer NodaTime support to EF Core 10 Tools `+CLI` #3200
 * Add Oracle support to EF Core 10 Tools `+CLI` #3224
-* Default to EF Core 10 in UI
 
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
