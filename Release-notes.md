@@ -4,13 +4,14 @@
 
 **New features**
 
-* Added support for IBM Db2 databases 
 * Default to EF Core 10 in UI
+* Added Json mapping support for stored procedures and functions (EF Core 10 only)
 
 **Dependency updates**
 
 * Add SqlServer NodaTime support to EF Core 10 Tools `+CLI` #3200
 * Add Oracle support to EF Core 10 Tools `+CLI` #3224
+* Updated DacFX to 170.2
 
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
