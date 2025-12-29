@@ -13,6 +13,10 @@
 * Add Oracle support to EF Core 10 Tools `+CLI` #3224
 * Updated DacFX to 170.2
 
+**Bug fixes**
+
+* Windowframe error prevention #3262
+
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
 **Dependency updates**
