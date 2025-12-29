@@ -6,6 +6,7 @@
 
 * Default to EF Core 10 in UI
 * Added Json mapping support for stored procedures and functions (EF Core 10 only)
+* Added Oracle spatial support (EF Core 10 only)
 
 **Dependency updates**
 
