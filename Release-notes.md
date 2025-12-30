@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1301 + CLI x.1.1094 (December 30, 2025)
+
 **New features**
 
 * Default to EF Core 10 in UI
@@ -18,6 +22,7 @@
 **Bug fixes**
 
 * Windowframe error prevention #3262
+* T4 templates for EF Core 10 were not used by the VS extension
 
 # 2.6.1248 + CLI x.1.1055 (November 24, 2025)
 
