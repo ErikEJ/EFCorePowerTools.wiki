@@ -6,6 +6,10 @@
 
 * Stored procedure TVP parameters are now strongly typed `+CLI` #3229
 
+**Dependency updates**
+
+* Update EF Core tools to EF Core 10.0.2 `+CLI` #3283
+
 # 2.6.1301 + CLI x.1.1094 (December 30, 2025)
 
 **New features**
