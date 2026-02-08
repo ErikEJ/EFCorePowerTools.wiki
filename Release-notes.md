@@ -6,6 +6,11 @@
 
 * Stored procedure TVP parameters are now strongly typed `+CLI` #3229
 
+**Improvements**
+
+* Handle exceptions from TableList better
+* Always build a SQL Database project if needed
+
 **Dependency updates**
 
 * Update EF Core tools to EF Core 10.0.2 `+CLI` #3283
