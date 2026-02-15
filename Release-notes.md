@@ -4,7 +4,7 @@
 
 * TBD
 
-# 2.6.1372 + CLI x.1.1164 (February, 2026)
+# 2.6.1378 + CLI x.1.1168 (February 15, 2026)
 
 **New features**
 
