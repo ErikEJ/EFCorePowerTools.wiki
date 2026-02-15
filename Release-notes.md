@@ -14,7 +14,8 @@
 
 **Dependency updates**
 
-* Update EF Core tools to EF Core 10.0.2 `+CLI` #3283
+* Update EF Core tools to EF Core 10.0.3 `+CLI` #3283
+* Update DacFX to 170.3.93 `+CLI`
 
 # 2.6.1301 + CLI x.1.1094 (December 30, 2025)
 
