@@ -8,7 +8,7 @@
 
 **New features**
 
-* Stored procedure TVP parameters are now strongly typed **BREAKING** `+CLI` #3229
+* Stored procedure UDT parameters are now strongly typed **BREAKING** `+CLI` #3229
 * Firebird provider for EF Core 10 added `+CLI`
 
 **Improvements**
