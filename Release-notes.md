@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1372 + CLI x.1.1164 (February, 2026)
+
 **New features**
 
 * Stored procedure TVP parameters are now strongly typed **BREAKING** `+CLI` #3229
