@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+* New features
+
+* Support .NET 11 projects
 
 # 2.6.1378 + CLI x.1.1168 (February 15, 2026)
 
