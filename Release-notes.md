@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-* New features
+**New features**
 
 * Support .NET 11 projects
 
