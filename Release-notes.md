@@ -6,10 +6,13 @@
 
 * Support .NET 11 projects
 
+**Improvements**
+
+* Improve ER diagram `+CLI`
+
 **Bug fixes**
 
-* Revert "Always build a SQL Database project if needed" in new wizard
-* Fix scaffolding of nullable parameters i stored procedures #3315
+* Fix scaffolding of nullable parameters in stored procedures `+CLI` #3315
 
 # 2.6.1378 + CLI x.1.1168 (February 15, 2026)
 
