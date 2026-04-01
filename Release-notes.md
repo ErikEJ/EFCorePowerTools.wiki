@@ -12,6 +12,7 @@
 
 **Bug fixes**
 
+* Fix hang with .dacpac build in new Wizard
 * Fix scaffolding of nullable parameters in stored procedures `+CLI` #3315
 
 # 2.6.1378 + CLI x.1.1168 (February 15, 2026)
