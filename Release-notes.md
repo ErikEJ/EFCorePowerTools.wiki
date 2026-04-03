@@ -11,6 +11,7 @@
 * Improve ER diagram `+CLI`
 * Obsolete files are removed on Linux / macOS `CLI`- thanks @nmummau
 * Some computed columns are now properly included in .dacpac based models `+CLI` - thanks @nmummau
+
 **Bug fixes**
 
 * Fix hang with .dacpac build in new Wizard
