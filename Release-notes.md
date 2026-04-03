@@ -9,7 +9,7 @@
 **Improvements**
 
 * Improve ER diagram `+CLI`
-* Obsolete files are removed on Linux / macOS
+* Obsolete files are removed on Linux / macOS `CLI`
 
 **Bug fixes**
 
