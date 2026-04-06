@@ -5,6 +5,7 @@
 **New features**
 
 * Support .NET 11 projects
+* Enable Handlebars support for EF Core 10
 
 **Improvements**
 
