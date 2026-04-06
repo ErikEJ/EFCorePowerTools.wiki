@@ -8,10 +8,11 @@
 
 **Improvements**
 
-* Improve ER diagram roboustness `+CLI`
 * Obsolete files are removed on Linux / macOS `CLI`- thanks @nmummau
 * Some computed columns are now properly included in .dacpac based models `+CLI`- thanks @nmummau
 * Multiple improvements to the .dacpac based DatabaseModel `+CLI`- thanks @nmummau
+* Improve ER diagram roboustness `+CLI`
+* Throw if unable to read options file
 
 **Bug fixes**
 
