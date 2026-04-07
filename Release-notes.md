@@ -2,7 +2,9 @@
 
 # vNext (Daily build)
 
-* TBD
+**Improvements**
+
+* Defaults are now returned from the .dacpac based DatabaseModel `+CLI`- thanks @nmummau
 
 # 2.6.1465 + CLI x.1.1250 (April 6, 2026)
 
