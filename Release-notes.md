@@ -6,6 +6,10 @@
 
 * Defaults are now returned from the .dacpac based DatabaseModel `+CLI`- thanks @nmummau
 
+**Bug fixes**
+
+* Stored procedure specific properties were not mapped #3397 `CLI`- thanks @nmummau 
+
 # 2.6.1465 + CLI x.1.1250 (April 6, 2026)
 
 **New features**
