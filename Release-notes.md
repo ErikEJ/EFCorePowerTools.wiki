@@ -5,6 +5,8 @@
 **Improvements**
 
 * Defaults are now returned from the .dacpac based DatabaseModel `+CLI`- thanks @nmummau
+* Wrong parameter length used with stored procedure parameters reverse engineered from a live database `+CLI`- thanks @nmummau #3386
+* Ability to discover more result shapes when using temp tables in stored procedures `+CLI`- thanks @nmummau #3385
 
 **Bug fixes**
 
