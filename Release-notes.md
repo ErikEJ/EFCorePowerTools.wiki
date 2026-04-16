@@ -8,6 +8,10 @@
 * Wrong parameter length used with stored procedure parameters reverse engineered from a live database `+CLI`- thanks @nmummau #3386
 * Ability to discover more result shapes when using temp tables in stored procedures `+CLI`- thanks @nmummau #3385
 
+**Dependency updates**
+
+* Update EF Core tools to EF Core 10.0.6 and latest providers `+CLI`
+
 **Bug fixes**
 
 * Stored procedure specific properties were not mapped #3397 `CLI`- thanks @nmummau 
