@@ -11,6 +11,7 @@
 **Dependency updates**
 
 * Update EF Core tools to EF Core 10.0.6 and latest providers `+CLI`
+* Update CLI to use latest dependencies `CLI`
 
 **Bug fixes**
 
