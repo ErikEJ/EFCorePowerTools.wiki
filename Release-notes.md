@@ -6,12 +6,12 @@
 
 * Enable SQLite NodaTime support for EF Core 10
 * Enable support for mapping Postgres citext columns
+* Ability to discover more result shapes when using temp tables in stored procedures `+CLI`- thanks @nmummau #3385
 
 **Improvements**
 
 * Defaults are now returned from the .dacpac based DatabaseModel `+CLI`- thanks @nmummau
 * Wrong parameter length used with stored procedure parameters reverse engineered from a live database `+CLI`- thanks @nmummau #3386
-* Ability to discover more result shapes when using temp tables in stored procedures `+CLI`- thanks @nmummau #3385
 * More robust error handling with unmapped types during funtion and stored procedure scaffolding `+CLI`
 
 **Dependency updates**
