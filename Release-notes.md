@@ -4,8 +4,8 @@
 
 **New features**
 
-* Enable SQLite NodaTime support for EF Core 10
-* Enable support for mapping Postgres citext columns
+* Enable SQLite NodaTime support for EF Core 10 `+CLI`
+* Enable support for mapping Postgres citext columns `+CLI`
 * Ability to discover more result shapes when using temp tables in stored procedures `+CLI`- thanks @nmummau #3385
 
 **Improvements**
