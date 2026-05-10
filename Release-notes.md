@@ -21,7 +21,8 @@
 
 **Bug fixes**
 
-* Stored procedure specific properties were not mapped #3397 `CLI`- thanks @nmummau 
+* Stored procedure specific properties were not mapped #3397 `CLI`- thanks @nmummau
+* Fixes to mapping of table types to views with computed columns in a .dacpac
 
 # 2.6.1465 + CLI x.1.1250 (April 6, 2026)
 
