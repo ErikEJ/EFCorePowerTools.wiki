@@ -261,7 +261,7 @@ To use better names than directly from the database objects, you can set this op
 
 ## SQL Server Database project (.dacpac) mapping
 
-The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class. There is also a possibility to [add a TABLE type to your .dacpac model with same shape as your view](https://github.com/ErikEJ/EFCorePowerTools/pull/2798), then this will be used to derive the column types
+The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class. There is also a possibility to [add a TABLE type to your .dacpac model with same shape as your view](https://github.com/ErikEJ/EFCorePowerTools/pull/2798), then this will be used to derive the column types. Note that columns in nested views are also considered "computed".
 
 The tool includes other features, that makes it easy for you to use a .dacpac file in your workflow:
 
