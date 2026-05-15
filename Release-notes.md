@@ -4,7 +4,7 @@
 
 * TBD
 
-# vNext (Daily build)
+# 2.6.1613 + CLI x.1.1386 (May 15, 2026)
 
 **New features**
 
