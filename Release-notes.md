@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# vNext (Daily build)
+
 **New features**
 
 * Enable SQLite NodaTime support for EF Core 10 `+CLI`
@@ -16,7 +20,7 @@
 
 **Dependency updates**
 
-* Update EF Core tools to EF Core 10.0.6 and latest providers `+CLI`
+* Update EF Core tools to EF Core 10.0.8 and latest providers `+CLI`
 * Update CLI to use latest dependencies `CLI`
 
 **Bug fixes**
