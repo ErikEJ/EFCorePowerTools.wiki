@@ -5,7 +5,6 @@
 **New features**
 
 * Ability to discover stored procedure multi result sets from a .dacpac `+CLI`- thanks @nmummau #3424
-
 * Ability to disable fallback stored procedure result set discovery from VS extension via Tools/Options
 
 # 2.6.1613 + CLI x.1.1386 (May 15, 2026)
