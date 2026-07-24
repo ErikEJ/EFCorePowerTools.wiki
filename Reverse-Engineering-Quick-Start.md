@@ -12,11 +12,11 @@ A [10 minute YouTube based version](https://www.youtube.com/watch?v=1g79ZbeEeL8)
 
 - Choose database objects, you can use the top checkbox to select all objects
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng4small.png)
+![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/wiz2.png)
 
 - Choose options, or just accept the defaults
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efcreveng2.png)
+![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/wiz3.png)
 
 - Click OK, and C# DbContext and entity classes will be generated in the current project.
 
