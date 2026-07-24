@@ -8,7 +8,7 @@ A [10 minute YouTube based version](https://www.youtube.com/watch?v=1g79ZbeEeL8)
 
 - Connect to your existing database via the Add button (or pick an existing connection from the drop down list)
 
-![](https://github.com/ErikEJ/EFCorePowerTools/blob/master/img/efreveng1.png)
+![](https://raw.githubusercontent.com/ErikEJ/EFCorePowerTools/master/img/wiz1.png)
 
 - Choose database objects, you can use the top checkbox to select all objects
 
