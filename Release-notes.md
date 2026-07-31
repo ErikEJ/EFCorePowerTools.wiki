@@ -11,6 +11,7 @@
 **Improvements**
 
 * Stop manipulation of SQL Server connection strings #3438
+* Stored procedure result sets no longer return a nullable list **BREAKING**
 
 # 2.6.1604 + CLI x.1.1386 (May 15, 2026)
 
