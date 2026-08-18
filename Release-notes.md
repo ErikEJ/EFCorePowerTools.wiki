@@ -13,6 +13,11 @@
 * Stop manipulation of SQL Server connection strings #3438
 * Stored procedure result sets no longer return a nullable list **BREAKING**
 
+**Dependency updates**
+
+* Update EF Core tools to EF Core 10.0.11 and latest providers `+CLI`
+* Update CLI to use latest dependencies `CLI`
+
 # 2.6.1604 + CLI x.1.1386 (May 15, 2026)
 
 **New features**
