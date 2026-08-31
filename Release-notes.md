@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+* TBD
+
+# 2.6.1706 + CLI x.1.1484 (August 31,2026)
+
 **New features**
 
 * Ability to discover stored procedure multi result sets from a .dacpac `+CLI`- thanks @nmummau #3424
