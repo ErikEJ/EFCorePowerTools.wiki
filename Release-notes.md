@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Ability to set line ending format in the CLI `CLI`- thanks @nmummau #3424
+
 **Bug fixes**
 
 * SQL Vector scaffolding was not working in various scenarios
