@@ -85,7 +85,7 @@ In the options dialog, you can choose
 **DbContext class and namespaces**
 
 * the name of the DbContext class `CLI: names/dbcontext-name` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/context_name.md)
-* the namespace to be used for the generated code `CLI: names/dbcontext-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
+* the namespace to be used for the generated code `CLI: names/dbcontext-namespace` `CLI: names/root-namespace` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/namespace.md)
 * optional subfolder path for entity classes in the current project (by default Models) `CLI: file-layout/output-path` [code sample](https://github.com/ErikEJ/EFCorePowerTools/blob/master/samples/entitypath.md)
 
 See [this example](https://github.com/ErikEJ/EFCorePowerTools/issues/290#issuecomment-543131112) to get an idea of the customization options. 
@@ -121,6 +121,7 @@ To use completely different namespaces for entities and DbContext, see [this sam
   * Remove all navigations from entity classes (experimental) `CLI: code-generation/use-no-navigations-preview`
   * Remove Default DbContext constructor (only generated if "Inlcude connection string" is selected in EF Core 7+) - see [#995](https://github.com/ErikEJ/EFCorePowerTools/issues/995)
   * Always include all objects, useful for the Refresh context menu item
+  * Line endings and character set of the generated files (CLI only) `CLI: code-generation/file-line-endings`, `CLI: code-generation/file-charset` - see [Line endings and character set](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md#line-endings-and-character-set)
 
 ### File layout  
 
@@ -171,7 +172,11 @@ The pluralizer will make names of DbSets plural, and names of Entity classes sin
    ],
 ```
 
+`CLI: replacements/uncountable-words` 
+
 Notice that all [possible options](https://github.com/Humanizr/Humanizer?tab=readme-ov-file#adding-words) for adding words are available.
+
+`CLI: replacements/irregular-words` `CLI: replacements/plural-rules` `CLI: replacements/singular-rules` `CLI: replacements/preserve-casing-with-regex`
 
 ## SQL Server stored procedures
 
@@ -189,7 +194,11 @@ You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY 
 },
 ```
 
+`CLI: stored-procedures/use-legacy-resultset-discovery`
+
 As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
+
+If metadata discovery of a result set fails, the tool reads the stored procedure definition from the SQL Server system tables. This is on by default. `CLI: code-generation/use-stored-procedure-resultset-fallback`
 
 If you know that your stored procedure does not return a result set, but an empty result set class is still generated, you can add this line to the top of your stored procedure to prevent the empty result set class from being generated:
 
@@ -259,6 +268,8 @@ To use better names than directly from the database objects, you can set this op
 
 `CLI: code-generation/use-database-names-for-routines`
 
+To make the generated stored procedure and function classes and helpers `internal` instead of `public`, use `CLI: code-generation/use-internal-access-modifiers-for-sprocs-and-functions`. Use it together with T4 templates that make the DbContext `internal`. This feature is CLI only.
+
 ## SQL Server Database project (.dacpac) mapping
 
 The tool can derive a model from a .dacpac file, this works very well for tables, but for views and stored procedure results, there may be some missing properties, due to for example computed columns. To work around this, publish the .dacpac to a live database and generate the code from the live database, or manually add the missing properties in a partial class. There is also a possibility to [add a TABLE type to your .dacpac model with same shape as your view](https://github.com/ErikEJ/EFCorePowerTools/pull/2798), then this will be used to derive the column types. Note that columns in nested views are also considered "computed".
@@ -272,6 +283,8 @@ The tool includes other features, that makes it easy for you to use a .dacpac fi
   - This will add a new .sql file to your DbContext project
   - Add a new Database Project (.sqlproj)
   - Right click, and select `Import` and `Script (*.sql)` and point to the .sql script generated above.
+
+To generate code from a .dacpac with the CLI, see [Using a .dacpac file](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md#using-a-dacpac-file) in the CLI readme.
 
 ## Customize code using T4 templates
 
@@ -287,6 +300,7 @@ You can specify a custom location for your `CodeTemplates` folder in `efpt.confi
 "UseT4": true,
 "T4TemplatePath": "..\\..\\",
 ```
+`CLI: code-generation/use-t4`  `CLI: code-generation/t4-template-path`
 
 If you have multiple template folders in your project with the same directory structure as mentioned above, they will all be processed, for example:
 
@@ -300,7 +314,7 @@ For an example of adding Enum mappings, using comments in other places and repla
 
 There are links to many other customization samples in [this issue](https://github.com/ErikEJ/EFCorePowerTools/issues/1499)
 
-To split your DbContext into EntityTypeConfiguration classes, use the `C# - T4 (DbContext split)` option. This will create Entity configuration files in a Configurations folder under your DbContext class.
+To split your DbContext into EntityTypeConfiguration classes, use the `C# - T4 (DbContext split)` - `CLI: code-generation/use-t4-split` option. This will create Entity configuration files in a Configurations folder under your DbContext class.
 
 You can also choose to generate "POCO" classes for use with for example micro ORMs, by picking the `C# - T4 (POCO)` option.
 
