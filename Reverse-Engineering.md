@@ -184,17 +184,26 @@ The tool can map SQL Server stored procedures, scalar and table valued functions
 
 The stored procedure result mapping is limited to what [SET FMTONLY](https://docs.microsoft.com/en-us/sql/t-sql/statements/set-fmtonly-transact-sql) can handle, so not all stored procedures are supported. There is a global option to use  [sp_describe_first_result_set](https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-describe-first-result-set-transact-sql) instead, if that works better for you. 
 
-You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY for individual objects (stored procedures or functions), by manually updating the efpt.config.json file:
+You can also enforce to use sp_describe_first_result_set instead of SET FMTONLY for individual objects (stored procedures or functions), by manually updating the efpt.config.json file (set "UseLegacyResultSetDiscovery" to true):
 
 ```json
 {
     "Name": "[dbo].[MultiSet]",
     "ObjectType": 1,
-    "UseLegacyResultSetDiscovery": true
+    "UseLegacyResultSetDiscovery": true,
+    "GenerateEmptyResultType": false,
+    "MappedType": null,
 },
 ```
-
-`CLI: stored-procedures/use-legacy-resultset-discovery`
+CLI:
+```json
+{
+    "name": "[dbo].[Category Sales for 1997]",
+    "use-legacy-resultset-discovery": true,
+    "generate-empty-result-type": false,
+    "mapped-type": "Customer"
+}
+```
 
 As a workaround, you can add the missing properties in a partial class, that extends the generated empty result set class that is created if a single stored procedure result cannot be discovered.
 
@@ -214,15 +223,7 @@ If you use #temp tables in your stored procedure, and that prevents result set d
 
 If result set discovery still fails, please let me know. 
 
-It is also possible to map the result of a stored procedure to a class (DbSet) (or any class with EF Core 8 or later) in your DbContext as follows:
-
-```json
-{
-    "Name": "[dbo].[Top 10 Customers]",
-    "ObjectType": 1,
-    "MappedType": "Customer"
-},
-```
+It is also possible to map the result of a stored procedure to a class (DbSet) (or any class with EF Core 8 or later) in your DbContext as show above with the "MappedType" setting.
 
 Support for mapping **multiple result sets** per procedure is currently in preview and you must opt-in via the global Visual Studio option, [see below](https://github.com/ErikEJ/EFCorePowerTools/wiki/Reverse-Engineering#advanced-visual-studio-options). This feature depends on Dapper.
 
