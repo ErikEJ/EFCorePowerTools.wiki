@@ -9,6 +9,7 @@
 **Bug fixes**
 
 * SQL Vector scaffolding was not working in various scenarios
+* CLI could exit with error code 0 even when it failed `CLI` - thanks @nmummau
 
 # 2.6.1706 + CLI x.1.1484 (August 31,2026)
 
