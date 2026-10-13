@@ -5,6 +5,7 @@
 **New features**
 
 * Ability to set line ending format in the CLI `CLI`- thanks @nmummau #3424
+* Ability to set encoding of generated files to UTF8 or UTF8 with BOM (default) in the CLI `CLI`- thanks @nmummau
 
 **Bug fixes**
 
