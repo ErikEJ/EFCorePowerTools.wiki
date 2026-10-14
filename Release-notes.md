@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# 2.6.1763 + CLI x.1.1542 (October 14, 2026)
+
 **New features**
 
 * Ability to set line ending format in the CLI `CLI`- thanks @nmummau #3424
@@ -12,7 +14,12 @@
 * SQL Vector scaffolding was not working in various scenarios
 * CLI could exit with error code 0 even when it failed `CLI` - thanks @nmummau
 
-# 2.6.1706 + CLI x.1.1484 (August 31,2026)
+**Dependency updates**
+
+* Update EF Core tools to EF Core 10.0.13 and latest providers `+CLI`
+* Update CLI to use latest dependencies `CLI`
+
+# 2.6.1706 + CLI x.1.1484 (August 31, 2026)
 
 **New features**
 
