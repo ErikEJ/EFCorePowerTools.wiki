@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.6.1763 + CLI x.1.1542 (October 14, 2026)
+# 2.6.1774 + CLI x.1.1542 (October 15, 2026)
 
 **New features**
 
