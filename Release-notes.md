@@ -5,6 +5,7 @@
 **New features**
 
 * Ability to set a fixed size of 4000/8000 for stored procedure input parameters
+* New CLI option `--no-readme`  `CLI`- thanks @christianhelle
 
 # 2.6.1774 + CLI x.1.1542 (October 15, 2026)
 
