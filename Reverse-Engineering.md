@@ -265,7 +265,7 @@ By default, to avoid runtime warnings, all decimal properties in the result set 
 
 To use better names than directly from the database objects, you can set this option:
 
-`"UseDatabaseNamesForRoutines": false` 
+`"UseDatabaseNamesForRoutines": false`
 
 `CLI: code-generation/use-database-names-for-routines`
 
@@ -286,6 +286,14 @@ The tool includes other features, that makes it easy for you to use a .dacpac fi
   - Right click, and select `Import` and `Script (*.sql)` and point to the .sql script generated above.
 
 To generate code from a .dacpac with the CLI, see [Using a .dacpac file](https://github.com/ErikEJ/EFCorePowerTools/blob/master/src/Core/efcpt.8/readme.md#using-a-dacpac-file) in the CLI readme.
+
+#### Including referenced .dacpac files
+
+If your database project references another SQL project or .dacpac, you can enable ".dacpac merge" 
+
+`"UseDatabaseNamesForRoutines": false` `CLI: code-generation/merge-dacpacs`
+
+For example, if `App.dacpac` defines `Orders` and references `Shared.dacpac`, which defines `Customers`, enabling merging makes both tables available for reverse engineering. References are followed transitively: if `Shared.dacpac` references `Common.dacpac`, its objects are included too.
 
 ## Customize code using T4 templates
 
