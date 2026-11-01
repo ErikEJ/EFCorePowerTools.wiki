@@ -2,6 +2,8 @@
 
 # vNext (Daily build)
 
+# CLI x.1.1616 (November 1, 2026)
+
 **New features**
 
 * Ability to set a fixed size of 4000/8000 for stored procedure input parameters
