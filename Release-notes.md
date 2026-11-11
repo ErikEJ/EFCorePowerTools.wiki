@@ -2,7 +2,7 @@
 
 # vNext (Daily build)
 
-# 2.6.1xxx + CLI x.1.xxxx (November 11, 2026)
+# 2.6.1845 + CLI x.1.1620 (November 11, 2026)
 
 **Dependency updates**
 
