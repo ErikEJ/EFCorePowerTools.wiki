@@ -2,6 +2,13 @@
 
 # vNext (Daily build)
 
+# 2.6.1xxx + CLI x.1.xxxx (November 11, 2026)
+
+**Dependency updates**
+
+* Update EF Core tools to EF Core 8.0.34, 9.0.23, 10.0.15 and latest providers `+CLI`
+* Update CLI to use latest dependencies `CLI`
+
 # CLI x.1.1616 (November 1, 2026)
 
 **New features**
