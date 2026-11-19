@@ -2,6 +2,10 @@
 
 # vNext (Daily build)
 
+**Bug fixes**
+
+* Multi result set scaffolding was not working in various scenarios - thanks @wforney
+
 # 2.6.1845 + CLI x.1.1620 (November 11, 2026)
 
 **Dependency updates**
