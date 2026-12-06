@@ -2,6 +2,11 @@
 
 # vNext (Daily build)
 
+**New features**
+
+* Mapping of pgvector columns supported #3117 - thanks @dirtyvanity
+* Improved scaffolding support for SQL Server 2012 and 2014 #3577 - thanks @dirtyvanity
+
 **Bug fixes**
 
 * Multi result set scaffolding was not working in various scenarios - thanks @wforney
