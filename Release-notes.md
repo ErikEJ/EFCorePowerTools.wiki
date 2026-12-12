@@ -7,6 +7,7 @@
 * Mapping of pgvector columns supported #3117 - thanks @dirtyvanity
 * Improved scaffolding support for SQL Server 2012 and 2014 #3577 - thanks @dirtyvanity
 * Renaming of function and stored procedure names is now supported (CLI only) - thanks @dirtyvanity
+* Added link to build time refresh package to CLI readme
 
 **Bug fixes**
 
