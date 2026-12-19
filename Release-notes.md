@@ -4,7 +4,7 @@
 
 **New features**
 
-* Mapping of pgvector columns supported #3117 - thanks @dirtyvanity
+* Mapping of pgvector columns supported #3117 - thanks @dirtyvanity¨
 * Improved scaffolding support for SQL Server 2012 and 2014 #3577 - thanks @dirtyvanity
 * Renaming of function and stored procedure result columns is now supported (CLI only) - thanks @dirtyvanity
 * Added link to build time refresh package to CLI readme
@@ -15,6 +15,8 @@
 
 * Multi result set scaffolding was not working in various scenarios - thanks @wforney
 * Exclude partitioned heaps from SQL Server index scaffolding
+* Fix scaffolding of indexed SQL Server views
+* Support scaffolding of SQl Server bound defaults
 
 # 2.6.1845 + CLI x.1.1620 (November 11, 2026)
 
